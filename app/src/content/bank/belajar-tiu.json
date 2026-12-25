@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "b-analogi-verbal-01",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Dokter : stetoskop = penjahit : …",
+  "options": [
+   {
+    "text": "Butik"
+   },
+   {
+    "text": "Pelanggan"
+   },
+   {
+    "text": "Mode"
+   },
+   {
+    "text": "Jarum"
+   },
+   {
+    "text": "Kemeja"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Hubungannya profesi dan alat kerjanya. Dokter memakai stetoskop, penjahit memakai jarum.",
+  "optionExplanations": [
+   "Butik adalah tempat kerja.",
+   "Pelanggan adalah orang yang dilayani.",
+   "Mode adalah bidang, bukan alat.",
+   "Dokter dan penjahit sama-sama memakai alat kerja.",
+   "Kemeja adalah hasil kerja penjahit."
+  ],
+  "hints": [
+   "Buat kalimat yang menghubungkan pasangan pertama.",
+   "\"Dokter bekerja memakai stetoskop.\"",
+   "Ganti dokter dengan penjahit pada kalimat itu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-02",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Haus : minum = mengantuk : …",
+  "options": [
+   {
+    "text": "Malam"
+   },
+   {
+    "text": "Lelah"
+   },
+   {
+    "text": "Tidur"
+   },
+   {
+    "text": "Kasur"
+   },
+   {
+    "text": "Mimpi"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Hubungannya keadaan dan tindakan yang mengatasinya.",
+  "optionExplanations": [
+   "Malam adalah waktu, bukan tindakan.",
+   "Lelah adalah keadaan yang mirip penyebabnya.",
+   "Tidur adalah tindakan yang mengatasi rasa kantuk.",
+   "Kasur adalah tempat atau alat.",
+   "Mimpi terjadi saat tidur."
+  ],
+  "hints": [
+   "Pasangan pertama: keadaan dan tindakan.",
+   "\"Haus diatasi dengan minum.\"",
+   "Mengantuk diatasi dengan apa?"
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-03",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Bibit : pohon = telur : …",
+  "options": [
+   {
+    "text": "Dadar"
+   },
+   {
+    "text": "Sarang"
+   },
+   {
+    "text": "Protein"
+   },
+   {
+    "text": "Ayam"
+   },
+   {
+    "text": "Cangkang"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Hubungannya tahap awal dan bentuk dewasanya.",
+  "optionExplanations": [
+   "Telur dadar adalah olahan, bukan pertumbuhan.",
+   "Sarang adalah tempat telur.",
+   "Protein adalah kandungan telur.",
+   "Telur tumbuh menjadi ayam, seperti bibit menjadi pohon.",
+   "Cangkang adalah bagian dari telur."
+  ],
+  "hints": [
+   "Lihat urutan waktunya.",
+   "\"Bibit tumbuh menjadi pohon.\"",
+   "Cari yang merupakan hasil pertumbuhan alami."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-04",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "medium",
+  "question": "Kata : kalimat : paragraf = …",
+  "options": [
+   {
+    "text": "Siang : malam : hari"
+   },
+   {
+    "text": "Hari : minggu : bulan"
+   },
+   {
+    "text": "Buku : rak : perpustakaan"
+   },
+   {
+    "text": "Bulan : hari : tahun"
+   },
+   {
+    "text": "Meter : liter : gram"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Setiap unsur menjadi penyusun unsur berikutnya, dari kecil ke besar.",
+  "optionExplanations": [
+   "Siang dan malam setingkat.",
+   "Hari menyusun minggu, minggu menyusun bulan.",
+   "Rak tidak tersusun dari buku sebagai unsur pembentuk.",
+   "Urutannya tidak dari kecil ke besar.",
+   "Ketiganya satuan dari besaran berbeda."
+  ],
+  "hints": [
+   "Ada tiga unsur, cari arah ukurannya.",
+   "Kecil → sedang → besar, dan saling menyusun.",
+   "Coret pilihan yang urutannya acak."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-05",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Hemat : boros = lancar : …",
+  "options": [
+   {
+    "text": "Mudah"
+   },
+   {
+    "text": "Cepat"
+   },
+   {
+    "text": "Mulus"
+   },
+   {
+    "text": "Tersendat"
+   },
+   {
+    "text": "Deras"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Hubungannya antonim atau lawan kata.",
+  "optionExplanations": [
+   "Mudah bukan lawan lancar.",
+   "Cepat hampir searah dengan lancar.",
+   "Mulus bersinonim dengan lancar.",
+   "Lawan kata lancar.",
+   "Deras menggambarkan aliran yang kuat."
+  ],
+  "hints": [
+   "Bandingkan arti dua kata pertama.",
+   "Hemat dan boros berlawanan.",
+   "Cari lawan kata lancar."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-06",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "medium",
+  "question": "Sutradara : film = arsitek : …",
+  "options": [
+   {
+    "text": "Klien"
+   },
+   {
+    "text": "Kontraktor"
+   },
+   {
+    "text": "Semen"
+   },
+   {
+    "text": "Penggaris"
+   },
+   {
+    "text": "Bangunan"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Hubungannya pengarah karya dan karya yang dihasilkan.",
+  "optionExplanations": [
+   "Klien adalah pemberi tugas.",
+   "Kontraktor adalah rekan pelaksana.",
+   "Semen adalah bahan bangunan.",
+   "Penggaris adalah alat kerja.",
+   "Karya akhir dari rancangan arsitek."
+  ],
+  "hints": [
+   "Apa yang dihasilkan sutradara?",
+   "\"Sutradara mewujudkan film.\"",
+   "Tanyakan hasil akhir, bukan alat atau bahan."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-07",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "hard",
+  "question": "Kemarau : kekeringan = … : …",
+  "options": [
+   {
+    "text": "Laut : ombak besar"
+   },
+   {
+    "text": "Awan : langit biru"
+   },
+   {
+    "text": "Payung : hujan deras"
+   },
+   {
+    "text": "Banjir : hujan lebat"
+   },
+   {
+    "text": "Hujan lebat : banjir"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Hubungannya sebab dan akibat dengan urutan sebab lebih dulu.",
+  "optionExplanations": [
+   "Laut adalah tempat terjadinya ombak.",
+   "Awan berada di langit, bukan penyebabnya.",
+   "Payung adalah alat pelindung.",
+   "Urutan sebab dan akibatnya terbalik.",
+   "Kondisi cuaca dan akibat yang mungkin timbul."
+  ],
+  "hints": [
+   "Tentukan mana sebab dan mana akibat.",
+   "Sebab : akibat, urutannya harus sama.",
+   "Hati-hati dengan pasangan yang benar tetapi terbalik."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analogi-verbal-08",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "medium",
+  "question": "Mikroskop : sel = teleskop : …",
+  "options": [
+   {
+    "text": "Observatorium"
+   },
+   {
+    "text": "Lensa"
+   },
+   {
+    "text": "Jauh"
+   },
+   {
+    "text": "Astronom"
+   },
+   {
+    "text": "Bintang"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Hubungannya alat dan objek yang diamati.",
+  "optionExplanations": [
+   "Observatorium adalah tempatnya.",
+   "Lensa adalah bagian dari alat.",
+   "Jauh adalah sifat jaraknya.",
+   "Astronom adalah penggunanya.",
+   "Teleskop dipakai mengamati benda langit."
+  ],
+  "hints": [
+   "Apa yang dilihat melalui mikroskop?",
+   "\"Mikroskop dipakai mengamati sel.\"",
+   "Cari objek, bukan pengguna atau tempat."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-01",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Semua peserta membawa kartu. Dimas adalah peserta. Simpulannya …",
+  "options": [
+   {
+    "text": "Dimas tidak membawa kartu"
+   },
+   {
+    "text": "Dimas mungkin membawa kartu"
+   },
+   {
+    "text": "Dimas membawa kartu"
+   },
+   {
+    "text": "Semua pembawa kartu adalah peserta"
+   },
+   {
+    "text": "Hanya Dimas yang membawa kartu"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Jika semua A adalah B dan x adalah A, maka x adalah B.",
+  "optionExplanations": [
+   "Bertentangan dengan premis.",
+   "Simpulannya pasti, bukan kemungkinan.",
+   "Dimas termasuk kelompok peserta.",
+   "Premis tidak berlaku terbalik.",
+   "Semua peserta membawa kartu."
+  ],
+  "hints": [
+   "Dimas berada di dalam kelompok mana?",
+   "Semua A → B, x di dalam A, maka x → B.",
+   "Tulis: peserta → membawa kartu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-02",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Semua besi menghantarkan listrik. Tidak ada kayu yang menghantarkan listrik. Simpulannya …",
+  "options": [
+   {
+    "text": "Semua penghantar listrik adalah besi"
+   },
+   {
+    "text": "Tidak ada kayu yang termasuk besi"
+   },
+   {
+    "text": "Tidak dapat disimpulkan apa pun"
+   },
+   {
+    "text": "Sebagian kayu termasuk besi"
+   },
+   {
+    "text": "Semua yang bukan besi adalah kayu"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Besi ada di dalam kelompok penghantar, sedangkan kayu seluruhnya di luar. Keduanya tidak beririsan.",
+  "optionExplanations": [
+   "Premis tidak berlaku terbalik.",
+   "Jika ada kayu yang besi, kayu itu menghantarkan listrik.",
+   "Kedua premis cukup untuk satu simpulan pasti.",
+   "Bertentangan dengan kedua premis.",
+   "Ada benda lain selain besi dan kayu."
+  ],
+  "hints": [
+   "Gambar tiga lingkaran.",
+   "A di dalam B, C di luar B, maka A dan C terpisah.",
+   "Letakkan besi di dalam lingkaran penghantar."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-03",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Jika lampu merah menyala, mesin berhenti. Mesin tidak berhenti. Simpulannya …",
+  "options": [
+   {
+    "text": "Lampu merah mungkin menyala"
+   },
+   {
+    "text": "Lampu merah menyala"
+   },
+   {
+    "text": "Mesin akan segera berhenti"
+   },
+   {
+    "text": "Lampu merah tidak menyala"
+   },
+   {
+    "text": "Mesin sedang rusak"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Jika P maka Q. Tidak Q, maka tidak P.",
+  "optionExplanations": [
+   "Kemungkinan itu sudah tertutup oleh premis.",
+   "Jika menyala, mesin pasti berhenti.",
+   "Premis tidak membahas masa depan.",
+   "Bentuk ini disebut modus tollens.",
+   "Tidak ada informasi tentang kerusakan."
+  ],
+  "hints": [
+   "Akibatnya tidak terjadi.",
+   "P → Q setara dengan bukan Q → bukan P.",
+   "P = lampu menyala, Q = mesin berhenti."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-04",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Sebagian pegawai baru adalah lulusan teknik. Semua lulusan teknik memahami statistika. Simpulannya …",
+  "options": [
+   {
+    "text": "Semua pegawai baru memahami statistika"
+   },
+   {
+    "text": "Sebagian lulusan teknik tidak memahami statistika"
+   },
+   {
+    "text": "Semua yang memahami statistika lulusan teknik"
+   },
+   {
+    "text": "Sebagian pegawai baru memahami statistika"
+   },
+   {
+    "text": "Pegawai baru lainnya tidak memahami statistika"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Sebagian A adalah B dan semua B adalah C, maka sebagian A adalah C.",
+  "optionExplanations": [
+   "Hanya sebagian yang diketahui lulusan teknik.",
+   "Bertentangan dengan premis kedua.",
+   "Premis tidak berlaku terbalik.",
+   "Pegawai baru yang lulusan teknik pasti memahaminya.",
+   "Tidak ada informasi tentang pegawai lain."
+  ],
+  "hints": [
+   "Ada kata \"sebagian\" di premis.",
+   "Bila satu premis memakai \"sebagian\", simpulannya juga \"sebagian\".",
+   "Ikuti kelompok kecil itu: pegawai baru → teknik → statistika."
+  ],
+  "quickMethod": "Premis berisi \"sebagian\"? Coret semua simpulan yang memakai \"semua\".",
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-05",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Jika anggaran cair, proyek dimulai. Jika proyek dimulai, tenaga kerja direkrut. Hari ini anggaran cair. Simpulannya …",
+  "options": [
+   {
+    "text": "Anggaran cair karena ada tenaga kerja"
+   },
+   {
+    "text": "Proyek akan segera selesai"
+   },
+   {
+    "text": "Tenaga kerja sudah cukup banyak"
+   },
+   {
+    "text": "Tenaga kerja direkrut"
+   },
+   {
+    "text": "Proyek belum tentu dimulai"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "P → Q dan Q → R, maka P → R.",
+  "optionExplanations": [
+   "Arah sebabnya terbalik.",
+   "Premis tidak membahas penyelesaian.",
+   "Tidak ada informasi jumlah.",
+   "Rantai kedua premis berjalan sampai akhir.",
+   "Anggaran cair membuat proyek pasti dimulai."
+  ],
+  "hints": [
+   "Sambungkan kedua syarat.",
+   "P → Q → R.",
+   "Mulai dari \"anggaran cair\" lalu ikuti panahnya."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-06",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "hard",
+  "question": "Semua anggota koperasi membayar iuran. Sebagian pedagang tidak membayar iuran. Simpulannya …",
+  "options": [
+   {
+    "text": "Sebagian anggota koperasi tidak membayar"
+   },
+   {
+    "text": "Sebagian pedagang bukan anggota koperasi"
+   },
+   {
+    "text": "Sebagian anggota koperasi bukan pedagang"
+   },
+   {
+    "text": "Semua yang membayar iuran anggota koperasi"
+   },
+   {
+    "text": "Semua pedagang bukan anggota koperasi"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Anggota → membayar. Tidak membayar → bukan anggota. Berlaku untuk sebagian pedagang tersebut.",
+  "optionExplanations": [
+   "Bertentangan dengan premis pertama.",
+   "Yang tidak membayar pasti bukan anggota.",
+   "Tidak ada informasi yang memastikan hal ini.",
+   "Premis tidak berlaku terbalik.",
+   "Hanya sebagian yang diketahui tidak membayar."
+  ],
+  "hints": [
+   "Balik premis pertama dengan kontraposisi.",
+   "Tidak membayar → bukan anggota.",
+   "Terapkan pada \"sebagian pedagang\" itu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-07",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Rapat dilaksanakan atau surat edaran diterbitkan. Rapat tidak dilaksanakan. Simpulannya …",
+  "options": [
+   {
+    "text": "Rapat akan dijadwalkan ulang"
+   },
+   {
+    "text": "Rapat dan surat edaran dibatalkan"
+   },
+   {
+    "text": "Surat edaran diterbitkan"
+   },
+   {
+    "text": "Tidak ada yang dapat dipastikan"
+   },
+   {
+    "text": "Surat edaran tidak diterbitkan"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "P atau Q. Tidak P, maka Q.",
+  "optionExplanations": [
+   "Premis tidak membahas penjadwalan.",
+   "Bertentangan dengan premis pertama.",
+   "Salah satu harus terjadi, maka yang tersisa pasti terjadi.",
+   "Kedua premis cukup untuk satu simpulan.",
+   "Jika keduanya tidak terjadi, premis pertama salah."
+  ],
+  "hints": [
+   "Premis pertama memakai kata \"atau\".",
+   "P atau Q, bukan P → Q.",
+   "Coret pilihan yang sudah pasti tidak terjadi."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-silogisme-08",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Jika Andi lembur, ia pulang malam. Andi pulang malam. Pernyataan yang benar adalah …",
+  "options": [
+   {
+    "text": "Andi belum tentu lembur"
+   },
+   {
+    "text": "Andi selalu pulang malam"
+   },
+   {
+    "text": "Andi lembur setiap hari"
+   },
+   {
+    "text": "Andi pasti tidak lembur"
+   },
+   {
+    "text": "Andi pasti lembur"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Dari P → Q dan Q, tidak ada simpulan pasti tentang P.",
+  "optionExplanations": [
+   "Ia bisa pulang malam karena sebab lain.",
+   "Premis tidak membahas kebiasaan.",
+   "Premis tidak membahas setiap hari.",
+   "Premis tidak menutup kemungkinan lembur.",
+   "Menyimpulkan sebab dari akibat adalah kekeliruan."
+  ],
+  "hints": [
+   "Akibatnya terjadi. Apakah sebabnya pasti?",
+   "P → Q dan Q tidak memastikan P.",
+   "Bayangkan alasan lain untuk pulang malam."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-01",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "easy",
+  "question": "Catatan empat minggu menunjukkan antrean loket selalu paling panjang pada hari Senin. Generalisasi terbaik adalah …",
+  "options": [
+   {
+    "text": "Pegawai bekerja lebih lambat pada hari Senin"
+   },
+   {
+    "text": "Antrean pasti terpanjang setiap Senin selamanya"
+   },
+   {
+    "text": "Loket sebaiknya ditutup setiap hari Senin"
+   },
+   {
+    "text": "Antrean hari Senin disebabkan oleh libur panjang"
+   },
+   {
+    "text": "Antrean cenderung lebih panjang pada hari Senin"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Generalisasi induktif bersifat \"cenderung\" dan sebatas data yang diamati.",
+  "optionExplanations": [
+   "Data hanya mencatat panjang antrean.",
+   "Data empat minggu tidak menjamin selamanya.",
+   "Ini saran, bukan generalisasi.",
+   "Penyebabnya tidak ada dalam data.",
+   "Sesuai pola data dan tidak berlebihan."
+  ],
+  "hints": [
+   "Simpulan induktif tidak bersifat mutlak.",
+   "Cari kata \"cenderung\" yang sesuai data.",
+   "Coret pilihan yang menambah penyebab."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-02",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "medium",
+  "question": "Tiga desa yang memasang lampu jalan mengalami penurunan kecelakaan malam. Desa keempat dengan kondisi serupa akan memasang lampu. Simpulan yang paling didukung adalah …",
+  "options": [
+   {
+    "text": "Lampu adalah satu-satunya sebab penurunan"
+   },
+   {
+    "text": "Desa lain wajib memasang lampu jalan"
+   },
+   {
+    "text": "Kecelakaan malam di sana mungkin turun"
+   },
+   {
+    "text": "Kecelakaan malam di sana pasti hilang"
+   },
+   {
+    "text": "Kecelakaan siang di sana ikut menurun"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Kesamaan kondisi memperkuat dugaan, tetapi tetap bersifat kemungkinan.",
+  "optionExplanations": [
+   "Faktor lain belum disingkirkan.",
+   "Ini kebijakan, bukan simpulan data.",
+   "Pola serupa mendukung kemungkinan, bukan kepastian.",
+   "Data menunjukkan penurunan, bukan hilang.",
+   "Data hanya membahas malam hari."
+  ],
+  "hints": [
+   "Kondisi desa keempat serupa.",
+   "Pola + kemiripan → kemungkinan.",
+   "Perhatikan kata \"pasti\" dan \"satu-satunya\"."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-03",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "hard",
+  "question": "Semua sampel air dari lima sumur di sisi timur berwarna keruh, sedangkan tiga sumur di sisi barat jernih. Informasi yang paling memperkuat dugaan bahwa letak memengaruhi kekeruhan adalah …",
+  "options": [
+   {
+    "text": "Sumur di sisi barat digali lebih dahulu"
+   },
+   {
+    "text": "Pengambilan sampel dilakukan pagi hari"
+   },
+   {
+    "text": "Warga timur lebih banyak daripada barat"
+   },
+   {
+    "text": "Sepuluh sumur timur lainnya juga keruh"
+   },
+   {
+    "text": "Air keruh dapat dijernihkan dengan saringan"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Dugaan induktif menguat bila sampel yang mendukung bertambah.",
+  "optionExplanations": [
+   "Justru memberi penjelasan lain, yaitu usia.",
+   "Waktu yang sama tidak membedakan kedua sisi.",
+   "Tidak langsung berkaitan dengan kekeruhan.",
+   "Menambah jumlah bukti untuk pola yang sama.",
+   "Membahas penanganan, bukan pola letak."
+  ],
+  "hints": [
+   "Apa yang membuat pola lebih meyakinkan?",
+   "Tambahan data yang searah memperkuat generalisasi.",
+   "Coret pilihan yang membuka penyebab lain."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-04",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "medium",
+  "question": "Dari 200 responden yang dipilih acak di satu kota, 70 persen memilih layanan daring. Simpulan paling hati-hati adalah …",
+  "options": [
+   {
+    "text": "Sebagian besar warga Indonesia memilih layanan daring"
+   },
+   {
+    "text": "Layanan tatap muka sudah tidak dibutuhkan lagi"
+   },
+   {
+    "text": "Responden muda lebih menyukai layanan daring"
+   },
+   {
+    "text": "Tepat 70 persen warga kota memilih layanan daring"
+   },
+   {
+    "text": "Sebagian besar warga kota itu condong ke layanan daring"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Simpulan dibatasi pada kelompok asal sampel dan tidak dinyatakan sebagai angka pasti.",
+  "optionExplanations": [
+   "Sampelnya hanya satu kota.",
+   "Masih ada 30 persen yang memilih lain.",
+   "Data usia tidak disebutkan.",
+   "Sampel tidak memberi angka tepat bagi seluruh warga.",
+   "Sampel acak mewakili kota tersebut."
+  ],
+  "hints": [
+   "Dari mana sampelnya diambil?",
+   "Jangan melampaui populasi asal sampel.",
+   "Coret simpulan untuk seluruh Indonesia."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-05",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "easy",
+  "question": "Pola pengiriman gudang: hari 1 kirim 12, hari 2 kirim 15, hari 3 kirim 18, hari 4 kirim 21. Jika pola berlanjut, hari ke-7 kirim …",
+  "options": [
+   {
+    "text": "30"
+   },
+   {
+    "text": "28"
+   },
+   {
+    "text": "33"
+   },
+   {
+    "text": "27"
+   },
+   {
+    "text": "24"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Kenaikan tetap 3 per hari. Dari hari ke-1 ke hari ke-7 ada 6 kenaikan, jadi 12 + 18 = 30.",
+  "optionExplanations": [
+   "12 + 6 × 3 = 30.",
+   "Kenaikan per hari adalah 3, bukan sekitar 2.",
+   "Ini jumlah untuk hari ke-8.",
+   "Ini jumlah untuk hari ke-6.",
+   "Ini jumlah untuk hari ke-5."
+  ],
+  "hints": [
+   "Hitung selisih antarhari.",
+   "Hari ke-n = 12 + (n − 1) × 3.",
+   "Untuk hari ke-7, ada 6 kali kenaikan."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-06",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "hard",
+  "question": "\"Setiap kali pelatihan diadakan, kesalahan input menurun. Bulan ini tidak ada pelatihan, dan kesalahan naik.\" Pernyataan yang melemahkan dugaan bahwa pelatihan menurunkan kesalahan adalah …",
+  "options": [
+   {
+    "text": "Pegawai menilai pelatihan itu bermanfaat"
+   },
+   {
+    "text": "Kesalahan dihitung dengan cara yang sama"
+   },
+   {
+    "text": "Bulan ini sistem input diganti versi baru"
+   },
+   {
+    "text": "Materi pelatihan membahas cara input data"
+   },
+   {
+    "text": "Pelatihan dihadiri hampir seluruh pegawai"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Penjelasan lain yang masuk akal melemahkan dugaan sebab akibat.",
+  "optionExplanations": [
+   "Searah dengan dugaan awal.",
+   "Membuat perbandingan makin dapat dipercaya.",
+   "Ada penyebab lain untuk kenaikan kesalahan.",
+   "Justru mendukung pengaruh pelatihan.",
+   "Justru mendukung pengaruh pelatihan."
+  ],
+  "hints": [
+   "Cari penyebab lain bagi kenaikan kesalahan.",
+   "Penjelasan alternatif melemahkan dugaan.",
+   "Coret pilihan yang membuat pelatihan tampak makin efektif."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-07",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "medium",
+  "question": "Angsa pertama hingga keseratus yang diamati di danau A berwarna putih. Kesalahan berpikir terjadi jika disimpulkan bahwa …",
+  "options": [
+   {
+    "text": "Semua angsa di dunia pasti berwarna putih"
+   },
+   {
+    "text": "Angsa berikutnya di danau A mungkin putih"
+   },
+   {
+    "text": "Angsa di danau A umumnya berwarna putih"
+   },
+   {
+    "text": "Belum ditemukan angsa hitam di danau A"
+   },
+   {
+    "text": "Pengamatan di danau lain masih diperlukan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Generalisasi tergesa-gesa terjadi saat simpulan melampaui cakupan data.",
+  "optionExplanations": [
+   "Generalisasi terlalu luas dari satu danau.",
+   "Simpulan ini bersifat kemungkinan.",
+   "Simpulan ini sesuai data.",
+   "Pernyataan ini sesuai pengamatan.",
+   "Sikap hati-hati yang tepat."
+  ],
+  "hints": [
+   "Soal mencari simpulan yang keliru.",
+   "Bandingkan cakupan data dan cakupan simpulan.",
+   "Data hanya berasal dari satu danau."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-penalaran-induktif-08",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "penalaran-induktif",
+  "difficulty": "easy",
+  "question": "Tiap kali promosi gratis ongkir berjalan, penjualan toko naik sekitar 20 persen. Rencana paling masuk akal berdasarkan pola itu adalah …",
+  "options": [
+   {
+    "text": "Menaikkan harga saat promosi berjalan"
+   },
+   {
+    "text": "Menghapus semua promosi selain ongkir"
+   },
+   {
+    "text": "Menghentikan penjualan di luar promosi"
+   },
+   {
+    "text": "Menambah stok saat promosi berikutnya"
+   },
+   {
+    "text": "Menargetkan kenaikan 100 persen nanti"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Rencana yang baik mengikuti pola yang teramati tanpa berlebihan.",
+  "optionExplanations": [
+   "Pengaruh harga tidak diketahui.",
+   "Data tidak membandingkan jenis promosi.",
+   "Data tidak mendukung penghentian.",
+   "Mengantisipasi kenaikan yang cenderung berulang.",
+   "Tidak didukung pola 20 persen."
+  ],
+  "hints": [
+   "Apa yang biasanya terjadi saat promosi?",
+   "Gunakan pola untuk mengantisipasi.",
+   "Kenaikan penjualan membutuhkan persiapan apa?"
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-01",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "Lima tamu tiba berurutan. Beni tiba sebelum Citra. Dodi tiba setelah Citra. Andi tiba paling awal. Eka tiba paling akhir. Siapa yang tiba ketiga?",
+  "options": [
+   {
+    "text": "Eka"
+   },
+   {
+    "text": "Citra"
+   },
+   {
+    "text": "Dodi"
+   },
+   {
+    "text": "Beni"
+   },
+   {
+    "text": "Andi"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Kunci posisi 1 dan 5 dulu, lalu susun Beni, Citra, Dodi di tengah.",
+  "optionExplanations": [
+   "Eka tiba terakhir.",
+   "Urutannya Andi, Beni, Citra, Dodi, Eka.",
+   "Dodi tiba keempat.",
+   "Beni tiba kedua.",
+   "Andi tiba pertama."
+  ],
+  "hints": [
+   "Mulai dari informasi yang pasti.",
+   "Buat lima kotak, isi posisi pertama dan terakhir.",
+   "Andi = 1, Eka = 5. Tersisa urutan Beni < Citra < Dodi."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-02",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "medium",
+  "question": "Empat pegawai duduk di kursi 1–4 dari kiri ke kanan. Rudi tidak duduk di ujung. Sari tepat di kiri Rudi. Tono berada di kursi 4. Umar di kursi …",
+  "options": [
+   {
+    "text": "Pasti di kursi nomor 1 saja"
+   },
+   {
+    "text": "Pasti di kursi nomor 2 saja"
+   },
+   {
+    "text": "Pasti di kursi nomor 3 saja"
+   },
+   {
+    "text": "Kursi 4, tepat di samping Rudi"
+   },
+   {
+    "text": "3 atau 1, bergantung posisi Sari"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Kemungkinan 1: Sari 1, Rudi 2, Umar 3, Tono 4. Kemungkinan 2: Umar 1, Sari 2, Rudi 3, Tono 4.",
+  "optionExplanations": [
+   "Bila Rudi di kursi 2, Umar di kursi 3.",
+   "Kursi 2 selalu ditempati Sari atau Rudi.",
+   "Bila Rudi di kursi 3, Umar di kursi 1.",
+   "Kursi 4 sudah ditempati Tono.",
+   "Rudi bisa di kursi 2 atau 3, jadi Umar di 3 atau 1."
+  ],
+  "hints": [
+   "Rudi hanya mungkin di kursi 2 atau 3.",
+   "Coba kedua kemungkinan satu per satu.",
+   "Jika Rudi di 2, Sari di 1. Lalu sisa kursinya untuk siapa?"
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-03",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "medium",
+  "question": "Rapat A, B, C, D diadakan Senin sampai Kamis, satu rapat per hari. A tepat sehari sebelum B. D bukan hari Senin dan bukan hari Kamis. C diadakan hari Senin. Rapat B diadakan hari …",
+  "options": [
+   {
+    "text": "Kamis"
+   },
+   {
+    "text": "Senin"
+   },
+   {
+    "text": "Belum dapat ditentukan"
+   },
+   {
+    "text": "Selasa"
+   },
+   {
+    "text": "Rabu"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "D bisa Selasa atau Rabu. Bila D Rabu, A dan B tidak berurutan. Jadi D Selasa, A Rabu, B Kamis.",
+  "optionExplanations": [
+   "C Senin, D Selasa, A Rabu, B Kamis.",
+   "Senin sudah ditempati C.",
+   "Syarat menghasilkan satu susunan saja.",
+   "Selasa ditempati D.",
+   "Rabu ditempati A."
+  ],
+  "hints": [
+   "C sudah pasti di hari Senin.",
+   "Pasangan A–B butuh dua hari berurutan.",
+   "Uji D di Selasa, lalu D di Rabu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-04",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "Lima kotak ditumpuk. Merah tepat di atas biru. Hijau paling bawah. Kuning di atas merah. Putih paling atas. Kotak kedua dari bawah adalah …",
+  "options": [
+   {
+    "text": "Putih"
+   },
+   {
+    "text": "Biru"
+   },
+   {
+    "text": "Kuning"
+   },
+   {
+    "text": "Hijau"
+   },
+   {
+    "text": "Merah"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Hijau paling bawah dan putih paling atas. Di antaranya, dari bawah: biru, merah, kuning.",
+  "optionExplanations": [
+   "Putih paling atas.",
+   "Dari bawah: hijau, biru, merah, kuning, putih.",
+   "Kuning berada keempat dari bawah.",
+   "Hijau paling bawah.",
+   "Merah berada ketiga dari bawah."
+  ],
+  "hints": [
+   "Isi posisi paling atas dan paling bawah.",
+   "Gambar lima kotak bertumpuk.",
+   "Urutan ketiga lainnya: kuning > merah > biru."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-05",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "medium",
+  "question": "Ani, Budi, Cici, Dani, Eko, dan Fani duduk melingkar dengan jarak sama. Ani berhadapan dengan Budi. Cici tepat di kanan Ani dan berhadapan dengan Dani. Orang yang berhadapan dengan Eko adalah …",
+  "options": [
+   {
+    "text": "Dani"
+   },
+   {
+    "text": "Fani"
+   },
+   {
+    "text": "Budi"
+   },
+   {
+    "text": "Cici"
+   },
+   {
+    "text": "Ani"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Meja berisi tiga pasang yang berhadapan: Ani–Budi, Cici–Dani, dan sisanya Eko–Fani.",
+  "optionExplanations": [
+   "Dani berhadapan dengan Cici.",
+   "Dua pasangan sudah terisi, dua orang tersisa pasti berhadapan.",
+   "Budi berhadapan dengan Ani.",
+   "Cici berhadapan dengan Dani.",
+   "Ani berhadapan dengan Budi."
+  ],
+  "hints": [
+   "Enam kursi melingkar berarti tiga pasang berhadapan.",
+   "Tulis pasangan yang sudah diketahui.",
+   "Siapa dua orang yang belum berpasangan?"
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-06",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "hard",
+  "question": "Jika P dipilih, Q harus dipilih. R dan Q tidak boleh dipilih bersama. S dipilih hanya jika R dipilih. Bila P dipilih, yang pasti benar adalah …",
+  "options": [
+   {
+    "text": "R dan S dipilih"
+   },
+   {
+    "text": "Q tidak dipilih"
+   },
+   {
+    "text": "S tidak dipilih"
+   },
+   {
+    "text": "S ikut dipilih"
+   },
+   {
+    "text": "R ikut dipilih"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Rangkaikan syarat: P membuat Q terpilih, Q menyingkirkan R, dan tanpa R maka S tidak bisa dipilih.",
+  "optionExplanations": [
+   "Keduanya tertutup karena Q terpilih.",
+   "P mengharuskan Q.",
+   "P → Q → bukan R → bukan S.",
+   "S membutuhkan R.",
+   "Q dan R tidak boleh bersama."
+  ],
+  "hints": [
+   "Ubah setiap syarat menjadi panah.",
+   "P → Q, Q → bukan R, S → R.",
+   "Mulai dari P lalu ikuti rantainya."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-07",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "Nilai Wira lebih tinggi daripada Yani. Nilai Zaki lebih rendah daripada Yani. Nilai Vina lebih tinggi daripada Wira. Selisih urutan terbesar ada pada …",
+  "options": [
+   {
+    "text": "Wira dan Zaki"
+   },
+   {
+    "text": "Vina dan Wira"
+   },
+   {
+    "text": "Wira dan Yani"
+   },
+   {
+    "text": "Vina dan Yani"
+   },
+   {
+    "text": "Vina dan Zaki"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Urutannya Vina > Wira > Yani > Zaki.",
+  "optionExplanations": [
+   "Selisihnya dua peringkat.",
+   "Selisihnya satu peringkat.",
+   "Selisihnya satu peringkat.",
+   "Selisihnya dua peringkat.",
+   "Vina tertinggi, Zaki terendah."
+  ],
+  "hints": [
+   "Susun dari tertinggi ke terendah.",
+   "Gabungkan semua tanda lebih besar.",
+   "Wira > Yani > Zaki, lalu letakkan Vina."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "b-analitis-08",
+  "bank": "belajar",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "hard",
+  "question": "Tiga dokter berjaga Senin sampai Sabtu, masing-masing dua hari yang tidak berurutan. Dokter X berjaga Senin dan Rabu. Dokter Y berjaga Kamis. Hari kedua dokter Y adalah …",
+  "options": [
+   {
+    "text": "Sabtu"
+   },
+   {
+    "text": "Selasa"
+   },
+   {
+    "text": "Selasa atau Sabtu"
+   },
+   {
+    "text": "Jumat"
+   },
+   {
+    "text": "Rabu"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Hari tersisa Selasa, Jumat, Sabtu. Jumat gugur karena berurutan dengan Kamis. Bila Y mengambil Selasa, Z mendapat Jumat dan Sabtu yang berurutan. Jadi Y berjaga Sabtu.",
+  "optionExplanations": [
+   "Dokter Z mendapat Selasa dan Jumat, semua syarat terpenuhi.",
+   "Dokter Z akan mendapat Jumat dan Sabtu yang berurutan.",
+   "Pilihan Selasa membuat jadwal dokter Z melanggar syarat.",
+   "Jumat berurutan dengan Kamis.",
+   "Rabu sudah menjadi milik dokter X."
+  ],
+  "hints": [
+   "Hapus dulu hari milik X.",
+   "Cek juga jadwal dokter Z, bukan hanya Y.",
+   "Jumat gugur. Uji Selasa, lalu uji Sabtu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ }
+]

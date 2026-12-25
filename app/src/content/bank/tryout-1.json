@@ -1,0 +1,6519 @@
+[
+ {
+  "id": "p1-001",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "medium",
+  "question": "Perda diduga bertentangan dengan undang-undang. Lembaga penguji yang berwenang menurut UUD 1945 adalah …",
+  "options": [
+   {
+    "text": "MA"
+   },
+   {
+    "text": "MK"
+   },
+   {
+    "text": "DPR"
+   },
+   {
+    "text": "MPR"
+   },
+   {
+    "text": "KY"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Pasal 24A memberi MA kewenangan menguji aturan di bawah UU terhadap UU.",
+  "optionExplanations": [
+   "MA menguji aturan di bawah undang-undang.",
+   "MK menguji undang-undang terhadap UUD.",
+   "DPR membentuk undang-undang, tidak mengujinya.",
+   "MPR berwenang atas UUD.",
+   "KY menjaga perilaku hakim."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 24A ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-002",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "easy",
+  "question": "Siapa yang memutus sengketa hasil pemilu menurut Pasal 24C?",
+  "options": [
+   {
+    "text": "KPU"
+   },
+   {
+    "text": "DPR"
+   },
+   {
+    "text": "MK"
+   },
+   {
+    "text": "Bawaslu"
+   },
+   {
+    "text": "MA"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Bedakan perselisihan hasil di MK dari pengawasan proses oleh Bawaslu.",
+  "optionExplanations": [
+   "KPU menyelenggarakan pemilu.",
+   "DPR adalah lembaga legislatif.",
+   "MK memutus perselisihan hasil pemilu.",
+   "Bawaslu mengawasi proses pemilu.",
+   "MA tidak memutus sengketa hasil pemilu nasional."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 24C ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-003",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "hard",
+  "question": "Usulan perubahan pasal UUD harus diajukan sekurangnya berapa bagian dari seluruh anggota MPR?",
+  "options": [
+   {
+    "text": "1/3"
+   },
+   {
+    "text": "1/2"
+   },
+   {
+    "text": "1/4"
+   },
+   {
+    "text": "2/3"
+   },
+   {
+    "text": "3/4"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Pasal 37 membedakan syarat pengusulan 1/3 dan kuorum sidang 2/3.",
+  "optionExplanations": [
+   "Usul diajukan sekurang-kurangnya 1/3 anggota MPR.",
+   "Bukan syarat pengusulan.",
+   "Terlalu sedikit untuk syarat pengusulan.",
+   "2/3 adalah syarat kehadiran sidang.",
+   "Angka ini tidak dipakai dalam Pasal 37."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 37 ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-004",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "nkri",
+  "difficulty": "medium",
+  "question": "Menurut Pasal 37 ayat 5, apa yang tidak dapat diubah?",
+  "options": [
+   {
+    "text": "Susunan DPD"
+   },
+   {
+    "text": "Bentuk NKRI"
+   },
+   {
+    "text": "Masa jabatan presiden"
+   },
+   {
+    "text": "Jumlah kementerian"
+   },
+   {
+    "text": "Syarat calon presiden"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Klausul ini secara khusus melindungi bentuk Negara Kesatuan Republik Indonesia.",
+  "optionExplanations": [
+   "Dapat diubah melalui amendemen.",
+   "Satu-satunya hal yang dikunci dalam ayat 5.",
+   "Pernah diubah melalui amendemen.",
+   "Diatur melalui undang-undang.",
+   "Pernah diubah melalui amendemen."
+  ],
+  "hints": [
+   "Bedakan urusan pusat, daerah, dan bentuk negara.",
+   "Dalam negara kesatuan, wewenang daerah berasal dari pusat.",
+   "Coret pilihan yang memberi kedaulatan kepada daerah."
+  ],
+  "reference": "UUD 1945 Pasal 37 ayat 5",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-005",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "pilar-negara",
+  "difficulty": "easy",
+  "question": "Lembaga yang memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri adalah …",
+  "options": [
+   {
+    "text": "BPK"
+   },
+   {
+    "text": "Bappenas"
+   },
+   {
+    "text": "DPR"
+   },
+   {
+    "text": "KPK"
+   },
+   {
+    "text": "BI"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Pasal 23E menetapkan fungsi pemeriksaan tersebut pada BPK.",
+  "optionExplanations": [
+   "Badan Pemeriksa Keuangan bersifat bebas dan mandiri.",
+   "Bappenas merencanakan pembangunan.",
+   "DPR menerima hasil pemeriksaan BPK.",
+   "KPK memberantas korupsi.",
+   "BI menjaga stabilitas nilai rupiah."
+  ],
+  "hints": [
+   "Tentukan tugas atau kewenangan yang ditanyakan.",
+   "Pasangkan tiap lembaga dengan tugas utamanya.",
+   "Coret lembaga yang tugasnya sudah pasti berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 23E",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-006",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "pilar-negara",
+  "difficulty": "easy",
+  "question": "Siapa yang berwenang mengubah dan menetapkan UUD?",
+  "options": [
+   {
+    "text": "DPD"
+   },
+   {
+    "text": "MA"
+   },
+   {
+    "text": "MPR"
+   },
+   {
+    "text": "Presiden"
+   },
+   {
+    "text": "DPR"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Pasal 3 ayat 1 mengatur wewenang MPR.",
+  "optionExplanations": [
+   "DPD mewakili kepentingan daerah.",
+   "MA adalah lembaga peradilan.",
+   "MPR berwenang mengubah dan menetapkan UUD.",
+   "Presiden memegang kekuasaan pemerintahan.",
+   "DPR membentuk undang-undang."
+  ],
+  "hints": [
+   "Tentukan tugas atau kewenangan yang ditanyakan.",
+   "Pasangkan tiap lembaga dengan tugas utamanya.",
+   "Coret lembaga yang tugasnya sudah pasti berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 3 ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-007",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "pilar-negara",
+  "difficulty": "medium",
+  "question": "Presiden memberi grasi dengan memperhatikan pertimbangan …",
+  "options": [
+   {
+    "text": "MK"
+   },
+   {
+    "text": "MPR"
+   },
+   {
+    "text": "MA"
+   },
+   {
+    "text": "DPR"
+   },
+   {
+    "text": "DPD"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Pasal 14 memasangkan grasi dan rehabilitasi dengan MA, amnesti dan abolisi dengan DPR.",
+  "optionExplanations": [
+   "MK tidak memberi pertimbangan grasi.",
+   "MPR tidak terlibat dalam grasi.",
+   "Grasi dan rehabilitasi memperhatikan pertimbangan MA.",
+   "DPR memberi pertimbangan amnesti dan abolisi.",
+   "DPD tidak terlibat dalam grasi."
+  ],
+  "hints": [
+   "Tentukan tugas atau kewenangan yang ditanyakan.",
+   "Pasangkan tiap lembaga dengan tugas utamanya.",
+   "Coret lembaga yang tugasnya sudah pasti berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 14 ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-008",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "pancasila",
+  "difficulty": "easy",
+  "question": "Sila yang paling langsung tercermin dalam pengambilan keputusan melalui musyawarah perwakilan adalah …",
+  "options": [
+   {
+    "text": "Ketiga"
+   },
+   {
+    "text": "Kedua"
+   },
+   {
+    "text": "Kelima"
+   },
+   {
+    "text": "Keempat"
+   },
+   {
+    "text": "Pertama"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Petunjuk utamanya adalah proses permusyawaratan melalui wakil.",
+  "optionExplanations": [
+   "Sila ketiga tentang persatuan.",
+   "Sila kedua tentang kemanusiaan.",
+   "Sila kelima tentang keadilan sosial.",
+   "Sila keempat menyebut permusyawaratan dan perwakilan.",
+   "Sila pertama tentang ketuhanan."
+  ],
+  "hints": [
+   "Cari inti tindakan atau peristiwa pada soal.",
+   "Kata kunci: ibadah, martabat, persatuan, musyawarah, pemerataan.",
+   "Cocokkan inti soal dengan satu kata kunci."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-009",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "pancasila",
+  "difficulty": "easy",
+  "question": "Anggaran lebih besar diberikan ke desa yang akses airnya paling buruk. Nilai paling menonjol adalah …",
+  "options": [
+   {
+    "text": "Kebebasan berserikat"
+   },
+   {
+    "text": "Persatuan wilayah"
+   },
+   {
+    "text": "Keadilan sosial"
+   },
+   {
+    "text": "Kedaulatan rakyat"
+   },
+   {
+    "text": "Kebebasan beragama"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Alokasi menurut kebutuhan mengurangi ketimpangan akses.",
+  "optionExplanations": [
+   "Tidak membahas organisasi.",
+   "Persatuan bukan fokus alokasi ini.",
+   "Yang paling membutuhkan didahulukan agar akses merata.",
+   "Tidak membahas kekuasaan rakyat.",
+   "Tidak membahas ibadah."
+  ],
+  "hints": [
+   "Cari inti tindakan atau peristiwa pada soal.",
+   "Kata kunci: ibadah, martabat, persatuan, musyawarah, pemerataan.",
+   "Cocokkan inti soal dengan satu kata kunci."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-010",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "easy",
+  "question": "Warga bebas beribadah menurut agama dan kepercayaannya. Jaminan khusus ini terdapat pada …",
+  "options": [
+   {
+    "text": "Pasal 33 ayat 3"
+   },
+   {
+    "text": "Pasal 27 ayat 1"
+   },
+   {
+    "text": "Pasal 30 ayat 1"
+   },
+   {
+    "text": "Pasal 29 ayat 2"
+   },
+   {
+    "text": "Pasal 31 ayat 1"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Pasal 29 ayat 2 menjamin kemerdekaan tiap penduduk untuk beragama dan beribadah.",
+  "optionExplanations": [
+   "Mengatur kekayaan alam.",
+   "Mengatur kesamaan di hadapan hukum.",
+   "Mengatur pertahanan dan keamanan.",
+   "Menjamin kemerdekaan beragama dan beribadah.",
+   "Mengatur hak atas pendidikan."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 29 ayat 2",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-011",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "nasionalisme",
+  "difficulty": "easy",
+  "question": "Apa makna pilihan bahasa Indonesia dalam Sumpah Pemuda bagi masyarakat multibahasa?",
+  "options": [
+   {
+    "text": "Pengutamaan satu etnis"
+   },
+   {
+    "text": "Jembatan antardaerah"
+   },
+   {
+    "text": "Pembatasan sastra daerah"
+   },
+   {
+    "text": "Penyeragaman adat"
+   },
+   {
+    "text": "Penghapusan bahasa ibu"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Bahasa persatuan memungkinkan komunikasi lintas kelompok sambil menjaga bahasa daerah.",
+  "optionExplanations": [
+   "Bahasa Indonesia tidak berasal dari pengutamaan satu etnis.",
+   "Bahasa bersama menghubungkan semua daerah.",
+   "Sastra daerah tetap berkembang.",
+   "Yang dipersatukan bukan adatnya.",
+   "Bahasa ibu tetap dihormati."
+  ],
+  "hints": [
+   "Tentukan dulu apakah soal menanyakan sikap atau peristiwa.",
+   "Nasionalisme sehat = membela bangsa + menghormati pihak lain.",
+   "Coret pilihan yang merendahkan, menutup diri, atau pasif."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-012",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "sejarah",
+  "difficulty": "easy",
+  "question": "Peristiwa yang melahirkan Sumpah Pemuda adalah …",
+  "options": [
+   {
+    "text": "Konferensi Meja Bundar"
+   },
+   {
+    "text": "Sidang BPUPKI kedua"
+   },
+   {
+    "text": "Sidang PPKI pertama"
+   },
+   {
+    "text": "Kongres Pemuda I"
+   },
+   {
+    "text": "Kongres Pemuda II"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Ikrar dihasilkan pada Kongres Pemuda II, 28 Oktober 1928.",
+  "optionExplanations": [
+   "Berlangsung pada 1949.",
+   "Berlangsung pada Juli 1945.",
+   "Berlangsung pada 18 Agustus 1945.",
+   "Kongres pertama tahun 1926 belum menghasilkan ikrar.",
+   "Berlangsung 27–28 Oktober 1928."
+  ],
+  "hints": [
+   "Letakkan peristiwa pada garis waktu.",
+   "Tulis tahun, lalu bulan, untuk setiap pilihan.",
+   "Mulai dari peristiwa yang tanggalnya paling kamu yakini."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-013",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "sejarah",
+  "difficulty": "medium",
+  "question": "Apa arti penting perubahan rumusan sila pertama pada 18 Agustus 1945 bagi persatuan?",
+  "options": [
+   {
+    "text": "Mengakomodasi keberagaman bangsa"
+   },
+   {
+    "text": "Menghapus nilai ketuhanan"
+   },
+   {
+    "text": "Mengubah bentuk negara"
+   },
+   {
+    "text": "Menunda pengesahan UUD"
+   },
+   {
+    "text": "Menghapus hak beragama"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Kesepakatan menjaga penerimaan dasar negara oleh masyarakat majemuk.",
+  "optionExplanations": [
+   "Rumusan baru dapat diterima semua kelompok.",
+   "Nilai ketuhanan tetap ada.",
+   "Bentuk negara tidak berubah.",
+   "UUD disahkan pada hari yang sama.",
+   "Hak beragama tetap dijamin."
+  ],
+  "hints": [
+   "Letakkan peristiwa pada garis waktu.",
+   "Tulis tahun, lalu bulan, untuk setiap pilihan.",
+   "Mulai dari peristiwa yang tanggalnya paling kamu yakini."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-014",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bhinneka",
+  "difficulty": "easy",
+  "question": "Program budaya mana yang paling mencerminkan Bhinneka Tunggal Ika?",
+  "options": [
+   {
+    "text": "Satu adat wajib untuk semua"
+   },
+   {
+    "text": "Pentas bersama dengan ciri khas tiap daerah"
+   },
+   {
+    "text": "Pentas khusus budaya mayoritas"
+   },
+   {
+    "text": "Membatasi peserta menurut asal"
+   },
+   {
+    "text": "Melarang perpaduan budaya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Ruang bersama tetap memberi tempat untuk perbedaan.",
+  "optionExplanations": [
+   "Menyeragamkan budaya.",
+   "Tampil bersama tanpa kehilangan ciri khas.",
+   "Mengutamakan kelompok mayoritas.",
+   "Mendiskriminasi menurut asal.",
+   "Membatasi perkembangan budaya."
+  ],
+  "hints": [
+   "Tanyakan apakah perbedaan dihormati atau dihapus.",
+   "Toleransi = memberi ruang + tidak memaksa.",
+   "Coret pilihan yang menyeragamkan atau memisahkan."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-015",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "sejarah",
+  "difficulty": "easy",
+  "question": "Kapan Pancasila diperkenalkan dengan nama tersebut dalam pidato Soekarno di BPUPKI?",
+  "options": [
+   {
+    "text": "18 Agustus 1945"
+   },
+   {
+    "text": "17 Agustus 1945"
+   },
+   {
+    "text": "22 Juni 1945"
+   },
+   {
+    "text": "29 Mei 1945"
+   },
+   {
+    "text": "1 Juni 1945"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Bedakan pidato 1 Juni, Piagam Jakarta 22 Juni dan pengesahan UUD 18 Agustus.",
+  "optionExplanations": [
+   "Tanggal pengesahan UUD 1945.",
+   "Tanggal proklamasi.",
+   "Tanggal Piagam Jakarta.",
+   "Tanggal sidang BPUPKI dibuka.",
+   "Tanggal pidato Soekarno, kini Hari Lahir Pancasila."
+  ],
+  "hints": [
+   "Letakkan peristiwa pada garis waktu.",
+   "Tulis tahun, lalu bulan, untuk setiap pilihan.",
+   "Mulai dari peristiwa yang tanggalnya paling kamu yakini."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-016",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "integritas",
+  "difficulty": "medium",
+  "question": "Panitia seleksi menemukan kerabatnya sebagai kandidat. Pengendalian konflik kepentingan terbaik adalah …",
+  "options": [
+   {
+    "text": "Mengungkap hubungan dan mundur dari penilaian terkait"
+   },
+   {
+    "text": "Memberi nilai rata-rata"
+   },
+   {
+    "text": "Mengurangi nilai kerabat"
+   },
+   {
+    "text": "Meminta kandidat mundur"
+   },
+   {
+    "text": "Menilai tanpa membuka hubungan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Pengalihan penilaian menjaga objektivitas tanpa merugikan kandidat.",
+  "optionExplanations": [
+   "Terbuka dan menjaga penilaian tetap objektif.",
+   "Nilai tetap dipengaruhi hubungan keluarga.",
+   "Kerabat dirugikan tanpa dasar.",
+   "Kandidat kehilangan hak yang sah.",
+   "Konflik kepentingan disembunyikan."
+  ],
+  "hints": [
+   "Cari fakta yang harus tetap benar dalam cerita ini.",
+   "Integritas = pikiran, ucapan, dan tindakan selaras, serta dapat dibuktikan.",
+   "Coret pilihan yang menutupi, memindahkan, atau membenarkan pelanggaran."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-017",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "integritas",
+  "difficulty": "easy",
+  "question": "Pejabat tetap memenuhi janji membuka hasil evaluasi meski hasilnya buruk. Nilai utama yang tampak adalah …",
+  "options": [
+   {
+    "text": "Kecepatan pelayanan"
+   },
+   {
+    "text": "Kepatuhan hierarki"
+   },
+   {
+    "text": "Efisiensi biaya"
+   },
+   {
+    "text": "Konsistensi perkataan dan tindakan"
+   },
+   {
+    "text": "Loyalitas kelompok"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Integritas terlihat saat komitmen dipenuhi meski merugikan citra pribadi.",
+  "optionExplanations": [
+   "Cerita tidak membahas kecepatan.",
+   "Tidak ada perintah atasan dalam cerita.",
+   "Tidak membahas penghematan.",
+   "Janji ditepati walaupun hasilnya kurang baik.",
+   "Tidak ada kelompok yang dibela."
+  ],
+  "hints": [
+   "Cari fakta yang harus tetap benar dalam cerita ini.",
+   "Integritas = pikiran, ucapan, dan tindakan selaras, serta dapat dibuktikan.",
+   "Coret pilihan yang menutupi, memindahkan, atau membenarkan pelanggaran."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-018",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "integritas",
+  "difficulty": "medium",
+  "question": "Bukti paling kuat untuk mempertanggungjawabkan perubahan volume pekerjaan adalah …",
+  "options": [
+   {
+    "text": "Perkiraan penyedia"
+   },
+   {
+    "text": "Pengukuran dan persetujuan perubahan terdokumentasi"
+   },
+   {
+    "text": "Kesepakatan lisan"
+   },
+   {
+    "text": "Reputasi pengawas"
+   },
+   {
+    "text": "Foto tanpa ukuran"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Akuntabilitas memerlukan dasar angka dan jejak otorisasi.",
+  "optionExplanations": [
+   "Perkiraan bukan bukti.",
+   "Ada ukuran dan persetujuan yang dapat ditelusuri.",
+   "Sulit dibuktikan di kemudian hari.",
+   "Reputasi tidak menggantikan data.",
+   "Foto saja tidak menunjukkan volume."
+  ],
+  "hints": [
+   "Cari fakta yang harus tetap benar dalam cerita ini.",
+   "Integritas = pikiran, ucapan, dan tindakan selaras, serta dapat dibuktikan.",
+   "Coret pilihan yang menutupi, memindahkan, atau membenarkan pelanggaran."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-019",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "integritas",
+  "difficulty": "easy",
+  "question": "Laporan capaian memasukkan proyek yang belum selesai sebagai selesai. Prinsip yang paling langsung dilanggar adalah …",
+  "options": [
+   {
+    "text": "Tenggang rasa"
+   },
+   {
+    "text": "Kemandirian"
+   },
+   {
+    "text": "Hemat biaya"
+   },
+   {
+    "text": "Persatuan"
+   },
+   {
+    "text": "Kejujuran"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Status yang disengaja tidak sesuai fakta merusak kebenaran laporan.",
+  "optionExplanations": [
+   "Bukan soal menghargai perbedaan.",
+   "Bukan soal kemandirian.",
+   "Bukan soal biaya.",
+   "Bukan soal persatuan.",
+   "Isi laporan tidak sesuai kenyataan."
+  ],
+  "hints": [
+   "Cari fakta yang harus tetap benar dalam cerita ini.",
+   "Integritas = pikiran, ucapan, dan tindakan selaras, serta dapat dibuktikan.",
+   "Coret pilihan yang menutupi, memindahkan, atau membenarkan pelanggaran."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-020",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "integritas",
+  "difficulty": "easy",
+  "question": "Ketua meminta tanggal surat dimundurkan agar tampak tepat waktu. Sikap berintegritas adalah …",
+  "options": [
+   {
+    "text": "Mengosongkan tanggal selamanya"
+   },
+   {
+    "text": "Memundurkan satu hari saja"
+   },
+   {
+    "text": "Mengikuti perintah lisan"
+   },
+   {
+    "text": "Mencatat tanggal sebenarnya dan menjelaskan keterlambatan"
+   },
+   {
+    "text": "Meminta staf lain memundurkannya"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Koreksi dilakukan pada proses yang terlambat tanpa memalsukan catatan.",
+  "optionExplanations": [
+   "Catatan menjadi tidak lengkap.",
+   "Tetap memalsukan tanggal.",
+   "Perintah tidak membenarkan pemalsuan.",
+   "Catatan tetap benar dan penyebabnya dijelaskan.",
+   "Memindahkan pelanggaran ke orang lain."
+  ],
+  "hints": [
+   "Cari fakta yang harus tetap benar dalam cerita ini.",
+   "Integritas = pikiran, ucapan, dan tindakan selaras, serta dapat dibuktikan.",
+   "Coret pilihan yang menutupi, memindahkan, atau membenarkan pelanggaran."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-021",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bela-negara",
+  "difficulty": "easy",
+  "question": "Pasal 27 ayat 3 menempatkan keikutsertaan dalam upaya pembelaan negara sebagai …",
+  "options": [
+   {
+    "text": "Hak khusus TNI"
+   },
+   {
+    "text": "Kewajiban ASN saja"
+   },
+   {
+    "text": "Pilihan pemerintah daerah"
+   },
+   {
+    "text": "Hak penduduk asing"
+   },
+   {
+    "text": "Hak dan kewajiban warga negara"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Subjeknya setiap warga negara dengan dua kedudukan sekaligus.",
+  "optionExplanations": [
+   "Berlaku bagi setiap warga negara.",
+   "Tidak terbatas pada ASN.",
+   "Bukan pilihan pemerintah daerah.",
+   "Subjeknya warga negara.",
+   "Keduanya disebut bersamaan dalam pasal."
+  ],
+  "hints": [
+   "Lihat siapa pelakunya dan apa kewenangannya.",
+   "Bela negara = sesuai peran + melindungi kepentingan bersama.",
+   "Coret pilihan yang mengambil alih tugas aparat."
+  ],
+  "reference": "UUD 1945 Pasal 27 ayat 3",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-022",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bela-negara",
+  "difficulty": "medium",
+  "question": "Menurut Pasal 30 ayat 2, posisi rakyat dalam sistem pertahanan dan keamanan rakyat semesta adalah …",
+  "options": [
+   {
+    "text": "Pengganti Polri"
+   },
+   {
+    "text": "Komando operasi"
+   },
+   {
+    "text": "Kekuatan pendukung"
+   },
+   {
+    "text": "Kekuatan utama"
+   },
+   {
+    "text": "Pengawas militer"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "TNI dan Polri kekuatan utama, rakyat kekuatan pendukung.",
+  "optionExplanations": [
+   "Rakyat tidak menggantikan Polri.",
+   "Komando berada pada TNI dan Polri.",
+   "Rakyat disebut sebagai kekuatan pendukung.",
+   "Kekuatan utama adalah TNI dan Polri.",
+   "Pasal ini tidak mengatur pengawasan militer."
+  ],
+  "hints": [
+   "Lihat siapa pelakunya dan apa kewenangannya.",
+   "Bela negara = sesuai peran + melindungi kepentingan bersama.",
+   "Coret pilihan yang mengambil alih tugas aparat."
+  ],
+  "reference": "UUD 1945 Pasal 30 ayat 2",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-023",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bela-negara",
+  "difficulty": "easy",
+  "question": "Contoh bela negara melalui keahlian arsitek saat pemulihan bencana adalah …",
+  "options": [
+   {
+    "text": "Memilih lokasi termurah tanpa kajian"
+   },
+   {
+    "text": "Mendahulukan bangunan simbolis"
+   },
+   {
+    "text": "Membuat slogan pribadi"
+   },
+   {
+    "text": "Merancang hunian aman sesuai risiko setempat"
+   },
+   {
+    "text": "Menduplikasi desain tanpa survei"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Keahlian profesi berkontribusi langsung pada keselamatan warga.",
+  "optionExplanations": [
+   "Mengabaikan keselamatan.",
+   "Kebutuhan warga dikesampingkan.",
+   "Tidak memakai keahlian profesinya.",
+   "Keahlian dipakai untuk melindungi warga.",
+   "Kondisi setempat diabaikan."
+  ],
+  "hints": [
+   "Lihat siapa pelakunya dan apa kewenangannya.",
+   "Bela negara = sesuai peran + melindungi kepentingan bersama.",
+   "Coret pilihan yang mengambil alih tugas aparat."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-024",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bela-negara",
+  "difficulty": "easy",
+  "question": "Pesan tak bersumber mengklaim terjadi konflik antarsuku. Tindakan yang menjaga ketahanan informasi adalah …",
+  "options": [
+   {
+    "text": "Teruskan dengan tanda tanya"
+   },
+   {
+    "text": "Verifikasi dan sebarkan klarifikasi tepercaya"
+   },
+   {
+    "text": "Bagikan ke grup terbatas"
+   },
+   {
+    "text": "Unggah identitas terduga"
+   },
+   {
+    "text": "Jadikan jajak pendapat"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Meneruskan rumor walau disertai keraguan tetap memperluas jangkauannya.",
+  "optionExplanations": [
+   "Rumor tetap menyebar.",
+   "Kebenaran dicek lalu diluruskan.",
+   "Rumor tetap menyebar di grup kecil.",
+   "Dapat membahayakan orang yang belum tentu bersalah.",
+   "Fakta tidak ditentukan melalui pemungutan suara."
+  ],
+  "hints": [
+   "Lihat siapa pelakunya dan apa kewenangannya.",
+   "Bela negara = sesuai peran + melindungi kepentingan bersama.",
+   "Coret pilihan yang mengambil alih tugas aparat."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-025",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "easy",
+  "question": "Tujuan negara dalam Pembukaan UUD alinea IV yang paling terkait dengan pengamanan warga di perbatasan adalah …",
+  "options": [
+   {
+    "text": "Memajukan kesejahteraan umum"
+   },
+   {
+    "text": "Melindungi segenap bangsa dan seluruh tumpah darah Indonesia"
+   },
+   {
+    "text": "Mencerdaskan kehidupan bangsa"
+   },
+   {
+    "text": "Melaksanakan ketertiban dunia"
+   },
+   {
+    "text": "Memperluas wilayah negara"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Fokus kasus ialah perlindungan warga dan wilayah.",
+  "optionExplanations": [
+   "Berkaitan dengan kemakmuran.",
+   "Langsung membahas perlindungan warga dan wilayah.",
+   "Berkaitan dengan pendidikan.",
+   "Berkaitan dengan hubungan antarnegara.",
+   "Bukan tujuan negara Indonesia."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "Pembukaan UUD 1945 alinea IV",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-026",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "easy",
+  "question": "Pilih kalimat efektif.",
+  "options": [
+   {
+    "text": "Petugas memeriksa semua berkas."
+   },
+   {
+    "text": "Bagi petugas wajib memeriksa berkas."
+   },
+   {
+    "text": "Para petugas-petugas memeriksa berkas."
+   },
+   {
+    "text": "Petugas memeriksa agar supaya lengkap."
+   },
+   {
+    "text": "Semua berkas-berkas diperiksa."
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Kalimat aktif memiliki subjek jelas dan cukup satu penanda jamak.",
+  "optionExplanations": [
+   "Subjek, predikat, dan objeknya jelas.",
+   "\"Bagi\" mengaburkan subjek.",
+   "\"Para\" dan bentuk ulang dipakai bersamaan.",
+   "\"Agar\" dan \"supaya\" bermakna sama.",
+   "\"Semua\" dan bentuk ulang dipakai bersamaan."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-027",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "easy",
+  "question": "Kelompok kata yang seluruhnya baku adalah …",
+  "options": [
+   {
+    "text": "risiko, ijin, praktik"
+   },
+   {
+    "text": "resiko, ijin, praktek"
+   },
+   {
+    "text": "risiko, izin, praktik"
+   },
+   {
+    "text": "resiko, izin, praktik"
+   },
+   {
+    "text": "risiko, izin, praktek"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Ingat bentuk risiko dengan i, izin dengan z, dan praktik dengan i.",
+  "optionExplanations": [
+   "Bentuk baku adalah izin.",
+   "Ketiganya tidak baku.",
+   "Ketiganya baku.",
+   "Bentuk baku adalah risiko.",
+   "Bentuk baku adalah praktik."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "reference": "KBBI",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-028",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "easy",
+  "question": "Penulisan kata depan dan imbuhan yang tepat adalah …",
+  "options": [
+   {
+    "text": "Berkas di simpan di lemari."
+   },
+   {
+    "text": "Berkas di simpan dilemari."
+   },
+   {
+    "text": "Berkas disimpan di lemari."
+   },
+   {
+    "text": "Berkas disimpan dilemari."
+   },
+   {
+    "text": "Berkas di-simpan di lemari."
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Imbuhan pasif menyatu dengan verba, kata depan lokasi ditulis terpisah.",
+  "optionExplanations": [
+   "\"Di simpan\" harus serangkai.",
+   "Kedua penulisannya terbalik.",
+   "Imbuhan serangkai, kata depan terpisah.",
+   "\"Dilemari\" harus terpisah.",
+   "Imbuhan tidak memakai tanda hubung."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "reference": "EYD Edisi V",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-029",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "medium",
+  "question": "Antrean pagi berkurang setelah loket daring dibuka. Namun, waktu verifikasi belum berubah. Simpulan paling akurat adalah …",
+  "options": [
+   {
+    "text": "Jumlah pemohon turun drastis."
+   },
+   {
+    "text": "Loket daring pasti penyebab tunggal."
+   },
+   {
+    "text": "Verifikasi menjadi lebih lama."
+   },
+   {
+    "text": "Antrean pagi turun, durasi verifikasi tetap."
+   },
+   {
+    "text": "Semua layanan lebih cepat."
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Bedakan dua indikator dan hindari klaim sebab tunggal.",
+  "optionExplanations": [
+   "Jumlah pemohon tidak disebut.",
+   "Bacaan tidak memastikan penyebab tunggal.",
+   "Waktu verifikasi tidak berubah.",
+   "Sesuai kedua fakta dalam bacaan.",
+   "Hanya antrean pagi yang berkurang."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-030",
+  "bank": "tryout",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "easy",
+  "question": "Penghubung antarkalimat yang menyatakan akibat dalam “Server gagal menyimpan data. …, petugas mengulang input.” adalah …",
+  "options": [
+   {
+    "text": "Sementara itu"
+   },
+   {
+    "text": "Meskipun demikian"
+   },
+   {
+    "text": "Oleh karena itu"
+   },
+   {
+    "text": "Selain itu"
+   },
+   {
+    "text": "Sebaliknya"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Pengulangan input merupakan akibat kegagalan penyimpanan.",
+  "optionExplanations": [
+   "Menyatakan waktu bersamaan.",
+   "Menyatakan pertentangan.",
+   "Menyatakan akibat.",
+   "Menyatakan tambahan.",
+   "Menyatakan kebalikan."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "p1-031",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Arsitek : denah = komponis : …",
+  "options": [
+   {
+    "text": "penonton"
+   },
+   {
+    "text": "piano"
+   },
+   {
+    "text": "panggung"
+   },
+   {
+    "text": "partitur"
+   },
+   {
+    "text": "konser"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Hubungannya pencipta dengan rancangan tertulis karyanya.",
+  "optionExplanations": [
+   "Penonton adalah penikmat karya.",
+   "Piano adalah alat.",
+   "Panggung adalah tempat.",
+   "Partitur adalah rancangan tertulis musik.",
+   "Konser adalah pertunjukannya."
+  ],
+  "hints": [
+   "Cari hubungan antara dua kata pertama.",
+   "Buat satu kalimat yang memuat kedua kata itu.",
+   "Masukkan kata ketiga ke kalimat yang sama."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-032",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Termometer : suhu = barometer : …",
+  "options": [
+   {
+    "text": "jarak"
+   },
+   {
+    "text": "angin"
+   },
+   {
+    "text": "kecepatan"
+   },
+   {
+    "text": "kelembapan"
+   },
+   {
+    "text": "tekanan udara"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Cari besaran yang diukur alat.",
+  "optionExplanations": [
+   "Jarak diukur dengan meteran.",
+   "Kecepatan angin diukur dengan anemometer.",
+   "Kecepatan diukur dengan spidometer.",
+   "Kelembapan diukur dengan higrometer.",
+   "Barometer mengukur tekanan udara."
+  ],
+  "hints": [
+   "Cari hubungan antara dua kata pertama.",
+   "Buat satu kalimat yang memuat kedua kata itu.",
+   "Masukkan kata ketiga ke kalimat yang sama."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-033",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-verbal",
+  "difficulty": "easy",
+  "question": "Prolog : epilog = pembukaan : …",
+  "options": [
+   {
+    "text": "pertemuan"
+   },
+   {
+    "text": "pidato"
+   },
+   {
+    "text": "inti"
+   },
+   {
+    "text": "rangkaian"
+   },
+   {
+    "text": "penutupan"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Keduanya mengapit bagian utama.",
+  "optionExplanations": [
+   "Pertemuan adalah acaranya.",
+   "Pidato adalah isi acara.",
+   "Inti berada di tengah.",
+   "Rangkaian mencakup semua bagian.",
+   "Lawan posisi dari pembukaan."
+  ],
+  "hints": [
+   "Cari hubungan antara dua kata pertama.",
+   "Buat satu kalimat yang memuat kedua kata itu.",
+   "Masukkan kata ketiga ke kalimat yang sama."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-034",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Semua arsip biru digital. Tidak ada arsip digital yang rusak. Maka …",
+  "options": [
+   {
+    "text": "Tidak ada arsip biru yang rusak"
+   },
+   {
+    "text": "Semua arsip rusak biru"
+   },
+   {
+    "text": "Semua arsip digital biru"
+   },
+   {
+    "text": "Semua arsip utuh biru"
+   },
+   {
+    "text": "Sebagian arsip biru rusak"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Biru termasuk digital, sehingga larangan rusak juga berlaku untuk biru.",
+  "optionExplanations": [
+   "Biru → digital → tidak rusak.",
+   "Tidak ada arsip digital yang rusak.",
+   "Premis tidak berlaku terbalik.",
+   "Arsip utuh bisa berwarna lain.",
+   "Bertentangan dengan kedua premis."
+  ],
+  "hints": [
+   "Ubah setiap premis menjadi panah.",
+   "P → Q setara dengan bukan Q → bukan P. Panah tidak boleh dibalik begitu saja.",
+   "Tulis premis pertama sebagai panah, lalu letakkan informasi kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-035",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Sebagian auditor adalah pelatih. Semua pelatih bersertifikat. Maka …",
+  "options": [
+   {
+    "text": "Semua pelatih auditor"
+   },
+   {
+    "text": "Sebagian auditor bersertifikat"
+   },
+   {
+    "text": "Semua pemilik sertifikat pelatih"
+   },
+   {
+    "text": "Tidak ada auditor bersertifikat"
+   },
+   {
+    "text": "Semua auditor pelatih"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Irisan auditor dan pelatih pasti berada dalam kelompok bersertifikat.",
+  "optionExplanations": [
+   "Premis tidak menyatakan hal ini.",
+   "Auditor yang juga pelatih pasti bersertifikat.",
+   "Premis tidak berlaku terbalik.",
+   "Bertentangan dengan premis.",
+   "Hanya sebagian auditor."
+  ],
+  "hints": [
+   "Ubah setiap premis menjadi panah.",
+   "P → Q setara dengan bukan Q → bukan P. Panah tidak boleh dibalik begitu saja.",
+   "Tulis premis pertama sebagai panah, lalu letakkan informasi kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-036",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Jika lolos verifikasi maka undangan terbit. Undangan belum terbit. Dengan aturan ini …",
+  "options": [
+   {
+    "text": "Verifikasi belum lolos"
+   },
+   {
+    "text": "Verifikasi pasti lolos"
+   },
+   {
+    "text": "Peserta sudah hadir"
+   },
+   {
+    "text": "Undangan hilang"
+   },
+   {
+    "text": "Data pasti salah"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Jika P maka Q. Tidak Q berarti tidak P. Penyebab spesifik tidak diketahui.",
+  "optionExplanations": [
+   "Jika lolos, undangan pasti terbit.",
+   "Jika lolos, undangan sudah terbit.",
+   "Kehadiran tidak dibahas.",
+   "Undangan memang belum terbit.",
+   "Penyebab tidak lolos tidak diketahui."
+  ],
+  "hints": [
+   "Ubah setiap premis menjadi panah.",
+   "P → Q setara dengan bukan Q → bukan P. Panah tidak boleh dibalik begitu saja.",
+   "Tulis premis pertama sebagai panah, lalu letakkan informasi kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-037",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Jika hujan, survei ditunda. Survei ditunda. Apa yang pasti?",
+  "options": [
+   {
+    "text": "Penyebab belum dapat dipastikan"
+   },
+   {
+    "text": "Tidak ada jadwal"
+   },
+   {
+    "text": "Survei dibatalkan"
+   },
+   {
+    "text": "Pasti cerah"
+   },
+   {
+    "text": "Pasti hujan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Akibat dapat memiliki banyak sebab. Implikasi tidak otomatis berlaku terbalik.",
+  "optionExplanations": [
+   "Survei dapat ditunda oleh sebab lain.",
+   "Jadwal tidak dibahas.",
+   "Ditunda berbeda dengan dibatalkan.",
+   "Cuaca tidak dapat dipastikan.",
+   "Akibat tidak memastikan sebabnya."
+  ],
+  "hints": [
+   "Ubah setiap premis menjadi panah.",
+   "P → Q setara dengan bukan Q → bukan P. Panah tidak boleh dibalik begitu saja.",
+   "Tulis premis pertama sebagai panah, lalu letakkan informasi kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-038",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "R sebelum S. T sesudah S. U sebelum R. Urutan awal ke akhir adalah …",
+  "options": [
+   {
+    "text": "R U S T"
+   },
+   {
+    "text": "T S R U"
+   },
+   {
+    "text": "U S R T"
+   },
+   {
+    "text": "U R T S"
+   },
+   {
+    "text": "U R S T"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Gabungkan U sebelum R sebelum S sebelum T.",
+  "optionExplanations": [
+   "U harus sebelum R.",
+   "Urutannya terbalik.",
+   "R harus sebelum S.",
+   "T harus sesudah S.",
+   "Semua syarat terpenuhi."
+  ],
+  "hints": [
+   "Ubah syarat menjadi gambar atau urutan.",
+   "Isi posisi yang pasti lebih dulu, lalu pasangan yang berdampingan.",
+   "Buat kotak sebanyak posisi yang tersedia."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-039",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "A lebih tinggi dari B tetapi lebih pendek dari C. D lebih pendek dari B. Siapa tertinggi kedua?",
+  "options": [
+   {
+    "text": "D"
+   },
+   {
+    "text": "A"
+   },
+   {
+    "text": "Tidak tentu"
+   },
+   {
+    "text": "C"
+   },
+   {
+    "text": "B"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Urutan menurun C, A, B, D.",
+  "optionExplanations": [
+   "D adalah yang terpendek.",
+   "Urutannya C, A, B, D.",
+   "Syaratnya cukup untuk mengurutkan.",
+   "C adalah yang tertinggi.",
+   "B berada di urutan ketiga."
+  ],
+  "hints": [
+   "Ubah syarat menjadi gambar atau urutan.",
+   "Isi posisi yang pasti lebih dulu, lalu pasangan yang berdampingan.",
+   "Buat kotak sebanyak posisi yang tersedia."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-040",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "medium",
+  "question": "Lima kursi berderet. E di tengah, A paling kiri, B tepat di kanan E, D di kanan B. C di posisi …",
+  "options": [
+   {
+    "text": "2"
+   },
+   {
+    "text": "3"
+   },
+   {
+    "text": "4"
+   },
+   {
+    "text": "5"
+   },
+   {
+    "text": "1"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Urutannya A C E B D.",
+  "optionExplanations": [
+   "Satu-satunya kursi yang tersisa.",
+   "Kursi 3 ditempati E.",
+   "Kursi 4 ditempati B.",
+   "Kursi 5 ditempati D.",
+   "Kursi 1 ditempati A."
+  ],
+  "hints": [
+   "Ubah syarat menjadi gambar atau urutan.",
+   "Isi posisi yang pasti lebih dulu, lalu pasangan yang berdampingan.",
+   "Buat kotak sebanyak posisi yang tersedia."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-041",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "deret",
+  "difficulty": "easy",
+  "question": "3, 7, 15, 31, 63, …",
+  "options": [
+   {
+    "text": "129"
+   },
+   {
+    "text": "125"
+   },
+   {
+    "text": "131"
+   },
+   {
+    "text": "126"
+   },
+   {
+    "text": "127"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Kalikan dua lalu tambah satu.",
+  "steps": [
+   "3 × 2 + 1 = 7 dan 7 × 2 + 1 = 15. Polanya × 2 + 1.",
+   "31 × 2 + 1 = 63 juga cocok.",
+   "63 × 2 + 1 = 127."
+  ],
+  "optionExplanations": [
+   "63 × 2 + 3, melebihi pola.",
+   "Kurang dua dari hasil pola.",
+   "Melebihi pola.",
+   "63 × 2 tanpa ditambah satu.",
+   "63 × 2 + 1 = 127."
+  ],
+  "hints": [
+   "Tulis selisih antarsuku.",
+   "Cek selisih, perkalian, lalu dua deret berselang-seling.",
+   "Bandingkan suku pertama dan kedua, lalu kedua dan ketiga."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-042",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "deret",
+  "difficulty": "medium",
+  "question": "2, 5, 4, 10, 8, 20, …",
+  "options": [
+   {
+    "text": "40"
+   },
+   {
+    "text": "32"
+   },
+   {
+    "text": "24"
+   },
+   {
+    "text": "16"
+   },
+   {
+    "text": "12"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Pisahkan posisi ganjil 2, 4, 8, 16 dan genap 5, 10, 20.",
+  "steps": [
+   "Posisi ganjil: 2, 4, 8.",
+   "Posisi genap: 5, 10, 20.",
+   "Suku ketujuh berada di posisi ganjil: 8 × 2 = 16."
+  ],
+  "optionExplanations": [
+   "Melanjutkan 20 × 2, padahal giliran deret ganjil.",
+   "Dua kali terlalu besar.",
+   "Bukan hasil kali dua.",
+   "Deret ganjil: 2, 4, 8, 16.",
+   "8 + 4, padahal polanya dikali dua."
+  ],
+  "hints": [
+   "Tulis selisih antarsuku.",
+   "Cek selisih, perkalian, lalu dua deret berselang-seling.",
+   "Bandingkan suku pertama dan kedua, lalu kedua dan ketiga."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-043",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "deret",
+  "difficulty": "hard",
+  "question": "81, 27, 30, 10, 13, …",
+  "options": [
+   {
+    "text": "13/3"
+   },
+   {
+    "text": "10/3"
+   },
+   {
+    "text": "4"
+   },
+   {
+    "text": "16"
+   },
+   {
+    "text": "39"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Bergantian bagi tiga dan tambah tiga.",
+  "steps": [
+   "81 ÷ 3 = 27, lalu 27 + 3 = 30.",
+   "30 ÷ 3 = 10, lalu 10 + 3 = 13.",
+   "Berikutnya dibagi tiga: 13/3."
+  ],
+  "optionExplanations": [
+   "13 dibagi 3.",
+   "10 dibagi 3, memakai suku yang salah.",
+   "Tidak sesuai pola bagi tiga.",
+   "13 + 3, padahal gilirannya dibagi.",
+   "13 × 3, padahal gilirannya dibagi."
+  ],
+  "hints": [
+   "Tulis selisih antarsuku.",
+   "Cek selisih, perkalian, lalu dua deret berselang-seling.",
+   "Bandingkan suku pertama dan kedua, lalu kedua dan ketiga."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-044",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "deret",
+  "difficulty": "medium",
+  "question": "4, 9, 17, 28, 42, …",
+  "options": [
+   {
+    "text": "58"
+   },
+   {
+    "text": "57"
+   },
+   {
+    "text": "59"
+   },
+   {
+    "text": "56"
+   },
+   {
+    "text": "60"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Selisih naik tiga dari 5 hingga 17.",
+  "steps": [
+   "Selisihnya 5, 8, 11, 14.",
+   "Selisih bertambah 3, jadi berikutnya 17.",
+   "42 + 17 = 59."
+  ],
+  "optionExplanations": [
+   "Selisihnya menjadi 16.",
+   "Selisihnya menjadi 15.",
+   "42 + 17 = 59.",
+   "Mengulang selisih 14.",
+   "Selisihnya menjadi 18."
+  ],
+  "hints": [
+   "Tulis selisih antarsuku.",
+   "Cek selisih, perkalian, lalu dua deret berselang-seling.",
+   "Bandingkan suku pertama dan kedua, lalu kedua dan ketiga."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-045",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "deret",
+  "difficulty": "medium",
+  "question": "1, 2, 6, 24, 120, …",
+  "options": [
+   {
+    "text": "240"
+   },
+   {
+    "text": "600"
+   },
+   {
+    "text": "840"
+   },
+   {
+    "text": "360"
+   },
+   {
+    "text": "720"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Pengali naik dari dua hingga enam.",
+  "steps": [
+   "Pengalinya 2, 3, 4, 5.",
+   "Pengali berikutnya 6.",
+   "120 × 6 = 720."
+  ],
+  "optionExplanations": [
+   "120 × 2.",
+   "120 × 5, mengulang pengali sebelumnya.",
+   "120 × 7, melompati satu pengali.",
+   "120 × 3.",
+   "120 × 6 = 720."
+  ],
+  "hints": [
+   "Tulis selisih antarsuku.",
+   "Cek selisih, perkalian, lalu dua deret berselang-seling.",
+   "Bandingkan suku pertama dan kedua, lalu kedua dan ketiga."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-046",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "pecahan-persen",
+  "difficulty": "easy",
+  "question": "18% dari 450 + 15% dari 260 = …",
+  "options": [
+   {
+    "text": "122"
+   },
+   {
+    "text": "120"
+   },
+   {
+    "text": "126"
+   },
+   {
+    "text": "118"
+   },
+   {
+    "text": "130"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "81 + 39 = 120.",
+  "steps": [
+   "18% dari 450 = 18 × 450 ÷ 100 = 81.",
+   "15% dari 260 = 15 × 260 ÷ 100 = 39.",
+   "Jumlahkan: 81 + 39 = 120."
+  ],
+  "optionExplanations": [
+   "Selisih kecil akibat salah menghitung.",
+   "81 + 39 = 120.",
+   "Hasil penjumlahan keliru.",
+   "Hasil penjumlahan keliru.",
+   "Hasil penjumlahan keliru."
+  ],
+  "hints": [
+   "Tentukan bilangan yang menjadi dasar persentase.",
+   "p% dari N = p × N ÷ 100. Perubahan berturut-turut dikalikan faktornya.",
+   "Kerjakan satu bagian lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-047",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "pecahan-persen",
+  "difficulty": "medium",
+  "question": "(3/4 − 2/5) ÷ 7/10 = …",
+  "options": [
+   {
+    "text": "1/2"
+   },
+   {
+    "text": "3/5"
+   },
+   {
+    "text": "2/3"
+   },
+   {
+    "text": "7/20"
+   },
+   {
+    "text": "1/4"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Selisih 7/20 dikali kebalikan 10/7.",
+  "steps": [
+   "Samakan penyebut: 3/4 = 15/20 dan 2/5 = 8/20.",
+   "Kurangkan: 15/20 − 8/20 = 7/20.",
+   "Membagi dengan 7/10 sama dengan mengalikan 10/7.",
+   "7/20 × 10/7 = 70/140 = 1/2."
+  ],
+  "optionExplanations": [
+   "7/20 × 10/7 = 1/2.",
+   "Bukan hasil penyederhanaan 70/140.",
+   "Bukan hasil penyederhanaan 70/140.",
+   "Baru hasil pengurangan, belum dibagi.",
+   "Pembilang dibagi dua kali."
+  ],
+  "hints": [
+   "Tentukan bilangan yang menjadi dasar persentase.",
+   "p% dari N = p × N ÷ 100. Perubahan berturut-turut dikalikan faktornya.",
+   "Kerjakan satu bagian lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-048",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "berhitung",
+  "difficulty": "easy",
+  "question": "√1296 + 3³ − 4² = …",
+  "options": [
+   {
+    "text": "43"
+   },
+   {
+    "text": "47"
+   },
+   {
+    "text": "45"
+   },
+   {
+    "text": "49"
+   },
+   {
+    "text": "51"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "36 + 27 − 16 = 47.",
+  "steps": [
+   "√1296 = 36 karena 36 × 36 = 1296.",
+   "3³ = 3 × 3 × 3 = 27.",
+   "4² = 16.",
+   "36 + 27 − 16 = 47."
+  ],
+  "optionExplanations": [
+   "Kurang 4 dari hasil sebenarnya.",
+   "36 + 27 − 16 = 47.",
+   "Kurang 2 dari hasil sebenarnya.",
+   "Lebih 2 dari hasil sebenarnya.",
+   "Lebih 4 dari hasil sebenarnya."
+  ],
+  "hints": [
+   "Perhatikan urutan operasinya.",
+   "Pangkat dan akar, lalu kali dan bagi, lalu tambah dan kurang.",
+   "Hitung setiap akar dan pangkat secara terpisah."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-049",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "pecahan-persen",
+  "difficulty": "medium",
+  "question": "Harga naik 25% lalu turun 20%. Perubahan bersih?",
+  "options": [
+   {
+    "text": "Turun 1%"
+   },
+   {
+    "text": "Tetap"
+   },
+   {
+    "text": "Turun 5%"
+   },
+   {
+    "text": "Naik 1%"
+   },
+   {
+    "text": "Naik 5%"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Faktor gabungan 1,25 × 0,8 = 1.",
+  "steps": [
+   "Misalkan harga awal 100.",
+   "Naik 25% menjadi 125.",
+   "20% dari 125 adalah 25.",
+   "125 − 25 = 100, sama dengan harga awal."
+  ],
+  "optionExplanations": [
+   "Faktornya tepat 1, bukan 0,99.",
+   "1,25 × 0,80 = 1.",
+   "25% − 20% tidak dapat dikurangkan langsung.",
+   "Faktornya tepat 1, bukan 1,01.",
+   "Dasar persentasenya berbeda."
+  ],
+  "hints": [
+   "Tentukan bilangan yang menjadi dasar persentase.",
+   "p% dari N = p × N ÷ 100. Perubahan berturut-turut dikalikan faktornya.",
+   "Kerjakan satu bagian lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-050",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "12 pekerja menyelesaikan renovasi dalam 15 hari. Setelah 5 hari, 4 orang keluar. Berapa hari lagi jika produktivitas sama?",
+  "options": [
+   {
+    "text": "20"
+   },
+   {
+    "text": "12"
+   },
+   {
+    "text": "10"
+   },
+   {
+    "text": "18"
+   },
+   {
+    "text": "15"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Sisa 120 orang-hari dibagi 8 pekerja.",
+  "steps": [
+   "Beban seluruhnya: 12 × 15 = 180 orang-hari.",
+   "Sudah dikerjakan: 12 × 5 = 60 orang-hari.",
+   "Sisa: 180 − 60 = 120 orang-hari.",
+   "Pekerja tersisa: 12 − 4 = 8 orang.",
+   "120 ÷ 8 = 15 hari."
+  ],
+  "optionExplanations": [
+   "Memakai orang-hari yang keliru.",
+   "Bukan hasil 120 ÷ 8.",
+   "Ini sisa hari bila tidak ada yang keluar.",
+   "Bukan hasil 120 ÷ 8.",
+   "(12 × 10) ÷ 8 = 15."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-051",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "Pada denah 1 banding 250, luas ruangan 12 cm². Luas nyata dalam m²?",
+  "options": [
+   {
+    "text": "30"
+   },
+   {
+    "text": "120"
+   },
+   {
+    "text": "750"
+   },
+   {
+    "text": "48"
+   },
+   {
+    "text": "75"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Satu cm setara 2,5 m. Luas dikali 2,5 kuadrat.",
+  "steps": [
+   "1 cm pada denah = 250 cm = 2,5 m.",
+   "1 cm² pada denah = 2,5 × 2,5 = 6,25 m².",
+   "12 × 6,25 = 75 m²."
+  ],
+  "optionExplanations": [
+   "12 × 2,5 memakai skala panjang.",
+   "Skala luas belum diterapkan dengan benar.",
+   "Salah menempatkan koma.",
+   "12 × 4 bukan skala soal ini.",
+   "12 × 6,25 = 75."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-052",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "easy",
+  "question": "Rasio A dan B adalah 3 banding 5. Setelah A ditambah 12 jumlahnya sama dengan B. Berapa total awal?",
+  "options": [
+   {
+    "text": "36"
+   },
+   {
+    "text": "48"
+   },
+   {
+    "text": "54"
+   },
+   {
+    "text": "60"
+   },
+   {
+    "text": "42"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Dua bagian bernilai 12. Delapan bagian bernilai 48.",
+  "steps": [
+   "Selisih bagian: 5 − 3 = 2 bagian.",
+   "2 bagian = 12, jadi 1 bagian = 6.",
+   "Jumlah bagian awal: 3 + 5 = 8.",
+   "8 × 6 = 48."
+  ],
+  "optionExplanations": [
+   "Memakai nilai bagian yang keliru.",
+   "8 bagian × 6 = 48.",
+   "Bukan kelipatan 8 bagian.",
+   "60 sudah termasuk tambahan 12.",
+   "Bukan kelipatan 8 bagian."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-053",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "Rata-rata 8 angka adalah 74. Jika angka 60 diganti 84, rata-rata baru …",
+  "options": [
+   {
+    "text": "76"
+   },
+   {
+    "text": "80"
+   },
+   {
+    "text": "77"
+   },
+   {
+    "text": "78"
+   },
+   {
+    "text": "79"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Kenaikan total 24 dibagi 8.",
+  "steps": [
+   "Kenaikan nilai: 84 − 60 = 24.",
+   "Kenaikan dibagi rata kepada 8 angka: 24 ÷ 8 = 3.",
+   "Rata-rata baru: 74 + 3 = 77."
+  ],
+  "optionExplanations": [
+   "Kenaikannya 3, bukan 2.",
+   "Kenaikannya 3, bukan 6.",
+   "74 + 24/8 = 77.",
+   "Kenaikannya 3, bukan 4.",
+   "Kenaikannya 3, bukan 5."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-054",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "hard",
+  "question": "Mobil menempuh dua ruas sama panjang dengan kecepatan 40 dan 60 km/jam. Kecepatan rata-rata tanpa berhenti?",
+  "options": [
+   {
+    "text": "48"
+   },
+   {
+    "text": "49"
+   },
+   {
+    "text": "45"
+   },
+   {
+    "text": "52"
+   },
+   {
+    "text": "50"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Misalkan tiap ruas 120 km. Total 240 km dalam 5 jam.",
+  "steps": [
+   "Misalkan tiap ruas 120 km karena habis dibagi 40 dan 60.",
+   "Waktu ruas pertama: 120 ÷ 40 = 3 jam.",
+   "Waktu ruas kedua: 120 ÷ 60 = 2 jam.",
+   "Kecepatan rata-rata: 240 ÷ 5 = 48 km/jam."
+  ],
+  "optionExplanations": [
+   "240 km ÷ 5 jam = 48.",
+   "Mendekati, tetapi tidak tepat.",
+   "Di bawah hasil hitung.",
+   "Di atas hasil hitung.",
+   "Rata-rata biasa tidak berlaku karena waktunya berbeda."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-055",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "A selesai sendiri 6 jam, B 12 jam. Bersama dengan laju tetap perlu … jam.",
+  "options": [
+   {
+    "text": "6"
+   },
+   {
+    "text": "9"
+   },
+   {
+    "text": "4"
+   },
+   {
+    "text": "3"
+   },
+   {
+    "text": "8"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Laju gabungan 1/6 + 1/12 = 1/4 pekerjaan per jam.",
+  "steps": [
+   "Laju A = 1/6 dan laju B = 1/12 pekerjaan per jam.",
+   "Laju gabungan: 2/12 + 1/12 = 3/12 = 1/4.",
+   "Waktu = 1 ÷ 1/4 = 4 jam."
+  ],
+  "optionExplanations": [
+   "Sama dengan waktu A sendirian.",
+   "Rata-rata kedua waktu.",
+   "1 ÷ 1/4 = 4 jam.",
+   "Terlalu cepat untuk laju 1/4.",
+   "Lebih lama daripada A sendirian."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-056",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "perbandingan",
+  "difficulty": "medium",
+  "question": "P = 7/13 dan Q = 8/15. Hubungan tepat adalah …",
+  "options": [
+   {
+    "text": "P sama dengan Q"
+   },
+   {
+    "text": "P lebih besar"
+   },
+   {
+    "text": "Tidak pasti"
+   },
+   {
+    "text": "Q lebih besar"
+   },
+   {
+    "text": "P dua kali Q"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Perkalian silang 105 lebih besar dari 104.",
+  "steps": [
+   "Kalikan silang untuk P: 7 × 15 = 105.",
+   "Kalikan silang untuk Q: 8 × 13 = 104.",
+   "105 lebih besar dari 104, jadi P lebih besar."
+  ],
+  "optionExplanations": [
+   "105 dan 104 tidak sama.",
+   "7 × 15 = 105 lebih besar dari 8 × 13 = 104.",
+   "Kedua nilai diketahui.",
+   "Perkalian silang menunjukkan sebaliknya.",
+   "Selisihnya sangat kecil."
+  ],
+  "hints": [
+   "Tidak perlu menghitung penuh, cukup cari yang lebih besar.",
+   "Pakai perkalian silang untuk pecahan.",
+   "Hitung sisi P terlebih dahulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-057",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "perbandingan",
+  "difficulty": "easy",
+  "question": "P = 0,45 × 80 dan Q = 3/8 × 96. Maka …",
+  "options": [
+   {
+    "text": "P dua kali Q"
+   },
+   {
+    "text": "Q lebih besar"
+   },
+   {
+    "text": "Tidak pasti"
+   },
+   {
+    "text": "P sama dengan Q"
+   },
+   {
+    "text": "P lebih besar"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Keduanya 36.",
+  "steps": [
+   "P = 0,45 × 80 = 36.",
+   "Q = 3/8 × 96 = 3 × 12 = 36.",
+   "Keduanya sama."
+  ],
+  "optionExplanations": [
+   "Keduanya bernilai 36.",
+   "Keduanya bernilai 36.",
+   "Kedua nilai dapat dihitung.",
+   "0,45 × 80 = 36 dan 3/8 × 96 = 36.",
+   "Keduanya bernilai 36."
+  ],
+  "hints": [
+   "Tidak perlu menghitung penuh, cukup cari yang lebih besar.",
+   "Pakai perkalian silang untuk pecahan.",
+   "Hitung sisi P terlebih dahulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-058",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "Dari 50 peserta, 32 belajar TWK dan 28 TIU. Jika 6 tidak belajar keduanya, berapa yang belajar kedua materi?",
+  "options": [
+   {
+    "text": "16"
+   },
+   {
+    "text": "14"
+   },
+   {
+    "text": "20"
+   },
+   {
+    "text": "10"
+   },
+   {
+    "text": "12"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Gabungan 44. Irisan = 32 + 28 − 44.",
+  "steps": [
+   "Yang mengikuti setidaknya satu materi: 50 − 6 = 44.",
+   "Jumlah kedua kelompok: 32 + 28 = 60.",
+   "Yang terhitung dua kali: 60 − 44 = 16."
+  ],
+  "optionExplanations": [
+   "32 + 28 − 44 = 16.",
+   "Tidak memenuhi jumlah 44.",
+   "Tidak memenuhi jumlah 44.",
+   "32 + 28 − 50, lupa mengurangi 6.",
+   "Tidak memenuhi jumlah 44."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-059",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "serial-figural",
+  "difficulty": "easy",
+  "question": "Gambar mana yang melanjutkan pola berikut?",
+  "figure": {
+   "layout": "row",
+   "cells": [
+    [
+     {
+      "s": "arrow",
+      "rot": 0,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 90,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 180,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 270,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 0,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 0,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 90,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 45,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 270,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 180,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Putar 90° searah jarum jam setiap langkah.",
+  "optionExplanations": [
+   "Panah belum berputar.",
+   "Setelah atas adalah kanan.",
+   "Hanya berputar 45 derajat.",
+   "Berputar ke arah berlawanan.",
+   "Berputar 180 derajat."
+  ],
+  "hints": [
+   "Ikuti satu ciri dari gambar ke gambar.",
+   "Periksa arah atau posisi, jumlah, lalu isian.",
+   "Bandingkan gambar pertama dan kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-060",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-figural",
+  "difficulty": "medium",
+  "question": "Susunan pertama berubah menjadi susunan kedua. Dengan aturan yang sama, susunan ketiga berubah menjadi …",
+  "figure": {
+   "layout": "analogy",
+   "cells": [
+    [
+     {
+      "s": "triangle",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    [
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "diamond",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Balik urutan sambil mempertahankan isian.",
+  "optionExplanations": [
+   "Isian ikut berubah.",
+   "Bentuk pertama tidak berpindah.",
+   "Urutan terbalik dan isian tetap.",
+   "Urutannya hanya bergeser.",
+   "Isian lingkaran dan segitiga berubah."
+  ],
+  "hints": [
+   "Cari apa yang berubah dari gambar pertama ke kedua.",
+   "Periksa arah, jumlah, isian, posisi, lalu bentuk.",
+   "Mulai dari arah gambar."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-061",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "ketidaksamaan",
+  "difficulty": "easy",
+  "question": "Pilih kelompok yang berbeda berdasarkan jenis bentuknya.",
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "diamond",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "diamond",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "triangle",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Hanya satu kelompok mencampur lingkaran dan persegi.",
+  "optionExplanations": [
+   "Satu-satunya yang memakai dua jenis bentuk.",
+   "Ketiganya belah ketupat.",
+   "Ketiganya lingkaran.",
+   "Ketiganya segitiga.",
+   "Ketiganya persegi."
+  ],
+  "hints": [
+   "Cari kesamaan pada empat gambar.",
+   "Aturan yang benar cocok untuk tepat empat gambar.",
+   "Bandingkan jenis bentuknya."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-062",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-figural",
+  "difficulty": "medium",
+  "question": "Gambar pertama berubah menjadi gambar kedua setelah dicerminkan terhadap garis tegak. Dengan aturan yang sama, gambar ketiga menjadi …",
+  "figure": {
+   "layout": "analogy",
+   "cells": [
+    [
+     {
+      "s": "arrow",
+      "rot": 45,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 315,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 135,
+      "fill": 1,
+      "r": 30
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 135,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 315,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 180,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 45,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "rot": 225,
+      "fill": 1,
+      "r": 30
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Komponen kanan berubah ke kiri, arah bawah tetap.",
+  "optionExplanations": [
+   "Belum dicerminkan.",
+   "Arah vertikal ikut berubah.",
+   "Bukan hasil pencerminan.",
+   "Yang berubah justru arah vertikal.",
+   "Kanan menjadi kiri, bawah tetap."
+  ],
+  "hints": [
+   "Cari apa yang berubah dari gambar pertama ke kedua.",
+   "Periksa arah, jumlah, isian, posisi, lalu bentuk.",
+   "Mulai dari arah gambar."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-063",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "serial-figural",
+  "difficulty": "hard",
+  "question": "Gambar mana yang melanjutkan pola berikut?",
+  "figure": {
+   "layout": "row",
+   "cells": [
+    [
+     {
+      "s": "circle",
+      "x": 50,
+      "y": 50,
+      "fill": 0,
+      "r": 14
+     }
+    ],
+    [
+     {
+      "s": "triangle",
+      "x": 30,
+      "y": 50,
+      "fill": 1,
+      "r": 14
+     },
+     {
+      "s": "triangle",
+      "x": 70,
+      "y": 50,
+      "fill": 1,
+      "r": 14
+     }
+    ],
+    [
+     {
+      "s": "square",
+      "x": 50,
+      "y": 28,
+      "fill": 0,
+      "r": 14
+     },
+     {
+      "s": "square",
+      "x": 28,
+      "y": 70,
+      "fill": 0,
+      "r": 14
+     },
+     {
+      "s": "square",
+      "x": 72,
+      "y": 70,
+      "fill": 0,
+      "r": 14
+     }
+    ],
+    [
+     {
+      "s": "circle",
+      "x": 29,
+      "y": 29,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 71,
+      "y": 29,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 29,
+      "y": 71,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 71,
+      "y": 71,
+      "fill": 1,
+      "r": 11
+     }
+    ],
+    [
+     {
+      "s": "triangle",
+      "x": 27,
+      "y": 27,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 73,
+      "y": 27,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 50,
+      "y": 50,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 27,
+      "y": 73,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 73,
+      "y": 73,
+      "fill": 0,
+      "r": 11
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "x": 24,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 50,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 76,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 24,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 50,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 76,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "x": 24,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 50,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 76,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 24,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 50,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 76,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "triangle",
+      "x": 24,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 50,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 76,
+      "y": 32,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 24,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 50,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "triangle",
+      "x": 76,
+      "y": 68,
+      "fill": 1,
+      "r": 11
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "x": 27,
+      "y": 27,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 73,
+      "y": 27,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 50,
+      "y": 50,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 27,
+      "y": 73,
+      "fill": 1,
+      "r": 11
+     },
+     {
+      "s": "square",
+      "x": 73,
+      "y": 73,
+      "fill": 1,
+      "r": 11
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "x": 24,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 50,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 76,
+      "y": 32,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 24,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 50,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     },
+     {
+      "s": "circle",
+      "x": 76,
+      "y": 68,
+      "fill": 0,
+      "r": 11
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Bentuk berulang tiga langkah, isian berganti dan jumlah bertambah satu.",
+  "optionExplanations": [
+   "Isian seharusnya penuh.",
+   "Persegi, penuh, berjumlah enam.",
+   "Bentuk seharusnya persegi.",
+   "Jumlah seharusnya enam.",
+   "Bentuk dan isiannya keliru."
+  ],
+  "hints": [
+   "Ikuti satu ciri dari gambar ke gambar.",
+   "Periksa arah atau posisi, jumlah, lalu isian.",
+   "Bandingkan gambar pertama dan kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-064",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "serial-figural",
+  "difficulty": "easy",
+  "question": "Gambar mana yang melanjutkan pola berikut?",
+  "figure": {
+   "layout": "row",
+   "cells": [
+    [
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "circle",
+      "fill": 1,
+      "x": 20,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 50,
+      "y": 50,
+      "r": 13
+     },
+     {
+      "s": "square",
+      "fill": 0,
+      "x": 80,
+      "y": 50,
+      "r": 13
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Titik bergeser satu posisi secara siklis.",
+  "optionExplanations": [
+   "Hanya satu lingkaran penuh.",
+   "Lingkaran penuh tidak hilang.",
+   "Belum bergeser dari langkah ketiga.",
+   "Bergeser ke arah yang keliru.",
+   "Kembali ke posisi pertama."
+  ],
+  "hints": [
+   "Ikuti satu ciri dari gambar ke gambar.",
+   "Periksa arah atau posisi, jumlah, lalu isian.",
+   "Bandingkan gambar pertama dan kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-065",
+  "bank": "tryout",
+  "subject": "TIU",
+  "topic": "analogi-figural",
+  "difficulty": "medium",
+  "question": "Gambar pertama berubah menjadi gambar kedua. Dengan aturan yang sama, gambar ketiga berubah menjadi …",
+  "figure": {
+   "layout": "analogy",
+   "cells": [
+    [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 0,
+      "fill": 1
+     },
+     {
+      "s": "circle",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 0
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 90,
+      "fill": 1
+     },
+     {
+      "s": "circle",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 1
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 270,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 1
+     }
+    ],
+    null
+   ]
+  },
+  "options": [
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 0,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 0
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 270,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 0
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 180,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 0
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 90,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 0
+     }
+    ]
+   },
+   {
+    "text": "",
+    "fig": [
+     {
+      "s": "arrow",
+      "x": 28,
+      "y": 50,
+      "r": 20,
+      "rot": 0,
+      "fill": 1
+     },
+     {
+      "s": "square",
+      "x": 74,
+      "y": 50,
+      "r": 15,
+      "fill": 1
+     }
+    ]
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Putar seperempat lingkaran searah jarum jam dan balik isian.",
+  "optionExplanations": [
+   "Kiri diputar searah jarum jam menjadi atas, isian dibalik.",
+   "Panah belum diputar.",
+   "Diputar ke arah berlawanan.",
+   "Diputar 180 derajat.",
+   "Isian belum dibalik."
+  ],
+  "hints": [
+   "Cari apa yang berubah dari gambar pertama ke kedua.",
+   "Periksa arah, jumlah, isian, posisi, lalu bentuk.",
+   "Mulai dari arah gambar."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "p1-066",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Warga lansia kesulitan mengisi formulir digital. Anda …",
+  "options": [
+   {
+    "text": "Memberikan panduan cetak agar ia dapat mempelajarinya di rumah"
+   },
+   {
+    "text": "Memandunya mengisi, sementara data rahasia ia ketik sendiri"
+   },
+   {
+    "text": "Memintanya kembali bersama anggota keluarga yang lebih muda"
+   },
+   {
+    "text": "Meminta PIN miliknya supaya semua kolom dapat Anda isikan"
+   },
+   {
+    "text": "Mengantarnya ke meja bantuan yang tersedia di dalam kantor"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "explanation": "Bantuan langsung menghilangkan hambatan sekaligus menjaga privasi.",
+  "optionExplanations": [
+   "Ada bahan bantu, tetapi ia tetap kesulitan sendiri.",
+   "Hambatan teratasi dan privasi terjaga.",
+   "Menunda layanan.",
+   "Membahayakan data warga.",
+   "Mendapat bantuan melalui petugas lain."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-067",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Antrean panjang akibat server mati. Anda …",
+  "options": [
+   {
+    "text": "Mengumumkan kendala, memakai prosedur cadangan, memberi jadwal"
+   },
+   {
+    "text": "Memasang pemberitahuan di pintu masuk bahwa server terganggu"
+   },
+   {
+    "text": "Menunggu teknisi bekerja dan menjelaskan hanya jika ada yang bertanya"
+   },
+   {
+    "text": "Mengumumkan kendalanya dan segera menghubungi teknisi kantor"
+   },
+   {
+    "text": "Meminta semua warga pulang dan datang lagi pada lain kesempatan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   3,
+   2,
+   4,
+   1
+  ],
+  "explanation": "Warga membutuhkan kepastian dan keberlanjutan layanan.",
+  "optionExplanations": [
+   "Layanan berjalan dan warga mendapat kepastian.",
+   "Informasi ada, solusi belum ada.",
+   "Warga dibiarkan bingung.",
+   "Ada tindakan, layanan tetap berhenti.",
+   "Tidak ada kepastian."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-068",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Pemohon marah karena berkas dua kali dikembalikan. Anda …",
+  "options": [
+   {
+    "text": "Menjelaskan di depan antrean bahwa pemohon kurang teliti membaca"
+   },
+   {
+    "text": "Memberinya brosur persyaratan agar berkasnya dilengkapi di rumah"
+   },
+   {
+    "text": "Memeriksa ulang berkasnya dan menjelaskan kekurangan saat ini"
+   },
+   {
+    "text": "Menyarankannya bertanya kepada petugas yang dulu mengembalikan berkas"
+   },
+   {
+    "text": "Mendengarkan, mengecek riwayat, dan memberi satu daftar koreksi"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   3,
+   4,
+   2,
+   5
+  ],
+  "explanation": "Menelusuri riwayat mencegah koreksi berulang.",
+  "optionExplanations": [
+   "Mempermalukan pemohon.",
+   "Informasinya umum.",
+   "Membantu, tanpa melihat riwayat.",
+   "Warga dilempar ke petugas lain.",
+   "Mencegah pengembalian berikutnya."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-069",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Kenalan meminta didahulukan tanpa alasan prioritas. Anda …",
+  "options": [
+   {
+    "text": "Menjelaskan aturan lalu membantunya mengambil antrean biasa"
+   },
+   {
+    "text": "Menyisipkan berkasnya di antara antrean yang sedang berjalan"
+   },
+   {
+    "text": "Menolak dengan sopan sambil menjelaskan aturan antrean kantor"
+   },
+   {
+    "text": "Menunjuk mesin antrean dan mempersilakannya mengambil nomor"
+   },
+   {
+    "text": "Meminta rekan di loket sebelah memutuskan permintaan kenalan itu"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   4,
+   3,
+   2
+  ],
+  "explanation": "Layanan setara tetap dapat diberikan secara ramah.",
+  "optionExplanations": [
+   "Adil dan tetap ramah.",
+   "Tidak adil bagi warga lain.",
+   "Tepat, tanpa bantuan lanjutan.",
+   "Benar, tetapi singkat.",
+   "Menghindari tanggung jawab."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-070",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Pengguna kursi roda tidak bisa mencapai loket lantai dua. Anda …",
+  "options": [
+   {
+    "text": "Menawarkan layanan daring yang sudah tersedia di situs kantor"
+   },
+   {
+    "text": "Mengatur layanan setara di ruang yang mudah dijangkau dan melapor"
+   },
+   {
+    "text": "Menyarankannya datang lagi bersama pendamping yang bisa membantu"
+   },
+   {
+    "text": "Menyampaikan bahwa layanan itu hanya tersedia di lantai dua"
+   },
+   {
+    "text": "Memanggil petugas lantai dua untuk melayaninya di lantai dasar"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "explanation": "Penuhi kebutuhan hari ini dan perbaiki hambatan berulang.",
+  "optionExplanations": [
+   "Bisa membantu, belum tentu sesuai.",
+   "Kebutuhan terpenuhi dan hambatan ditindaklanjuti.",
+   "Beban dialihkan kepada warga.",
+   "Hak layanan diabaikan.",
+   "Terlayani, hambatan belum dilaporkan."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-071",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Dua papan layanan mencantumkan tarif berbeda. Anda …",
+  "options": [
+   {
+    "text": "Memastikan tarif resmi, menjelaskannya, dan mengurus koreksi papan"
+   },
+   {
+    "text": "Mengarahkan pemohon untuk melihat tarif di situs resmi kantor"
+   },
+   {
+    "text": "Memastikan tarif yang resmi lalu memberitahukannya kepada pemohon"
+   },
+   {
+    "text": "Memakai angka terendah supaya pemohon tidak merasa dirugikan"
+   },
+   {
+    "text": "Memakai angka tertinggi supaya kas kantor tidak kekurangan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   3,
+   4,
+   2,
+   1
+  ],
+  "explanation": "Sumber resmi menyelesaikan sengketa dan mencegah kesalahan berikutnya.",
+  "optionExplanations": [
+   "Tuntas sampai ke sumber masalah.",
+   "Pemohon mencari sendiri.",
+   "Benar, papan belum dikoreksi.",
+   "Keputusan tanpa dasar.",
+   "Berpotensi merugikan warga."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-072",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Banyak warga salah mengisi kolom yang sama. Anda …",
+  "options": [
+   {
+    "text": "Menguji contoh pengisian kepada warga lalu mengusulkan revisi"
+   },
+   {
+    "text": "Mengembalikan formulir yang keliru sampai diisi dengan benar"
+   },
+   {
+    "text": "Menyediakan contoh pengisian yang sudah diperiksa kebenarannya"
+   },
+   {
+    "text": "Menambah penjelasan lisan setiap kali formulir dibagikan"
+   },
+   {
+    "text": "Menerima formulir apa adanya karena kesalahannya selalu serupa"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   4,
+   3,
+   1
+  ],
+  "explanation": "Uji pemahaman memastikan perbaikan bekerja.",
+  "optionExplanations": [
+   "Perbaikan teruji dan berlanjut.",
+   "Warga harus menebak sendiri.",
+   "Membantu, belum memperbaiki formulir.",
+   "Harus diulang terus-menerus.",
+   "Data keliru dibiarkan."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-073",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Penelepon ingin mengetahui status permohonan pasangannya. Anda …",
+  "options": [
+   {
+    "text": "Menjelaskan batas akses data dan cara memberi surat kuasa"
+   },
+   {
+    "text": "Menyampaikan syarat umum permohonan tanpa membahas kasusnya"
+   },
+   {
+    "text": "Menolak membuka data dan memberitahukan kanal resmi yang ada"
+   },
+   {
+    "text": "Membacakan seluruh riwayat permohonan karena mereka suami istri"
+   },
+   {
+    "text": "Meminta tanggal lahir pasangannya sebagai satu-satunya bukti"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   3,
+   4,
+   1,
+   2
+  ],
+  "explanation": "Hubungan keluarga saja tidak membuktikan otorisasi.",
+  "optionExplanations": [
+   "Data aman dan ada jalan keluar.",
+   "Aman, tetapi kurang membantu.",
+   "Aman, tetapi langkahnya belum jelas.",
+   "Membuka data tanpa wewenang.",
+   "Verifikasi terlalu lemah."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-074",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Dua unit memakai definisi proyek selesai yang berbeda. Anda …",
+  "options": [
+   {
+    "text": "Mengirim definisi unit Anda sebagai usulan untuk dipertimbangkan"
+   },
+   {
+    "text": "Menunggu salah satu unit bersedia menyesuaikan definisinya"
+   },
+   {
+    "text": "Memfasilitasi kesepakatan indikator lalu mencatat contohnya"
+   },
+   {
+    "text": "Menggabungkan angka kedua unit supaya laporan segera selesai"
+   },
+   {
+    "text": "Mengundang kedua unit untuk menyamakan definisi yang dipakai"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   3,
+   2,
+   5,
+   1,
+   4
+  ],
+  "explanation": "Indikator bersama membuat laporan dapat dibandingkan.",
+  "optionExplanations": [
+   "Ada usaha, tetapi sepihak.",
+   "Pasif.",
+   "Sepakat dan terdokumentasi.",
+   "Hasilnya tidak dapat dibandingkan.",
+   "Tepat, tanpa dokumentasi."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-075",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Mitra terlambat mengirim data penting. Anda …",
+  "options": [
+   {
+    "text": "Menanyakan hambatannya dan meminta tenggat baru yang pasti"
+   },
+   {
+    "text": "Menyebut nama mitra itu di grup supaya ia merasa bertanggung jawab"
+   },
+   {
+    "text": "Menunggu rapat berikutnya untuk membahas keterlambatan mitra"
+   },
+   {
+    "text": "Mengirim pengingat rutin setiap pagi sampai datanya diterima"
+   },
+   {
+    "text": "Mencari hambatannya dan menyepakati pengiriman data bertahap"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   4,
+   1,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Pembagian tahap menjaga pekerjaan lain berjalan.",
+  "optionExplanations": [
+   "Komunikatif, tim belum menyesuaikan.",
+   "Merusak hubungan.",
+   "Terlalu lama.",
+   "Tidak menggali sebabnya.",
+   "Pekerjaan lain tetap dapat berjalan."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-076",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Rapat lintas bidang didominasi satu orang. Anda sebagai moderator …",
+  "options": [
+   {
+    "text": "Membiarkannya berbicara sampai waktu rapat yang tersedia habis"
+   },
+   {
+    "text": "Meminta anggota lain menanggapi pendapat yang disampaikannya"
+   },
+   {
+    "text": "Membagi giliran bicara lalu merangkum titik temu pendapat"
+   },
+   {
+    "text": "Menutup diskusi dengan pendapat Anda agar rapat cepat selesai"
+   },
+   {
+    "text": "Membuka kesempatan memberi masukan tertulis sesudah rapat ini"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "explanation": "Partisipasi perlu diikuti sintesis untuk keputusan.",
+  "optionExplanations": [
+   "Peran moderator tidak dijalankan.",
+   "Membuka ruang, tanpa rangkuman.",
+   "Adil dan menghasilkan keputusan.",
+   "Mengabaikan peserta.",
+   "Berguna, tetapi terlambat."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-077",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Rekan baru belum memahami alur koordinasi. Anda …",
+  "options": [
+   {
+    "text": "Menyarankannya mencari sendiri agar terbiasa bekerja mandiri"
+   },
+   {
+    "text": "Menyimpan informasi itu supaya ia tetap bertanya kepada Anda"
+   },
+   {
+    "text": "Mengirimkan bagan organisasi supaya ia mempelajarinya sendiri"
+   },
+   {
+    "text": "Mengenalkannya kepada penghubung dan mendampingi tugas pertama"
+   },
+   {
+    "text": "Menjelaskan alur koordinasi dan memberinya daftar kontak kerja"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   2,
+   1,
+   3,
+   5,
+   4
+  ],
+  "explanation": "Kontak dan praktik membuat rekan bisa bekerja mandiri.",
+  "optionExplanations": [
+   "Kurang mendukung.",
+   "Menghambat rekan.",
+   "Informasi dasar saja.",
+   "Ia belajar melalui praktik.",
+   "Jelas, tanpa pendampingan."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-078",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Dua tim menjadwalkan survei di lokasi sama. Anda …",
+  "options": [
+   {
+    "text": "Membahas kemungkinan berbagi hasil survei setelah selesai"
+   },
+   {
+    "text": "Memberi tahu tim lain tentang jadwal survei dari tim Anda"
+   },
+   {
+    "text": "Tetap berangkat sesuai rencana tanpa mengubah susunan tim"
+   },
+   {
+    "text": "Membatalkan jadwal tim lain karena tim Anda lebih dulu"
+   },
+   {
+    "text": "Menyamakan kebutuhan data dan membagi tugas kunjungan bersama"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   4,
+   3,
+   2,
+   1,
+   5
+  ],
+  "explanation": "Periksa kebutuhan sebelum menyatukan sumber daya.",
+  "optionExplanations": [
+   "Kerja sama baru di akhir.",
+   "Informasi satu arah.",
+   "Peluang kerja sama terlewat.",
+   "Bertindak sepihak.",
+   "Hemat tenaga dan saling melengkapi."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-079",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Pakar eksternal menawarkan bantuan tanpa ruang lingkup jelas. Anda …",
+  "options": [
+   {
+    "text": "Menyusun tujuan, batas data, dan persetujuan sebelum mulai"
+   },
+   {
+    "text": "Menunda jawaban sampai ada kebutuhan yang benar-benar mendesak"
+   },
+   {
+    "text": "Mengadakan pertemuan perkenalan umum dengan seluruh anggota tim"
+   },
+   {
+    "text": "Memberinya akses penuh supaya bantuannya bisa segera dimulai"
+   },
+   {
+    "text": "Meminta proposal lalu meninjaunya bersama atasan Anda di kantor"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   3,
+   1,
+   4
+  ],
+  "explanation": "Kolaborasi memerlukan mandat dan batas informasi.",
+  "optionExplanations": [
+   "Kerja sama jelas dan aman.",
+   "Peluang menggantung.",
+   "Baik, ruang lingkup belum jelas.",
+   "Data berisiko.",
+   "Hati-hati, belum menyepakati batas."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-080",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Serah terima antarshift sering kehilangan informasi. Anda …",
+  "options": [
+   {
+    "text": "Membuat catatan pribadi setiap kali pergantian shift berlangsung"
+   },
+   {
+    "text": "Menyusun catatan standar bersama lalu mengujinya satu minggu"
+   },
+   {
+    "text": "Mengandalkan pesan lisan karena lebih cepat bagi semua petugas"
+   },
+   {
+    "text": "Menyampaikan bahwa shift malam perlu lebih teliti saat bertugas"
+   },
+   {
+    "text": "Menyepakati daftar periksa yang dipakai bersama oleh semua shift"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "explanation": "Uji coba menunjukkan apakah daftar benar-benar mengatasi kehilangan informasi.",
+  "optionExplanations": [
+   "Hanya membantu diri sendiri.",
+   "Disepakati dan diuji.",
+   "Informasi tetap mudah hilang.",
+   "Menyalahkan satu pihak.",
+   "Baik, belum diuji."
+  ],
+  "hints": [
+   "Apa tujuan bersama dalam situasi ini?",
+   "Komunikasi langsung + kesepakatan + tindak lanjut.",
+   "Coret pilihan yang sepihak atau menghindar."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-081",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Jadwal rapat bertabrakan dengan ibadah sebagian anggota. Anda …",
+  "options": [
+   {
+    "text": "Meminta anggota yang beribadah menyesuaikan dengan jadwal rapat"
+   },
+   {
+    "text": "Mengirim notulen lengkap kepada anggota yang tidak dapat hadir"
+   },
+   {
+    "text": "Memindahkan rapat ke jam kosong yang sudah dipastikan bersama"
+   },
+   {
+    "text": "Mencari jam bersama dan memastikan semua bisa memberi pendapat"
+   },
+   {
+    "text": "Meminta mereka menunda ibadah karena rapatnya sangat penting"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   2,
+   3,
+   4,
+   5,
+   1
+  ],
+  "explanation": "Kesempatan berpartisipasi lebih utuh bila waktu disepakati.",
+  "optionExplanations": [
+   "Tidak setara.",
+   "Informasi sampai, suaranya tidak.",
+   "Baik, partisipasi belum dipastikan.",
+   "Semua dapat ikut serta.",
+   "Melanggar hak beribadah."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-082",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Warga kurang memahami bahasa teknis saat konsultasi. Anda …",
+  "options": [
+   {
+    "text": "Membagikan daftar istilah agar warga dapat mempelajarinya"
+   },
+   {
+    "text": "Memakai bahasa sederhana dan gambar, lalu mengecek pemahaman"
+   },
+   {
+    "text": "Mengulangi penjelasan yang sama dengan suara lebih perlahan"
+   },
+   {
+    "text": "Menjelaskan istilah itu memakai contoh dari kehidupan harian"
+   },
+   {
+    "text": "Menyelesaikan konsultasi karena materinya memang cukup sulit"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   2,
+   4,
+   1
+  ],
+  "explanation": "Umpan balik memastikan pesan dipahami.",
+  "optionExplanations": [
+   "Beban belajar ada pada warga.",
+   "Pesan dipastikan sampai.",
+   "Istilahnya tetap sulit.",
+   "Membantu, tanpa pengecekan.",
+   "Warga diabaikan."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-083",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Rekan menjadikan logat teman sebagai lelucon yang membuatnya tidak nyaman. Anda …",
+  "options": [
+   {
+    "text": "Mengingatkannya agar menghormati perbedaan logat setiap orang"
+   },
+   {
+    "text": "Diam supaya suasana kerja di ruangan tetap terasa tenang"
+   },
+   {
+    "text": "Menghibur teman yang dijadikan lelucon setelah suasana reda"
+   },
+   {
+    "text": "Menghentikannya dengan santun dan menanyakan keadaan teman itu"
+   },
+   {
+    "text": "Ikut menirukan logat itu supaya suasana kantor lebih akrab"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   4,
+   2,
+   3,
+   5,
+   1
+  ],
+  "explanation": "Hentikan perilaku dan utamakan orang terdampak.",
+  "optionExplanations": [
+   "Tepat, korban belum diperhatikan.",
+   "Perilaku dibiarkan.",
+   "Peduli, tetapi tidak menghentikan.",
+   "Perilaku berhenti dan korban didukung.",
+   "Memperburuk keadaan."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-084",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Rancangan taman berpotensi mengganggu kegiatan adat rutin. Anda …",
+  "options": [
+   {
+    "text": "Memetakan kebutuhan bersama warga lalu menguji pilihan desain"
+   },
+   {
+    "text": "Mengundang perwakilan adat untuk berkonsultasi tentang desain"
+   },
+   {
+    "text": "Membaca dokumentasi kegiatan adat sebelum menyelesaikan desain"
+   },
+   {
+    "text": "Memindahkan kegiatan adat ke tempat lain agar proyek berjalan"
+   },
+   {
+    "text": "Melanjutkan rancangan karena taman itu juga bermanfaat bagi warga"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   4,
+   3,
+   1,
+   2
+  ],
+  "explanation": "Desain inklusif melibatkan pengguna sebelum keputusan.",
+  "optionExplanations": [
+   "Warga terlibat dan hasilnya teruji.",
+   "Melibatkan warga, tanpa pengujian.",
+   "Memahami sepihak.",
+   "Keputusan sepihak.",
+   "Mengabaikan dampaknya."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-085",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Peserta tuli meminta akses materi diskusi langsung. Anda …",
+  "options": [
+   {
+    "text": "Menanyakan pilihannya lalu menyiapkan bantuan komunikasi itu"
+   },
+   {
+    "text": "Menyediakan transkripsi langsung yang sudah tersedia di kantor"
+   },
+   {
+    "text": "Menyarankannya memilih acara lain yang lebih mudah diikuti"
+   },
+   {
+    "text": "Mengirim rangkuman materi kepadanya setelah acara itu selesai"
+   },
+   {
+    "text": "Memintanya membawa penerjemah sendiri pada hari acara nanti"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   4,
+   1,
+   3,
+   2
+  ],
+  "explanation": "Tanyakan kebutuhan agar akses sesuai selama sesi.",
+  "optionExplanations": [
+   "Sesuai kebutuhan sebenarnya.",
+   "Membantu, belum tentu sesuai.",
+   "Menyingkirkan peserta.",
+   "Tidak memberi akses langsung.",
+   "Beban dialihkan."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-086",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Warga pendatang jarang berbicara dalam forum lingkungan. Anda …",
+  "options": [
+   {
+    "text": "Mendahulukan pendapat warga lama yang lebih mengenal wilayah"
+   },
+   {
+    "text": "Mengajak mereka berbicara dalam kelompok kecil lebih dahulu"
+   },
+   {
+    "text": "Membagikan undangan yang sama kepada seluruh warga lingkungan"
+   },
+   {
+    "text": "Mencari hambatannya dan membuka beberapa cara memberi masukan"
+   },
+   {
+    "text": "Menganggap mereka setuju karena tidak menyampaikan keberatan"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   1,
+   4,
+   3,
+   5,
+   2
+  ],
+  "explanation": "Hambatan partisipasi perlu diketahui sebelum menentukan solusi.",
+  "optionExplanations": [
+   "Mendiskriminasi pendatang.",
+   "Membantu, hambatannya belum diketahui.",
+   "Setara, tetapi belum menjawab masalah.",
+   "Solusinya sesuai sebab.",
+   "Diam disalahartikan."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-087",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Rekan menolak makanan karena keyakinannya. Anda mengurus konsumsi berikutnya. Anda …",
+  "options": [
+   {
+    "text": "Memberi tahu grup tentang keyakinannya supaya semua memahami"
+   },
+   {
+    "text": "Menambahkan buah yang dapat dimakan oleh hampir semua peserta"
+   },
+   {
+    "text": "Memintanya membawa makanan sendiri pada kegiatan berikutnya"
+   },
+   {
+    "text": "Menyediakan menu lain yang sudah dipastikan sesuai untuknya"
+   },
+   {
+    "text": "Menanyakan kebutuhan peserta secara pribadi dan melabeli menu"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   3,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Akomodasi dapat dilakukan tanpa membuka informasi pribadi.",
+  "optionExplanations": [
+   "Membuka informasi pribadi.",
+   "Membantu sebagian.",
+   "Beban dialihkan.",
+   "Tepat untuk satu orang.",
+   "Semua terakomodasi, privasi terjaga."
+  ],
+  "hints": [
+   "Siapa yang mungkin tersisih?",
+   "Tanyakan kebutuhan, lalu sesuaikan bersama.",
+   "Coret pilihan yang memaksa atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-088",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Anda menerima tautan pembaruan akun yang mencurigakan. Anda …",
+  "options": [
+   {
+    "text": "Memasukkan kata sandi lama untuk menguji keaslian tautannya"
+   },
+   {
+    "text": "Melaporkan pesan itu tanpa membuka tautan yang ada di dalamnya"
+   },
+   {
+    "text": "Menghapus pesan itu lalu melanjutkan pekerjaan seperti biasa"
+   },
+   {
+    "text": "Meneruskan tautannya ke grup untuk menanyakan keasliannya"
+   },
+   {
+    "text": "Melapor ke tim keamanan dan mengecek akun lewat alamat resmi"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   4,
+   3,
+   2,
+   5
+  ],
+  "explanation": "Verifikasi independen dan laporan membantu melindungi pengguna lain.",
+  "optionExplanations": [
+   "Akun dapat diambil alih.",
+   "Aman, belum mengecek layanan.",
+   "Aman bagi diri sendiri saja.",
+   "Orang lain bisa membukanya.",
+   "Diri sendiri dan orang lain terlindungi."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-089",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "File internal salah dibagikan secara publik. Anda memiliki hak pengaturan. Anda …",
+  "options": [
+   {
+    "text": "Menutup akses publik lalu memberi tahu pemilik berkas tersebut"
+   },
+   {
+    "text": "Menunggu keluhan masuk sebelum memutuskan langkah berikutnya"
+   },
+   {
+    "text": "Menutup akses dan melaporkan kejadian beserta riwayatnya"
+   },
+   {
+    "text": "Menghubungi pengelola berkas dan menunggu petunjuk darinya"
+   },
+   {
+    "text": "Menghapus jejak pembagian supaya masalahnya tidak membesar"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   4,
+   2,
+   5,
+   3,
+   1
+  ],
+  "explanation": "Batasi paparan dan pertahankan bukti untuk evaluasi.",
+  "optionExplanations": [
+   "Paparan berhenti, laporan belum lengkap.",
+   "Risiko terus berjalan.",
+   "Cepat dan dapat dievaluasi.",
+   "Akses masih terbuka.",
+   "Menghilangkan bukti."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-090",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Tim kesulitan mengadopsi aplikasi baru. Anda …",
+  "options": [
+   {
+    "text": "Mengadakan demonstrasi alur kerja di hadapan seluruh tim"
+   },
+   {
+    "text": "Memakai cara lama sampai aplikasi itu lebih mudah digunakan"
+   },
+   {
+    "text": "Mengerjakan semua input sendiri supaya pekerjaan tetap lancar"
+   },
+   {
+    "text": "Membuat latihan dari tugas nyata dan mengumpulkan kendalanya"
+   },
+   {
+    "text": "Mengirimkan manual resmi aplikasi itu kepada semua anggota"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   4,
+   1,
+   2,
+   5,
+   3
+  ],
+  "explanation": "Praktik dan umpan balik membangun kemampuan tim.",
+  "optionExplanations": [
+   "Jelas, tetapi tanpa praktik.",
+   "Menolak perubahan.",
+   "Tim tidak berkembang.",
+   "Belajar melalui praktik dan umpan balik.",
+   "Informasi satu arah."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-091",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Alat AI publik dapat merangkum aduan rahasia. Anda …",
+  "options": [
+   {
+    "text": "Merangkumnya sendiri secara manual pada komputer kantor yang aman"
+   },
+   {
+    "text": "Meminta arahan atasan sebelum mulai merangkum aduan tersebut"
+   },
+   {
+    "text": "Mengunggah dokumen lengkap supaya rangkumannya lebih akurat"
+   },
+   {
+    "text": "Memakai alat yang disetujui kantor lalu memeriksa hasilnya"
+   },
+   {
+    "text": "Mengunggah isinya setelah nama setiap pelapor Anda hapus"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   4,
+   3,
+   1,
+   5,
+   2
+  ],
+  "explanation": "Penghapusan nama saja masih dapat menyisakan pengenal.",
+  "optionExplanations": [
+   "Aman, belum memakai sarana resmi.",
+   "Hati-hati, tetapi menunggu.",
+   "Data rahasia terpapar.",
+   "Efisien, aman, dan bertanggung jawab.",
+   "Masih ada pengenal lain."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-092",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Data dashboard berbeda dari sumber. Anda …",
+  "options": [
+   {
+    "text": "Memakai angka yang menunjukkan capaian paling baik bagi unit"
+   },
+   {
+    "text": "Memberi catatan tentang selisih angka itu pada draf internal"
+   },
+   {
+    "text": "Memakai angka terbaru karena kemungkinan besar lebih tepat"
+   },
+   {
+    "text": "Menandainya sementara, menelusuri sumber, dan menguji ulang"
+   },
+   {
+    "text": "Menahan publikasi dan meminta pengelola data memeriksanya"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   1,
+   3,
+   2,
+   5,
+   4
+  ],
+  "explanation": "Validasi dari sumber sampai tampilan mencegah angka keliru dipakai.",
+  "optionExplanations": [
+   "Tidak jujur.",
+   "Terbuka, belum menelusuri.",
+   "Dugaan tanpa pemeriksaan.",
+   "Masalah selesai sampai akar.",
+   "Aman, bergantung pihak lain."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-093",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Banyak salinan dokumen membuat revisi tertukar. Anda …",
+  "options": [
+   {
+    "text": "Menetapkan satu dokumen induk dengan hak akses dan riwayat"
+   },
+   {
+    "text": "Mengirim ulang semua versi supaya setiap orang dapat memilih"
+   },
+   {
+    "text": "Menambahkan tanggal pada nama berkas yang Anda simpan sendiri"
+   },
+   {
+    "text": "Memusatkan dokumen di folder resmi dengan aturan penamaan"
+   },
+   {
+    "text": "Menghapus semua revisi lama supaya hanya tersisa satu berkas"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   3,
+   4,
+   1
+  ],
+  "explanation": "Satu sumber dan riwayat versi memudahkan pemulihan.",
+  "optionExplanations": [
+   "Satu sumber yang dapat ditelusuri.",
+   "Menambah kebingungan.",
+   "Hanya membantu Anda.",
+   "Tertib, tanpa riwayat versi.",
+   "Data penting bisa hilang."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-094",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Internet lokasi survei tidak stabil. Anda …",
+  "options": [
+   {
+    "text": "Menguji mode luring resmi dan mengecek sinkronisasinya nanti"
+   },
+   {
+    "text": "Mencari titik dengan sinyal paling kuat sebelum survei mulai"
+   },
+   {
+    "text": "Menyimpan data di akun penyimpanan publik milik Anda sendiri"
+   },
+   {
+    "text": "Menunda survei sampai jaringan di lokasi itu kembali membaik"
+   },
+   {
+    "text": "Menyiapkan formulir kertas cadangan sesuai prosedur kantor"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   3,
+   1,
+   2,
+   4
+  ],
+  "explanation": "Rencanakan pengumpulan sekaligus pemeriksaan kelengkapan.",
+  "optionExplanations": [
+   "Siap sebelum dan sesudah survei.",
+   "Belum tentu cukup.",
+   "Data tidak aman.",
+   "Pekerjaan berhenti.",
+   "Aman, perlu input ulang."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-095",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Rekan meminta akun Anda karena aksesnya belum aktif. Anda …",
+  "options": [
+   {
+    "text": "Membiarkannya memakai komputer Anda yang sudah terbuka aksesnya"
+   },
+   {
+    "text": "Menolak berbagi akun dan membantunya menghubungi pihak admin"
+   },
+   {
+    "text": "Membantu mengurus aksesnya dan membagi tugas untuk sementara"
+   },
+   {
+    "text": "Menyarankannya membaca panduan pengajuan akses di situs kantor"
+   },
+   {
+    "text": "Memberikan kata sandi dengan pesan agar segera digantinya"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   4,
+   5,
+   3,
+   1
+  ],
+  "explanation": "Identitas pengguna harus tetap dapat ditelusuri.",
+  "optionExplanations": [
+   "Jejak pengguna menjadi kabur.",
+   "Tepat, pekerjaannya masih tertahan.",
+   "Aman dan pekerjaan tetap berjalan.",
+   "Bantuan terbatas.",
+   "Melanggar keamanan akun."
+  ],
+  "hints": [
+   "Data atau sistem apa yang harus dijaga?",
+   "Manfaat + keamanan + jalur resmi.",
+   "Coret pilihan yang membuka data atau membagikan akses."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-096",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Anda menemukan salah hitung di laporan yang sudah terkirim. Anda …",
+  "options": [
+   {
+    "text": "Memperbaiki salinan milik Anda agar arsip pribadi tetap benar"
+   },
+   {
+    "text": "Memberi tahu penerima agar menunda pemakaian selama diperiksa"
+   },
+   {
+    "text": "Menunggu apakah ada penerima yang menemukan kesalahan itu"
+   },
+   {
+    "text": "Melaporkan kesalahan itu kepada ketua tim supaya ditangani"
+   },
+   {
+    "text": "Mengecek dampaknya dan segera mengirim koreksi ke penerima"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   4,
+   1,
+   3,
+   5
+  ],
+  "explanation": "Pemakai angka lama perlu menerima koreksi yang jelas.",
+  "optionExplanations": [
+   "Penerima masih memakai angka salah.",
+   "Mencegah dampak, koreksi belum ada.",
+   "Tidak bertanggung jawab.",
+   "Jalurnya benar, penerima belum tahu.",
+   "Kesalahan diperbaiki sampai pengguna."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-097",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Volume tagihan vendor melebihi hasil ukur. Anda …",
+  "options": [
+   {
+    "text": "Memotong angkanya berdasarkan perkiraan Anda di lapangan"
+   },
+   {
+    "text": "Menyetujuinya supaya hubungan baik dengan vendor tetap terjaga"
+   },
+   {
+    "text": "Mencatat selisihnya dan mengajak vendor mengukur ulang"
+   },
+   {
+    "text": "Meneruskan catatan selisih itu kepada atasan untuk diputuskan"
+   },
+   {
+    "text": "Menahan rekomendasi dan meminta penjelasan tertulis dari vendor"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   1,
+   5,
+   3,
+   4
+  ],
+  "explanation": "Verifikasi bersama memberi dasar objektif untuk keputusan.",
+  "optionExplanations": [
+   "Tanpa dasar ukur.",
+   "Merugikan keuangan.",
+   "Keputusan berdasar bukti bersama.",
+   "Prosedural, belum diverifikasi.",
+   "Hati-hati, belum diukur ulang."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-098",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Dua tugas mendesak tidak mungkin selesai bersamaan. Anda …",
+  "options": [
+   {
+    "text": "Memetakan dampaknya dan menyepakati prioritas dengan atasan"
+   },
+   {
+    "text": "Memilih tugas yang paling mudah tanpa memberi kabar siapa pun"
+   },
+   {
+    "text": "Mengerjakan yang datang lebih dulu sambil memberi kabar"
+   },
+   {
+    "text": "Mengusulkan urutan pengerjaan berdasarkan tenggat keduanya"
+   },
+   {
+    "text": "Menjanjikan keduanya selesai supaya atasan tidak merasa khawatir"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   3,
+   4,
+   1
+  ],
+  "explanation": "Komunikasi sejak awal memberi ruang untuk mengatur sumber daya.",
+  "optionExplanations": [
+   "Terbuka sejak awal.",
+   "Pihak lain tidak dapat bersiap.",
+   "Komunikatif, dampak belum dinilai.",
+   "Baik, belum melihat dampak.",
+   "Janji tidak realistis."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-099",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Anda ditugasi menilai aspek di luar keahlian. Anda …",
+  "options": [
+   {
+    "text": "Memakai hasil penilaian proyek lama yang tampak paling mirip"
+   },
+   {
+    "text": "Membaca pedomannya dan menyiapkan daftar pertanyaan penting"
+   },
+   {
+    "text": "Menandatangani penilaian karena tugas itu sudah diberikan"
+   },
+   {
+    "text": "Meminta pendampingan seorang ahli sebelum mulai menilainya"
+   },
+   {
+    "text": "Menyampaikan batas keahlian dan mengusulkan penelaah ahli"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   3,
+   1,
+   4,
+   5
+  ],
+  "explanation": "Penilaian penting membutuhkan kompetensi dan tanggung jawab jelas.",
+  "optionExplanations": [
+   "Belum tentu sesuai.",
+   "Berusaha, kompetensi belum cukup.",
+   "Tanpa dasar kajian.",
+   "Tepat, batasnya belum disampaikan.",
+   "Jujur dan memberi solusi."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-100",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Kesalahan input berulang meski sudah diingatkan. Anda koordinator. Anda …",
+  "options": [
+   {
+    "text": "Mencari akar masalah bersama tim dan mengukur perbaikannya"
+   },
+   {
+    "text": "Menambah satu pemeriksaan sebelum setiap data dikirimkan"
+   },
+   {
+    "text": "Mengulang pengarahan umum tentang cara input yang benar"
+   },
+   {
+    "text": "Mengumumkan nama yang sering keliru supaya lebih berhati-hati"
+   },
+   {
+    "text": "Memperbaiki sendiri setiap kesalahan tanpa memberi tahu tim"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   4,
+   3,
+   1,
+   2
+  ],
+  "explanation": "Perbaikan proses perlu dievaluasi efektivitasnya.",
+  "optionExplanations": [
+   "Perubahan dapat dibuktikan.",
+   "Mengurangi kesalahan, akar tetap ada.",
+   "Sudah pernah dan belum berhasil.",
+   "Mempermalukan.",
+   "Tim tidak belajar."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-101",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Vendor mengirim hadiah pribadi saat evaluasi berlangsung. Anda …",
+  "options": [
+   {
+    "text": "Menolak, mencatat, dan melaporkannya sesuai aturan instansi"
+   },
+   {
+    "text": "Menerimanya karena hadiah itu diberikan secara pribadi"
+   },
+   {
+    "text": "Menolaknya dan memberi tahu atasan tentang kiriman tersebut"
+   },
+   {
+    "text": "Menolaknya dengan sopan dan menganggap urusan itu selesai"
+   },
+   {
+    "text": "Membagikannya kepada tim supaya tidak ada yang diuntungkan"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   4,
+   3,
+   2
+  ],
+  "explanation": "Jaga independensi serta jejak penanganan.",
+  "optionExplanations": [
+   "Independen dan tercatat.",
+   "Konflik kepentingan.",
+   "Tepat, belum lewat mekanisme resmi.",
+   "Tepat, tanpa jejak.",
+   "Tetap menerima pemberian."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-102",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Anda akan cuti ketika proyek memasuki tahap penting. Anda …",
+  "options": [
+   {
+    "text": "Mengambil cuti sesuai jadwal dan melanjutkan setelah kembali"
+   },
+   {
+    "text": "Mengadakan serah terima lisan dengan pengganti yang resmi"
+   },
+   {
+    "text": "Menyerahkan status, risiko, dan tenggat tertulis ke pengganti"
+   },
+   {
+    "text": "Mengirim daftar tugas Anda kepada koordinator sebelum cuti"
+   },
+   {
+    "text": "Meninggalkan berkas di meja supaya mudah ditemukan rekan"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   1,
+   4,
+   5,
+   3,
+   2
+  ],
+  "explanation": "Penerima tugas perlu mandat dan informasi untuk bertindak.",
+  "optionExplanations": [
+   "Proyek tertahan.",
+   "Baik, tetapi rawan terlupa.",
+   "Pengganti dapat langsung bertindak.",
+   "Ada informasi, tanpa pengganti.",
+   "Tanpa arahan."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-103",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Target tercapai tetapi keluhan kualitas meningkat. Anda …",
+  "options": [
+   {
+    "text": "Menyampaikan capaian target tanpa menyinggung soal keluhan"
+   },
+   {
+    "text": "Mencatat keluhan yang masuk untuk laporan periode berikutnya"
+   },
+   {
+    "text": "Mempertahankan cara kerja karena targetnya sudah tercapai"
+   },
+   {
+    "text": "Meminta tim mengevaluasi kualitas hasil kerja bersama-sama"
+   },
+   {
+    "text": "Mempelajari contoh keluhan dan menguji perbaikan mutunya"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   3,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Kinerja mencakup mutu hasil yang dialami warga.",
+  "optionExplanations": [
+   "Menutupi masalah.",
+   "Tindakan tertunda.",
+   "Mutu diabaikan.",
+   "Tepat, belum berbasis data.",
+   "Berbasis bukti dan terukur."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-104",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Ada ajakan eksplisit melakukan kekerasan di grup kerja. Anda …",
+  "options": [
+   {
+    "text": "Menyimpan bukti seperlunya dan segera melapor ke pihak resmi"
+   },
+   {
+    "text": "Keluar dari grup itu tanpa memberi tahu siapa pun di kantor"
+   },
+   {
+    "text": "Meneruskan ajakan itu ke grup lain sebagai peringatan bersama"
+   },
+   {
+    "text": "Segera melaporkan pesan itu kepada pengelola keamanan kantor"
+   },
+   {
+    "text": "Meminta admin meninjau grup dan mengingatkan para anggotanya"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   1,
+   4,
+   3
+  ],
+  "explanation": "Fokus pada ancaman konkret dan penanganan yang aman.",
+  "optionExplanations": [
+   "Cepat, aman, dan berbukti.",
+   "Ancaman dibiarkan.",
+   "Memperluas penyebaran.",
+   "Tepat, bukti belum dijaga.",
+   "Terlalu ringan untuk ancaman nyata."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-105",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Rekan berbeda pandangan politik secara damai. Anda …",
+  "options": [
+   {
+    "text": "Bekerja sama seperti biasa dan menilai dari sikap kerjanya"
+   },
+   {
+    "text": "Menghindari proyek yang mengharuskan Anda bekerja dengannya"
+   },
+   {
+    "text": "Menyepakati agar pembicaraan berfokus pada agenda pekerjaan"
+   },
+   {
+    "text": "Menyebutnya berbahaya karena pandangannya jauh berbeda"
+   },
+   {
+    "text": "Membatasi percakapan pada tugas Anda sendiri setiap harinya"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   4,
+   1,
+   3
+  ],
+  "explanation": "Perbedaan damai bukan bukti kekerasan.",
+  "optionExplanations": [
+   "Adil dan profesional.",
+   "Merugikan kerja sama.",
+   "Menjaga suasana.",
+   "Menuduh tanpa bukti.",
+   "Aman, tetapi berjarak."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-106",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Warga dipaksa mengikuti keyakinan kelompok tertentu agar dilayani. Anda penanggung jawab loket. Anda …",
+  "options": [
+   {
+    "text": "Menyarankan warga pindah loket agar segera mendapat layanan"
+   },
+   {
+    "text": "Mencabut syarat itu dan segera melayani warga yang dirugikan"
+   },
+   {
+    "text": "Meminta pengawas segera datang dan menangani persoalan itu"
+   },
+   {
+    "text": "Mempertahankan syarat itu karena sudah biasa dijalankan"
+   },
+   {
+    "text": "Menghentikan syarat itu, melayani warga, dan mencatat kasusnya"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   4,
+   3,
+   1,
+   5
+  ],
+  "explanation": "Pemaksaan harus dihentikan dan hak layanan dipulihkan.",
+  "optionExplanations": [
+   "Pelanggaran tetap berjalan.",
+   "Hak pulih, belum ditindaklanjuti.",
+   "Tepat, tetapi Anda berwenang bertindak.",
+   "Membenarkan pemaksaan.",
+   "Hak pulih dan ada tindak lanjut."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-107",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Poster anonim menyudutkan kelompok agama tanpa bukti. Anda …",
+  "options": [
+   {
+    "text": "Membuat poster balasan dengan nada yang sama kerasnya"
+   },
+   {
+    "text": "Memeriksa fakta, melapor, dan mendukung klarifikasi yang adil"
+   },
+   {
+    "text": "Memotretnya lalu meminta pendapat teman-teman di media sosial"
+   },
+   {
+    "text": "Mengajak teman-teman agar tidak ikut meneruskan isi poster"
+   },
+   {
+    "text": "Melaporkan poster itu kepada pengelola tanpa menyebarkannya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   1,
+   5,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Hindari memperluas pesan kebencian saat mengoreksi.",
+  "optionExplanations": [
+   "Memperpanjang permusuhan.",
+   "Meluruskan tanpa stigma.",
+   "Memperluas pesan.",
+   "Mencegah, belum meluruskan.",
+   "Tepat, tanpa klarifikasi."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-108",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Diskusi publik mulai berisi pembenaran serangan fisik. Anda moderator. Anda …",
+  "options": [
+   {
+    "text": "Menghentikan hasutan dan mengembalikan diskusi secara aman"
+   },
+   {
+    "text": "Membiarkannya karena setiap peserta bebas berpendapat"
+   },
+   {
+    "text": "Menghentikan sesi sementara sampai suasana kembali tenang"
+   },
+   {
+    "text": "Mengingatkan tata tertib diskusi secara umum kepada peserta"
+   },
+   {
+    "text": "Memberi waktu tambahan supaya pendapatnya dapat dipahami"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   4,
+   3,
+   1
+  ],
+  "explanation": "Dialog memungkinkan perbedaan tanpa membenarkan kekerasan.",
+  "optionExplanations": [
+   "Tegas dan dialog berlanjut.",
+   "Hasutan bukan kebebasan berpendapat.",
+   "Meredam, belum menegaskan batas.",
+   "Kurang tegas.",
+   "Memberi panggung."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-109",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Peserta kegiatan dituduh ekstrem hanya karena pakaian. Anda …",
+  "options": [
+   {
+    "text": "Menolak anggapan itu dan mengajak menilai dari perilakunya"
+   },
+   {
+    "text": "Menjaga jarak darinya sampai semua kecurigaan itu terbukti"
+   },
+   {
+    "text": "Mengingatkan bahwa pakaian tidak membuktikan tuduhan mereka"
+   },
+   {
+    "text": "Menyebarkan namanya supaya panitia lain ikut berhati-hati"
+   },
+   {
+    "text": "Mengalihkan pembicaraan supaya suasana kegiatan tetap nyaman"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   2,
+   4,
+   1,
+   3
+  ],
+  "explanation": "Ciri identitas tidak cukup untuk menuduh seseorang.",
+  "optionExplanations": [
+   "Meluruskan cara menilai.",
+   "Mengucilkan tanpa dasar.",
+   "Tepat, belum memberi ukuran yang adil.",
+   "Merusak nama baik.",
+   "Prasangka tidak diluruskan."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "p1-110",
+  "bank": "tryout",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Panitia ingin mencegah perekrutan yang memakai intimidasi. Program yang Anda usulkan …",
+  "options": [
+   {
+    "text": "Diskusi terarah tentang alasan menolak segala bentuk kekerasan"
+   },
+   {
+    "text": "Poster toleransi yang dipasang di seluruh lokasi kegiatan"
+   },
+   {
+    "text": "Latihan mengenali pemaksaan dan cara mencari bantuan aman"
+   },
+   {
+    "text": "Peniadaan semua forum diskusi selama kegiatan berlangsung"
+   },
+   {
+    "text": "Penyaringan peserta berdasarkan asal suku dan daerahnya"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   4,
+   3,
+   5,
+   2,
+   1
+  ],
+  "explanation": "Pencegahan yang tepat mengajarkan tanda perilaku dan cara mencari bantuan.",
+  "optionExplanations": [
+   "Baik, belum mengajarkan cara bertindak.",
+   "Pesan umum satu arah.",
+   "Langsung menjawab risikonya.",
+   "Menutup ruang dialog.",
+   "Diskriminatif."
+  ],
+  "hints": [
+   "Apakah ini perbedaan pendapat atau ancaman nyata?",
+   "Dialog untuk perbedaan, jalur resmi untuk ancaman.",
+   "Coret pilihan yang menyebarkan pesan atau memberi cap."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ }
+]
