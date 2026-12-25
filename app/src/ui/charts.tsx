@@ -39,7 +39,7 @@ export function WeekChart({ s }: { s: State }) {
           <small>{d === today() ? 'Hari ini' : tanggal(d, { weekday: 'short' })}</small>
         </button>
       ))}</div>
-      <p className="small mute num" aria-live="polite">{tanggal(sel, { weekday: 'long', day: 'numeric', month: 'long' })}: {cur ? `${cur.answered} soal, ${cur.correct} benar, ${mins(cur.sec)}, ${cur.lessons.length} materi, ${cur.xp} XP` : 'belum ada aktivitas'}.</p>
+      <p className="small mute num" aria-live="polite">{tanggal(sel, { weekday: 'long', day: 'numeric', month: 'long' })}: {cur && (cur.answered || cur.sec || cur.lessons.length) ? `${cur.answered} soal, ${cur.correct} benar, ${mins(cur.sec)}, ${cur.lessons.length} materi, ${cur.xp} XP` : 'belum ada aktivitas'}.</p>
     </div>
   )
 }

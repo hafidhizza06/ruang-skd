@@ -57,7 +57,7 @@ function Play({ x, qs }: { x: Session; qs: Question[] }) {
         <div className="row between small mute num"><span>Soal {pos + 1} dari {qs.length}</span>{x.limit && !shown && <strong role="timer" style={{ color: left <= 10 ? 'var(--bad)' : 'var(--ink)', fontSize: 18 }}>{left} detik</strong>}</div>
         <QuestionText q={q} />
         <Options q={q} order={x.order[q.id]} value={value === -1 ? undefined : value} reveal={shown} onPick={setSel} />
-        {shown && <div aria-live="polite" className="page stack"><Explanation q={q} order={x.order[q.id]} value={ans} />{scoreOf(q, ans) === 5 && <p className="small mute">+{XP.correct} XP, diberikan sekali per soal setiap hari.</p>}</div>}
+        {shown && <div aria-live="polite" className="page stack"><Explanation focus q={q} order={x.order[q.id]} value={ans} />{scoreOf(q, ans) === 5 && <p className="small mute">+{XP.correct} XP, diberikan sekali per soal setiap hari.</p>}</div>}
       </section>
       <div className="dock">
         {!diag && <button className="btn" onClick={() => setJip(true)}><MessageCircle size={18} />{shown ? 'Diskusi dengan Jip' : 'Petunjuk'}</button>}

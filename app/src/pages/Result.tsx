@@ -34,7 +34,7 @@ export function Result({ id }: { id: string }) {
 }
 function View({ r }: { r: TryoutResult }) {
   const s = useStore(x => x), p = passing(r.sections, s.profile.track), n = useCount(r.total)
-  const prev = [...s.tryouts].filter(t => t.at < r.at).sort((a, b) => b.at - a.at)[0], best = bestScore(s), d = r.detail
+  const prev = [...s.tryouts].filter(t => t.at < r.at).sort((a, b) => b.at - a.at)[0], best = bestScore(s), d = r.detail, [all, setAll] = useState(false)
   const { data, error, retry } = useAsync(async () => { const qs = await getQuestions(d?.ids ?? []); if (d && qs.length !== d.ids.length) throw new Error('Soal belum lengkap'); return qs }, [r.id])
   const topics = d ? Object.entries(d.topics).map(([id, [a, b]]) => ({ id, v: a / b })).sort((a, b) => a.v - b.v) : []
   const weakest = d ? losses(d.topics)[0]?.topics[0].id : undefined
@@ -52,7 +52,7 @@ function View({ r }: { r: TryoutResult }) {
           <p>{p.ok ? 'Semua nilai ambang batas terlampaui.' : `${p.checks.filter(c => !c.ok).map(c => c.label).join(' dan ')} masih di bawah nilai ambang batas.`} {r.total >= s.profile.target ? 'Target pribadimu juga tercapai.' : `Target pribadimu tinggal ${s.profile.target - r.total} poin lagi.`}</p>
           <p className="small mute">Melewati ambang batas berarti memenuhi nilai minimum, belum tentu lulus seleksi. Kelulusan ditentukan peringkat dan jumlah formasi.</p>
         </div>
-        <ArchGauge sections={r.sections} total={n} target={s.profile.target} caption={`Selesai dalam ${mins(r.seconds)}`} />
+        <ArchGauge sections={r.sections} total={n} target={s.profile.target} caption={r.seconds ? `Selesai dalam ${mins(r.seconds)}` : 'Hasil dari versi sebelumnya'} />
       </section>
 
       <section className="stack">
@@ -73,7 +73,7 @@ function View({ r }: { r: TryoutResult }) {
       </div>
 
       {d && <div className="g2">
-        <section className="card stack"><h2>Penguasaan per materi</h2><p className="small mute">Terlemah: {TOPIC[topics[0].id].name}. Terkuat: {TOPIC[topics[topics.length - 1].id].name}.</p><CompareBars max={100} rows={topics.map(t => ({ label: TOPIC[t.id].name, note: TOPIC[t.id].subject, value: Math.round(t.v * 100), cls: TOPIC[t.id].subject }))} /></section>
+        <section className="card stack"><h2>Penguasaan per materi</h2><p className="small mute">Terlemah: {TOPIC[topics[0].id].name}. Terkuat: {TOPIC[topics[topics.length - 1].id].name}.</p><CompareBars max={100} rows={(all ? topics : topics.slice(0, 8)).map(t => ({ label: TOPIC[t.id].name, note: TOPIC[t.id].subject, value: Math.round(t.v * 100), cls: TOPIC[t.id].subject }))} />{topics.length > 8 && <button className="btn no-print" aria-expanded={all} onClick={() => setAll(!all)}>{all ? 'Tampilkan yang terlemah saja' : `Lihat semua ${topics.length} materi`}</button>}<p className="small mute">Angka adalah persentase poin.</p></section>
         <section className="card stack" style={{ alignContent: 'start' }}><h2>Waktu dan ketelitian</h2>{data ? <Speed r={r} qs={data} /> : error ? <LoadError retry={retry} /> : <Skeleton />}</section>
       </div>}
 

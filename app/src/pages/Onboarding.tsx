@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { startDiagnostic } from '../actions'
 import { MAX_SCORE } from '../config/exam'
 import { SUBJECT_NAME, SUBJECTS } from '../config/topics'
-import { today, type Profile } from '../storage/state'
+import { ensureMissions } from '../engine/progress'
+import { dayOf, today, type Profile } from '../storage/state'
 import { getState, migratedFromV1, update } from '../storage/store'
 import type { Subject } from '../types'
 import { Jip, Logo, Seg } from '../ui/base'
@@ -11,7 +12,7 @@ import { StudyArt } from '../ui/art'
 export function Onboarding() {
   const [step, setStep] = useState(0), [p, setP] = useState<Profile>(() => ({ ...getState().profile }))
   const set = (x: Partial<Profile>) => setP(o => ({ ...o, ...x }))
-  const finish = (keep: boolean) => update(s => { s.profile = { ...(keep ? p : s.profile), name: (keep ? p.name : s.profile.name).trim().slice(0, 24), onboarded: true } })
+  const finish = (keep: boolean) => update(s => { s.profile = { ...(keep ? p : s.profile), name: (keep ? p.name : s.profile.name).trim().slice(0, 24), onboarded: true }; dayOf(s).missions = []; ensureMissions(s) })
   const next = () => setStep(x => x + 1)
   return (
     <div className="onb">

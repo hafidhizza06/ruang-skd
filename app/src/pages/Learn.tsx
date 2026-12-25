@@ -21,7 +21,7 @@ export function Learn() {
         <div className="denah">{ts.map((t, i) => {
           const l = s.lessons[t.id], p = tp[t.id]
           return <a key={t.id} href={'#/belajar/' + t.id} className={t.id === n ? 'next' : ''}>
-            <span className="no">{i + 1}. {t.group}</span>
+            <span className="no">{i + 1}. {t.group}{t.id === n && (l?.step ? ', lanjutkan di sini' : ', mulai di sini')}</span>
             <Door value={l?.done ? 1 : (l?.step ?? 0) / 10} />
             <h3>{t.name}</h3>
             <p className="small mute">{l?.done ? `Selesai, mini quiz ${pct(l.quiz ?? 0)}` : l?.step ? `Lanjut di bagian ${l.step + 1} dari 10` : t.blurb}{p.n > 0 && `. Penguasaan ${pct(p.mastery)}`}</p>

@@ -110,7 +110,7 @@ function Quiz({ qs, guided, done }: { qs: Question[]; guided?: boolean; done: (s
     <div className="row between"><span className="small mute num">Soal {i + 1} dari {qs.length}</span><BookmarkButton id={q.id} /></div>
     {guided && !shown && <div className="say"><Jip /><div className="stack s8"><p>Kita kerjakan pelan-pelan. Kalau bingung, minta petunjuk dulu.</p><div className="row"><button className="btn sm" onClick={() => setJip(true)}>Minta petunjuk</button></div></div></div>}
     <QuestionText q={q} /><Options q={q} order={orders[i]} value={sel} reveal={shown} onPick={setSel} />
-    {shown && <div aria-live="polite" className="page"><Explanation q={q} order={orders[i]} value={sel} /></div>}
+    {shown && <div aria-live="polite" className="page"><Explanation focus q={q} order={orders[i]} value={sel} /></div>}
     <div className="dock">{shown && <button className="btn" onClick={() => setJip(true)}><MessageCircle size={18} />Jip</button>}{shown ? <button className="btn go" onClick={next}>{i + 1 < qs.length ? 'Soal berikutnya' : guided ? 'Lanjut ke mini quiz' : 'Lihat evaluasi'}</button> : <button className="btn go" disabled={sel === undefined} onClick={check}>Periksa jawaban</button>}</div>
     {jip && <JipPanel question={q} answer={shown ? sel : undefined} onClose={() => setJip(false)} />}
   </>

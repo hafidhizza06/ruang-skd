@@ -1,4 +1,5 @@
 import { Bookmark, Check, CircleAlert, X, Zap } from 'lucide-react'
+import { useEffect, useRef } from 'react'
 import { toggleBookmark } from '../actions'
 import { TOPIC } from '../config/topics'
 import { scoreOf } from '../engine/scoring'
@@ -39,11 +40,14 @@ export function BookmarkButton({ id }: { id: string }) {
   return <button className={'icon' + (on ? ' on' : '')} aria-pressed={on} aria-label={on ? 'Hapus bookmark' : 'Simpan soal'} onClick={() => toggleBookmark(id)}><Bookmark size={22} fill={on ? 'currentColor' : 'none'} /></button>
 }
 
-export function Explanation({ q, order, value }: { q: Question; order: number[]; value?: number }) {
+/** focus: gulir ke penjelasan begitu jawaban diperiksa */
+export function Explanation({ q, order, value, focus }: { q: Question; order: number[]; value?: number; focus?: boolean }) {
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => { if (focus) box.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }, [focus])
   const s = scoreOf(q, value), blank = value === undefined || value < 0, tone = s === 5 ? '' : s > 0 ? ' mid' : ' no'
   return (
     <div className="stack">
-      <div className={'why' + tone}>
+      <div className={'why' + tone} ref={box}>
         <h3>{s === 5 ? <Check size={20} /> : <CircleAlert size={20} />}{blank ? 'Belum dijawab' : s === 5 ? (q.subject === 'TKP' ? 'Pilihan terbaik, 5 poin' : 'Benar') : s > 0 ? `Pilihanmu bernilai ${s} dari 5` : 'Belum tepat'}</h3>
         {!blank && s < 5 && <Rich text={q.optionExplanations[value!]} />}
         <Rich text={q.explanation} />

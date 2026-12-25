@@ -29,7 +29,7 @@ export function advice(r: TryoutResult, track: string): string[] {
   if (top) {
     const names = top.topics.slice(0, 2).map(t => TOPIC[t.id].name)
     const days = Math.min(5, Math.max(1, Math.ceil(top.lost / 12)))
-    out.push(`Kamu kehilangan ${top.lost} poin pada ${top.subject} ${top.group.toLowerCase()}. Pelajari ${join(names)} selama ${days} hari sebelum try out berikutnya.`)
+    out.push(`Kamu kehilangan ${top.lost} poin pada ${top.subject} bagian ${top.group.toLowerCase()}. Pelajari ${join(names)} selama ${days} hari sebelum try out berikutnya.`)
   }
   const blank = r.detail.ids.length - Object.keys(r.detail.answers).length
   if (blank) out.push(`Ada ${blank} soal kosong. Jawaban salah tidak mengurangi nilai, jadi isi semua soal sebelum waktu habis.`)
