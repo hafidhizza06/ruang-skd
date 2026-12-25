@@ -1,0 +1,2779 @@
+[
+ {
+  "topic": "nasionalisme",
+  "minutes": 8,
+  "goals": [
+   "Membedakan nasionalisme sehat dari paham yang berlebihan",
+   "Mengenali makna Sumpah Pemuda dan Kebangkitan Nasional",
+   "Memilih sikap yang tepat dalam kasus sehari-hari"
+  ],
+  "concepts": [
+   {
+    "title": "Apa itu nasionalisme?",
+    "text": "Nasionalisme adalah **rasa cinta dan setia kepada bangsa sendiri** yang diwujudkan dalam tindakan. Nasionalisme Indonesia tidak merasa lebih unggul daripada bangsa lain."
+   },
+   {
+    "title": "Batas yang sering keliru",
+    "text": "**Chauvinisme** merendahkan bangsa lain. **Primordialisme** mengutamakan suku atau daerah. **Etnosentrisme** menilai budaya lain dengan ukuran budaya sendiri. Ketiganya menggerus persatuan."
+   },
+   {
+    "title": "Titik balik sejarah",
+    "text": "Sebelum 1908, perlawanan bersifat kedaerahan. Setelah Budi Utomo berdiri, perjuangan memakai **organisasi modern**. Tahun 1928, pemuda berikrar satu tanah air, satu bangsa, dan menjunjung satu bahasa persatuan."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji dua pertanyaan",
+    "text": "Apakah tindakan ini membela kepentingan bangsa? Apakah tindakan ini tetap menghormati orang lain? Nasionalisme sehat menjawab **ya** untuk keduanya."
+   }
+  ],
+  "example": {
+   "question": "Seorang pelajar Indonesia di luar negeri diminta memperkenalkan budayanya. Sikap mana yang mencerminkan nasionalisme sehat?",
+   "steps": [
+    "Cari sikap yang aktif memperkenalkan budaya Indonesia.",
+    "Periksa apakah ada unsur merendahkan budaya lain. Jika ada, coret.",
+    "Pilih sikap yang bangga sekaligus terbuka belajar dari teman-temannya."
+   ],
+   "answer": "Memperkenalkan budaya Indonesia dengan bangga sambil menghargai budaya teman dari negara lain."
+  },
+  "tricks": [
+   "Coret dulu pilihan yang merendahkan, menutup diri, atau pasif.",
+   "Kata mutlak seperti \"semua produk asing dilarang\" biasanya menandakan pilihan yang keliru."
+  ],
+  "mistakes": [
+   "Menganggap semakin keras membela berarti semakin nasionalis.",
+   "Mengira menjunjung bahasa persatuan berarti melarang bahasa daerah."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Mempelajari teknologi asing bertentangan dengan nasionalisme.",
+    "truth": false,
+    "why": "Belajar dari luar boleh, selama tetap mendahulukan kepentingan bangsa."
+   },
+   {
+    "statement": "Sumpah Pemuda lahir dari Kongres Pemuda II.",
+    "truth": true,
+    "why": "Kongres itu berlangsung pada 27–28 Oktober 1928."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Chauvinisme",
+    "back": "Cinta bangsa berlebihan sampai merendahkan bangsa lain"
+   },
+   {
+    "front": "Primordialisme",
+    "back": "Mengutamakan ikatan asal seperti suku atau daerah"
+   },
+   {
+    "front": "Mengapa Budi Utomo penting?",
+    "back": "Memulai perjuangan lewat organisasi modern pada 1908"
+   },
+   {
+    "front": "Isi pokok Sumpah Pemuda",
+    "back": "Satu tanah air, satu bangsa, menjunjung bahasa persatuan"
+   }
+  ],
+  "simple": "Bayangkan bangsa sebagai keluarga. Kamu menyayangi keluargamu dan membelanya, tetapi tidak perlu menghina keluarga tetangga.",
+  "visual": {
+   "type": "timeline",
+   "items": [
+    [
+     "1908",
+     "Budi Utomo berdiri"
+    ],
+    [
+     "1912",
+     "Indische Partij menuntut kemerdekaan"
+    ],
+    [
+     "1928",
+     "Sumpah Pemuda"
+    ],
+    [
+     "1945",
+     "Proklamasi kemerdekaan"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "integritas",
+  "minutes": 8,
+  "goals": [
+   "Memahami integritas sebagai keselarasan pikiran, ucapan, dan tindakan",
+   "Mengenali korupsi, gratifikasi, kolusi, dan nepotisme",
+   "Menentukan sikap saat ada tekanan"
+  ],
+  "concepts": [
+   {
+    "title": "Inti integritas",
+    "text": "Integritas berarti **pikiran, ucapan, dan tindakan selaras** dengan nilai kebenaran, baik saat diawasi maupun tidak."
+   },
+   {
+    "title": "Istilah yang sering keluar",
+    "text": "**Gratifikasi**: pemberian terkait jabatan. **Kolusi**: kesepakatan melawan hukum antarpihak. **Nepotisme**: menguntungkan keluarga atau kroni. **Konflik kepentingan**: hubungan pribadi yang dapat memengaruhi keputusan."
+   },
+   {
+    "title": "Saat ada tekanan",
+    "text": "Hormati orangnya, tetapi **pertahankan faktanya**. Tolak dengan sopan, sampaikan data asli, dan catat prosesnya."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji keterbukaan",
+    "text": "Bila semua orang mengetahui alasan dan prosesnya, apakah keputusanku tetap dapat dibenarkan? Jika **tidak**, berarti ada masalah integritas."
+   }
+  ],
+  "example": {
+   "question": "Atasan meminta tanggal dokumen dimundurkan agar tampak tepat waktu. Apa sikap yang berintegritas?",
+   "steps": [
+    "Tentukan faktanya: dokumen memang terlambat.",
+    "Coret semua pilihan yang membuat tanggal menjadi tidak benar, termasuk yang \"hanya mundur sehari\".",
+    "Cari pilihan yang mencatat tanggal sebenarnya dan menjelaskan penyebabnya."
+   ],
+   "answer": "Tulis tanggal sebenarnya, lalu jelaskan alasan keterlambatan."
+  },
+  "tricks": [
+   "Bandingkan pilihan dari hasilnya: data asli atau data yang diubah.",
+   "Pilihan yang memindahkan pelanggaran ke orang lain tetap keliru."
+  ],
+  "mistakes": [
+   "Menganggap loyal kepada atasan selalu lebih penting daripada kebenaran.",
+   "Mengira pelanggaran kecil seperti titip absen bukan masalah integritas."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Gratifikasi kepada pegawai negeri yang terkait jabatan perlu dilaporkan.",
+    "truth": true,
+    "why": "Laporan disampaikan kepada KPK paling lambat 30 hari kerja sejak diterima."
+   },
+   {
+    "statement": "Mundur dari penilaian karena ada kerabat berarti tidak bertanggung jawab.",
+    "truth": false,
+    "why": "Mundur dengan terbuka justru mengendalikan konflik kepentingan."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Gratifikasi",
+    "back": "Pemberian dalam arti luas yang terkait jabatan"
+   },
+   {
+    "front": "Nepotisme",
+    "back": "Menguntungkan keluarga atau kroni"
+   },
+   {
+    "front": "Akuntabilitas",
+    "back": "Dapat dipertanggungjawabkan dengan bukti"
+   },
+   {
+    "front": "Konflik kepentingan",
+    "back": "Hubungan pribadi yang dapat memengaruhi keputusan"
+   }
+  ],
+  "simple": "Integritas itu seperti tetap menunggu lampu merah pada tengah malam ketika tidak ada orang yang melihat.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Kenali fakta",
+    "Tolak yang keliru",
+    "Pakai jalur resmi",
+    "Catat dan perbaiki"
+   ]
+  }
+ },
+ {
+  "topic": "bela-negara",
+  "minutes": 8,
+  "goals": [
+   "Menghafal dasar hukum bela negara tanpa tertukar",
+   "Mengenali ancaman militer dan nonmiliter",
+   "Menentukan bela negara sesuai peran"
+  ],
+  "concepts": [
+   {
+    "title": "Hak sekaligus kewajiban",
+    "text": "Bela negara adalah **hak dan kewajiban setiap warga negara**. Bentuknya menyesuaikan peran, misalnya belajar, bekerja jujur, membayar pajak, atau menolak hoaks."
+   },
+   {
+    "title": "Dua pasal yang mirip",
+    "text": "**Pasal 27 ayat 3** memakai frasa \"pembelaan negara\". **Pasal 30 ayat 1** memakai frasa \"pertahanan dan keamanan negara\"."
+   },
+   {
+    "title": "Lima nilai dasar",
+    "text": "Cinta tanah air, sadar berbangsa dan bernegara, setia kepada Pancasila, rela berkorban, dan memiliki kemampuan awal bela negara."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Rumus peran",
+    "text": "Bela negara yang tepat = **sesuai kewenangan** + **melindungi kepentingan bersama**."
+   }
+  ],
+  "example": {
+   "question": "Seorang ahli gizi ingin berkontribusi setelah gempa. Bentuk bela negara apa yang paling sesuai?",
+   "steps": [
+    "Kenali perannya: ahli gizi.",
+    "Kenali kebutuhan setelah gempa: pangan yang aman dan cukup.",
+    "Cocokkan keduanya dan coret pilihan yang mengambil tugas aparat."
+   ],
+   "answer": "Menyusun menu bergizi yang aman bagi pengungsi bersama posko resmi."
+  },
+  "tricks": [
+   "Ingat pasangan 27(3) \"bela\" dan 30(1) \"hankam\".",
+   "Coret pilihan yang membuat warga mengambil alih tugas TNI atau Polri."
+  ],
+  "mistakes": [
+   "Mengira bela negara selalu berarti mengangkat senjata.",
+   "Tertukar antara kekuatan utama dan kekuatan pendukung."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Rakyat adalah kekuatan utama dalam sistem pertahanan rakyat semesta.",
+    "truth": false,
+    "why": "Kekuatan utama adalah TNI dan Polri, sedangkan rakyat kekuatan pendukung."
+   },
+   {
+    "statement": "Hoaks dapat menjadi ancaman nonmiliter.",
+    "truth": true,
+    "why": "Ancaman nonmiliter dapat berdimensi informasi."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pasal 27 ayat 3",
+    "back": "Hak dan kewajiban dalam upaya pembelaan negara"
+   },
+   {
+    "front": "Pasal 30 ayat 1",
+    "back": "Hak dan kewajiban dalam pertahanan dan keamanan negara"
+   },
+   {
+    "front": "Hari Bela Negara",
+    "back": "19 Desember, mengenang PDRI tahun 1948"
+   },
+   {
+    "front": "Pertahanan semesta",
+    "back": "Melibatkan seluruh warga, wilayah, dan sumber daya"
+   }
+  ],
+  "simple": "Negara seperti rumah bersama. Ada yang menjaga pintu, ada yang memasak, ada yang merawat atap. Semua ikut menjaga sesuai perannya.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Pasal 27 ayat 3",
+     "Upaya pembelaan negara"
+    ],
+    [
+     "Pasal 30 ayat 1",
+     "Usaha pertahanan dan keamanan negara"
+    ],
+    [
+     "Pasal 30 ayat 2",
+     "TNI dan Polri kekuatan utama, rakyat kekuatan pendukung"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "pilar-negara",
+  "minutes": 10,
+  "goals": [
+   "Memetakan tugas lembaga negara",
+   "Membedakan kewenangan MA dan MK",
+   "Mengenali proses legislasi dan pemberhentian presiden"
+  ],
+  "concepts": [
+   {
+    "title": "Tiga cabang kekuasaan",
+    "text": "**Legislatif** membentuk undang-undang (DPR bersama Presiden). **Eksekutif** menjalankan pemerintahan (Presiden). **Yudikatif** mengadili (MA dan MK)."
+   },
+   {
+    "title": "MA atau MK?",
+    "text": "Lihat aturan yang diuji. **Undang-undang** terhadap UUD diuji MK. **Peraturan di bawah undang-undang** terhadap undang-undang diuji MA."
+   },
+   {
+    "title": "Lembaga lain yang sering muncul",
+    "text": "**BPK** memeriksa keuangan negara. **KY** mengusulkan calon hakim agung dan menjaga perilaku hakim. **MPR** mengubah dan menetapkan UUD serta melantik Presiden."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Rumus uji aturan",
+    "text": "UU ↔ UUD = **MK**. Di bawah UU ↔ UU = **MA**."
+   },
+   {
+    "title": "Proses pemberhentian Presiden",
+    "text": "DPR berpendapat → MK memeriksa → MPR memutuskan."
+   }
+  ],
+  "example": {
+   "question": "Sebuah peraturan menteri diduga bertentangan dengan undang-undang. Ke lembaga mana pengujiannya diajukan?",
+   "steps": [
+    "Tentukan aturan yang diuji: peraturan menteri.",
+    "Tentukan letaknya: peraturan menteri berada di bawah undang-undang.",
+    "Terapkan rumus: aturan di bawah undang-undang diuji oleh MA."
+   ],
+   "answer": "Mahkamah Agung."
+  },
+  "tricks": [
+   "Tulis pasangan aturannya dulu, baru pilih lembaga.",
+   "Tiga huruf MK cocok dengan \"Konstitusi\", jadi ingat UUD."
+  ],
+  "mistakes": [
+   "Mengira semua pengujian aturan dilakukan MK.",
+   "Tertukar antara KY dan MA dalam urusan hakim."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Perda yang diduga bertentangan dengan undang-undang diuji oleh MA.",
+    "truth": true,
+    "why": "Perda berada di bawah undang-undang."
+   },
+   {
+    "statement": "Hakim konstitusi seluruhnya diusulkan DPR.",
+    "truth": false,
+    "why": "MA, DPR, dan Presiden masing-masing mengajukan tiga orang."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "UU diuji terhadap UUD",
+    "back": "Mahkamah Konstitusi"
+   },
+   {
+    "front": "Grasi dan rehabilitasi",
+    "back": "Presiden memperhatikan pertimbangan MA"
+   },
+   {
+    "front": "Amnesti dan abolisi",
+    "back": "Presiden memperhatikan pertimbangan DPR"
+   },
+   {
+    "front": "Pemeriksa keuangan negara",
+    "back": "BPK"
+   }
+  ],
+  "simple": "Anggap UUD sebagai aturan utama sekolah dan undang-undang sebagai aturan kelas. MK mengecek aturan kelas terhadap aturan sekolah. MA mengecek aturan piket terhadap aturan kelas.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "MK",
+     "Uji UU terhadap UUD, sengketa hasil pemilu"
+    ],
+    [
+     "MA",
+     "Uji aturan di bawah UU, kasasi"
+    ],
+    [
+     "KY",
+     "Usul calon hakim agung, perilaku hakim"
+    ],
+    [
+     "BPK",
+     "Pemeriksaan keuangan negara"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "bahasa-indonesia",
+  "minutes": 10,
+  "goals": [
+   "Menemukan kesalahan ejaan dan kalimat tidak efektif",
+   "Menentukan gagasan utama dan simpulan",
+   "Memilih kata baku dan kata hubung"
+  ],
+  "concepts": [
+   {
+    "title": "Kalimat efektif",
+    "text": "Kalimat efektif memiliki **subjek dan predikat yang jelas**, hemat kata, dan logis. Kata depan di awal seperti \"bagi\" atau \"dalam\" sering menghilangkan subjek."
+   },
+   {
+    "title": "di sebagai imbuhan atau kata depan",
+    "text": "Jika bisa diubah menjadi bentuk **me-**, tulis serangkai: disimpan → menyimpan. Jika menunjukkan **tempat**, tulis terpisah: di lemari."
+   },
+   {
+    "title": "Simpulan bacaan",
+    "text": "Simpulan yang tepat **tidak melampaui bacaan**. Waspadai kata \"semua\", \"pasti\", dan \"satu-satunya\"."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji me-",
+    "text": "Ganti di- dengan me-. Bila masih bermakna, tulis **serangkai**."
+   },
+   {
+    "title": "Koma anak kalimat",
+    "text": "Anak kalimat di depan → **pakai koma**. Anak kalimat di belakang → **tanpa koma**."
+   }
+  ],
+  "example": {
+   "question": "Perbaiki kalimat ini: \"Bagi para peserta-peserta harap di catat dibuku.\"",
+   "steps": [
+    "Hapus \"bagi\" supaya subjeknya jelas.",
+    "\"Para\" dan \"peserta-peserta\" sama-sama jamak, jadi pilih satu.",
+    "Uji di catat → mencatat, maka serangkai: dicatat. Uji dibuku → tempat, maka terpisah: di buku.",
+    "Susun ulang menjadi kalimat aktif yang jelas."
+   ],
+   "answer": "Para peserta harap mencatatnya di buku."
+  },
+  "tricks": [
+   "Cari kata ganda lebih dulu: \"agar supaya\", \"sangat … sekali\", \"para … -an\".",
+   "Untuk gagasan utama, cari kalimat yang paling umum."
+  ],
+  "mistakes": [
+   "Menulis \"dikantor\" atau \"di tulis\".",
+   "Memilih simpulan yang terdengar masuk akal tetapi tidak ada di bacaan."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Penulisan \"di simpan\" sudah tepat.",
+    "truth": false,
+    "why": "Bentuk aktifnya \"menyimpan\", jadi ditulis serangkai: disimpan."
+   },
+   {
+    "statement": "\"Izin\", \"risiko\", dan \"praktik\" adalah kata baku.",
+    "truth": true,
+    "why": "Ketiganya sesuai KBBI."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Bentuk baku \"apotik\"",
+    "back": "apotek"
+   },
+   {
+    "front": "Bentuk baku \"analisa\"",
+    "back": "analisis"
+   },
+   {
+    "front": "Paragraf deduktif",
+    "back": "Gagasan utama berada di awal paragraf"
+   },
+   {
+    "front": "Makna konotatif",
+    "back": "Makna kiasan"
+   }
+  ],
+  "simple": "Kalimat yang baik seperti barisan yang rapi. Kita langsung tahu siapa pelakunya dan apa yang dilakukannya, tanpa ada yang berdiri ganda.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "disimpan",
+     "Imbuhan, serangkai"
+    ],
+    [
+     "di lemari",
+     "Kata depan, terpisah"
+    ],
+    [
+     "ke kantor",
+     "Kata depan, terpisah"
+    ],
+    [
+     "ditulis",
+     "Imbuhan, serangkai"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "pancasila",
+  "minutes": 9,
+  "goals": [
+   "Mencocokkan tindakan dengan sila yang tepat",
+   "Mengenali sejarah perumusan Pancasila",
+   "Memahami Pancasila sebagai dasar negara dan ideologi terbuka"
+  ],
+  "concepts": [
+   {
+    "title": "Kata kunci tiap sila",
+    "text": "1 **ibadah dan toleransi**. 2 **martabat manusia**. 3 **persatuan**. 4 **musyawarah**. 5 **pemerataan dan keadilan**."
+   },
+   {
+    "title": "Perjalanan rumusan",
+    "text": "**1 Juni 1945** Soekarno memperkenalkan nama Pancasila. **22 Juni 1945** lahir Piagam Jakarta. **18 Agustus 1945** rumusan resmi disahkan dalam Pembukaan UUD."
+   },
+   {
+    "title": "Ideologi terbuka",
+    "text": "**Nilai dasar tetap**. **Nilai instrumental**, seperti undang-undang, dapat menyesuaikan zaman. **Nilai praksis** tampak dalam tindakan sehari-hari."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Temukan kata kerjanya",
+    "text": "Tanyakan \"apa inti tindakannya?\", lalu cocokkan dengan kata kunci sila."
+   }
+  ],
+  "example": {
+   "question": "Warga bermusyawarah menentukan jadwal ronda, lalu semua menjalankannya. Sila mana yang paling menonjol?",
+   "steps": [
+    "Cari inti tindakannya: bermusyawarah.",
+    "Cocokkan dengan kata kunci: musyawarah adalah sila keempat.",
+    "Periksa jebakan: persatuan memang ikut terjaga, tetapi itu dampaknya, bukan caranya."
+   ],
+   "answer": "Sila keempat."
+  },
+  "tricks": [
+   "Bedakan proses dan dampak. Soal biasanya menanyakan proses.",
+   "Hafalkan lambang: bintang, rantai, beringin, kepala banteng, padi dan kapas."
+  ],
+  "mistakes": [
+   "Memilih sila ketiga untuk semua kegiatan yang dilakukan bersama.",
+   "Tertukar antara 1 Juni dan 22 Juni."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Rantai emas adalah lambang sila kedua.",
+    "truth": true,
+    "why": "Rantai melambangkan hubungan antarmanusia."
+   },
+   {
+    "statement": "Karena bersifat terbuka, nilai dasar Pancasila dapat diganti.",
+    "truth": false,
+    "why": "Yang dapat menyesuaikan adalah nilai instrumental dan praksisnya."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Sila 2, kata kunci",
+    "back": "Martabat dan persamaan derajat manusia"
+   },
+   {
+    "front": "Sila 5, kata kunci",
+    "back": "Pemerataan dan keadilan"
+   },
+   {
+    "front": "22 Juni 1945",
+    "back": "Piagam Jakarta oleh Panitia Sembilan"
+   },
+   {
+    "front": "Lambang sila ketiga",
+    "back": "Pohon beringin"
+   }
+  ],
+  "simple": "Pancasila seperti fondasi rumah. Cat dan perabot boleh berganti, tetapi fondasinya tetap.",
+  "visual": {
+   "type": "timeline",
+   "items": [
+    [
+     "29 Mei 1945",
+     "Sidang pertama BPUPKI dibuka"
+    ],
+    [
+     "1 Juni 1945",
+     "Nama Pancasila diperkenalkan"
+    ],
+    [
+     "22 Juni 1945",
+     "Piagam Jakarta"
+    ],
+    [
+     "18 Agustus 1945",
+     "Rumusan resmi disahkan"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "uud-1945",
+  "minutes": 10,
+  "goals": [
+   "Mengingat isi tiap alinea Pembukaan",
+   "Mengelompokkan pasal yang sering keluar",
+   "Mengenali hasil empat amendemen"
+  ],
+  "concepts": [
+   {
+    "title": "Pembukaan",
+    "text": "Alinea **1** kemerdekaan hak segala bangsa. **2** hasil perjuangan dan cita-cita. **3** pernyataan kemerdekaan. **4** tujuan negara dan dasar negara."
+   },
+   {
+    "title": "Kelompok pasal",
+    "text": "**27** persamaan hukum, pekerjaan, bela negara. **28A–28J** hak asasi. **29** agama. **30** pertahanan. **31** pendidikan. **33** ekonomi. **34** kesejahteraan sosial."
+   },
+   {
+    "title": "Amendemen",
+    "text": "Empat kali, yaitu **1999, 2000, 2001, dan 2002**. Hasilnya antara lain pembatasan masa jabatan Presiden serta lahirnya MK, KY, dan DPD."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Urutan Pasal 1",
+    "text": "Ayat 1 **bentuk**, ayat 2 **kedaulatan**, ayat 3 **negara hukum**."
+   },
+   {
+    "title": "Angka Pasal 37",
+    "text": "Usul **1/3** anggota, sidang dihadiri **2/3** anggota, putusan **50% + 1** dari seluruh anggota MPR."
+   }
+  ],
+  "example": {
+   "question": "Pasal berapa yang menjamin hak mendapat pendidikan?",
+   "steps": [
+    "Ingat kelompok pasal kesejahteraan: 31 sampai 34.",
+    "Pasal 31 pendidikan, 32 kebudayaan, 33 ekonomi, 34 kesejahteraan sosial.",
+    "Cocokkan dengan kata \"pendidikan\"."
+   ],
+   "answer": "Pasal 31, khususnya ayat 1."
+  },
+  "tricks": [
+   "Buat cerita berurutan: belajar (31), berbudaya (32), berusaha (33), berbagi (34).",
+   "Baca frasa akhir pada kutipan pasal untuk membedakan pasal yang mirip."
+  ],
+  "mistakes": [
+   "Tertukar antara 1/3 syarat usul dan 2/3 syarat hadir.",
+   "Mengira bentuk NKRI dapat diubah melalui amendemen."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Anggaran pendidikan minimal 20 persen dari APBN dan APBD.",
+    "truth": true,
+    "why": "Diatur dalam Pasal 31 ayat 4."
+   },
+   {
+    "statement": "Presiden dapat dipilih kembali tanpa batas.",
+    "truth": false,
+    "why": "Pasal 7 membatasi hanya satu kali pemilihan kembali."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pasal 1 ayat 3",
+    "back": "Negara Indonesia adalah negara hukum"
+   },
+   {
+    "front": "Pasal 29 ayat 2",
+    "back": "Kemerdekaan beragama dan beribadah"
+   },
+   {
+    "front": "Pasal 33 ayat 3",
+    "back": "Bumi, air, dan kekayaan alam untuk kemakmuran rakyat"
+   },
+   {
+    "front": "Pasal 34 ayat 1",
+    "back": "Fakir miskin dan anak telantar dipelihara negara"
+   }
+  ],
+  "simple": "Anggap UUD sebagai lemari berlaci. Kamu tidak perlu hafal semua isi, cukup tahu laci mana untuk topik apa.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "1999 amendemen pertama",
+    "2000 amendemen kedua",
+    "2001 amendemen ketiga",
+    "2002 amendemen keempat"
+   ]
+  }
+ },
+ {
+  "topic": "sejarah",
+  "minutes": 10,
+  "goals": [
+   "Mengurutkan peristiwa penting 1908–1959",
+   "Membedakan sidang BPUPKI dan PPKI",
+   "Mengenali hasil perundingan"
+  ],
+  "concepts": [
+   {
+    "title": "Menuju kemerdekaan",
+    "text": "BPUPKI bersidang dua kali: **dasar negara** (29 Mei–1 Juni) dan **rancangan UUD** (10–17 Juli). Setelah itu PPKI dibentuk."
+   },
+   {
+    "title": "Hasil sidang PPKI",
+    "text": "**18 Agustus**: mengesahkan UUD, memilih Presiden dan Wapres, membentuk Komite Nasional. **19 Agustus**: provinsi dan kementerian. **22 Agustus**: BKR."
+   },
+   {
+    "title": "Empat perundingan",
+    "text": "**Linggarjati** mengakui Jawa, Madura, Sumatra. **Renville** mempersempit wilayah. **Roem-Royen** membuka jalan ke KMB. **KMB** menghasilkan penyerahan kedaulatan."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Urutan perundingan",
+    "text": "**Li-Re-Ro-K**: Linggarjati, Renville, Roem-Royen, KMB."
+   }
+  ],
+  "example": {
+   "question": "Peristiwa mana yang lebih dulu: Piagam Jakarta atau rancangan UUD dalam sidang kedua BPUPKI?",
+   "steps": [
+    "Tulis tanggal Piagam Jakarta: 22 Juni 1945.",
+    "Tulis tanggal sidang kedua BPUPKI: 10–17 Juli 1945.",
+    "Bandingkan bulannya: Juni lebih dulu daripada Juli."
+   ],
+   "answer": "Piagam Jakarta lebih dulu."
+  },
+  "tricks": [
+   "Tulis tahun di samping tiap pilihan sebelum mengurutkan.",
+   "Untuk tahun yang sama, bandingkan bulannya."
+  ],
+  "mistakes": [
+   "Mengira UUD disahkan oleh BPUPKI.",
+   "Tertukar antara sidang PPKI tanggal 18 dan 19 Agustus."
+  ],
+  "checkpoint": [
+   {
+    "statement": "UUD 1945 disahkan PPKI pada 18 Agustus 1945.",
+    "truth": true,
+    "why": "Satu hari setelah proklamasi."
+   },
+   {
+    "statement": "Perjanjian Renville menghasilkan pengakuan kedaulatan.",
+    "truth": false,
+    "why": "Penyerahan kedaulatan merupakan hasil KMB."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Peristiwa Rengasdengklok",
+    "back": "Golongan muda mendesak proklamasi tanpa menunggu Jepang"
+   },
+   {
+    "front": "Linggarjati",
+    "back": "Pengakuan de facto atas Jawa, Madura, dan Sumatra"
+   },
+   {
+    "front": "KMB",
+    "back": "Den Haag 1949, penyerahan kedaulatan"
+   },
+   {
+    "front": "Dekret 5 Juli 1959",
+    "back": "UUD 1945 berlaku kembali"
+   }
+  ],
+  "simple": "Bayangkan sejarah sebagai jalan dengan patok kilometer. Hafalkan beberapa patok besar, lalu letakkan peristiwa lain di antaranya.",
+  "visual": {
+   "type": "timeline",
+   "items": [
+    [
+     "1928",
+     "Sumpah Pemuda"
+    ],
+    [
+     "Mei 1945",
+     "Sidang pertama BPUPKI"
+    ],
+    [
+     "Agustus 1945",
+     "Proklamasi dan sidang PPKI"
+    ],
+    [
+     "1948",
+     "Perjanjian Renville"
+    ],
+    [
+     "1949",
+     "Konferensi Meja Bundar"
+    ],
+    [
+     "1950",
+     "Kembali ke negara kesatuan"
+    ],
+    [
+     "1959",
+     "Dekret Presiden"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "bhinneka",
+  "minutes": 7,
+  "goals": [
+   "Menjelaskan asal dan makna semboyan",
+   "Mengingat pasal identitas negara",
+   "Memilih sikap yang menghargai perbedaan"
+  ],
+  "concepts": [
+   {
+    "title": "Asal semboyan",
+    "text": "Berasal dari Kakawin **Sutasoma** karya **Mpu Tantular** pada masa Majapahit. Maknanya: berbeda-beda tetapi tetap satu."
+   },
+   {
+    "title": "Bersatu tidak berarti seragam",
+    "text": "Yang disatukan adalah **tujuan dan kebangsaan**, sedangkan budaya, agama, dan bahasa daerah tetap dihormati."
+   },
+   {
+    "title": "Identitas negara",
+    "text": "Pasal **35** bendera, **36** bahasa, **36A** lambang dan semboyan, **36B** lagu kebangsaan."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Toleransi",
+    "text": "**Memberi ruang** + **tidak memaksa** + **bekerja sama** dalam hal yang menjadi kepentingan bersama."
+   }
+  ],
+  "example": {
+   "question": "Panitia ingin menghapus semua tarian daerah dari acara kantor agar adil. Apakah ini sesuai semboyan?",
+   "steps": [
+    "Tanyakan: apakah perbedaan dihormati atau dihapus?",
+    "Menghapus semua tarian berarti menghilangkan keberagaman.",
+    "Cari cara lain yang memberi ruang bagi semua, misalnya tampil bergiliran."
+   ],
+   "answer": "Tidak sesuai. Lebih tepat memberi giliran kepada beberapa daerah."
+  },
+  "tricks": [
+   "Coret pilihan yang menyeragamkan, memaksa, atau memisahkan.",
+   "Ingat \"Bendera, Bahasa, Lambang, Lagu\" untuk Pasal 35 sampai 36B."
+  ],
+  "mistakes": [
+   "Mengira adil berarti semua harus sama.",
+   "Tertukar antara Sutasoma dan Negarakertagama."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Bhinneka Tunggal Ika berasal dari Negarakertagama.",
+    "truth": false,
+    "why": "Asalnya Kakawin Sutasoma."
+   },
+   {
+    "statement": "Negara menghormati bahasa daerah sebagai kekayaan budaya.",
+    "truth": true,
+    "why": "Diatur dalam Pasal 32 ayat 2."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Penulis Sutasoma",
+    "back": "Mpu Tantular"
+   },
+   {
+    "front": "Pasal 36A",
+    "back": "Lambang negara Garuda Pancasila dan semboyannya"
+   },
+   {
+    "front": "Pasal 36B",
+    "back": "Lagu kebangsaan Indonesia Raya"
+   },
+   {
+    "front": "Penulis Negarakertagama",
+    "back": "Mpu Prapanca"
+   }
+  ],
+  "simple": "Seperti satu orkestra. Alat musiknya berbeda, tetapi memainkan lagu yang sama.",
+  "visual": {
+   "type": "venn",
+   "items": [
+    "Budaya daerah",
+    "Budaya nasional",
+    "Saling memperkaya"
+   ]
+  }
+ },
+ {
+  "topic": "nkri",
+  "minutes": 8,
+  "goals": [
+   "Membedakan negara kesatuan dan serikat",
+   "Mengenali konsep negara kepulauan",
+   "Memilah urusan pusat dan daerah"
+  ],
+  "concepts": [
+   {
+    "title": "Bentuk negara",
+    "text": "Indonesia adalah **negara kesatuan** yang berbentuk **republik**. Daerah memiliki otonomi, tetapi tidak memiliki kedaulatan sendiri."
+   },
+   {
+    "title": "Negara kepulauan",
+    "text": "**Deklarasi Djuanda** 13 Desember 1957 menyatakan laut antarpulau sebagai bagian wilayah Indonesia. Konsep ini diakui dalam hukum laut internasional 1982."
+   },
+   {
+    "title": "Urusan absolut pusat",
+    "text": "Ada enam: **politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama**. Urusan lain dapat dibagi dengan daerah."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji urusan pusat",
+    "text": "Haruskah kebijakan ini **seragam** untuk seluruh negara? Jika ya, kemungkinan besar itu urusan absolut."
+   }
+  ],
+  "example": {
+   "question": "Apakah pemerintah provinsi boleh menetapkan mata uangnya sendiri?",
+   "steps": [
+    "Tentukan bidangnya: mata uang termasuk moneter.",
+    "Ingat bahwa moneter nasional adalah urusan absolut pusat.",
+    "Simpulkan bahwa daerah tidak berwenang."
+   ],
+   "answer": "Tidak boleh, karena moneter adalah urusan pemerintah pusat."
+  },
+  "tricks": [
+   "Singkatan enam urusan: Po-Per-Kea-Yus-Mo-Ag.",
+   "Coret pilihan yang memberi kedaulatan kepada daerah."
+  ],
+  "mistakes": [
+   "Menyamakan otonomi dengan kemerdekaan daerah.",
+   "Mengira laut memisahkan wilayah Indonesia."
+  ],
+  "checkpoint": [
+   {
+    "statement": "RIS berakhir pada 17 Agustus 1950.",
+    "truth": true,
+    "why": "Indonesia kembali menjadi negara kesatuan."
+   },
+   {
+    "statement": "Pendidikan dasar adalah urusan absolut pusat.",
+    "truth": false,
+    "why": "Pendidikan termasuk urusan konkuren yang dibagi dengan daerah."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Deklarasi Djuanda",
+    "back": "13 Desember 1957, laut antarpulau adalah wilayah Indonesia"
+   },
+   {
+    "front": "Pasal 1 ayat 1",
+    "back": "Negara kesatuan yang berbentuk republik"
+   },
+   {
+    "front": "Yang tidak dapat diubah menurut Pasal 37 ayat 5",
+    "back": "Bentuk Negara Kesatuan Republik Indonesia"
+   },
+   {
+    "front": "Wawasan Nusantara",
+    "back": "Darat, laut, dan udara sebagai satu kesatuan"
+   }
+  ],
+  "simple": "Provinsi seperti kamar dalam satu rumah. Tiap kamar boleh diatur penghuninya, tetapi rumahnya tetap satu.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Negara kesatuan",
+     "Wewenang daerah berasal dari pusat"
+    ],
+    [
+     "Negara serikat",
+     "Negara bagian punya konstitusi sendiri"
+    ],
+    [
+     "Otonomi",
+     "Wewenang mengurus urusan setempat"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "analogi-verbal",
+  "minutes": 7,
+  "goals": [
+   "Membuat kalimat penghubung",
+   "Mengenali jenis hubungan kata",
+   "Menjaga urutan pasangan"
+  ],
+  "concepts": [
+   {
+    "title": "Buat kalimatnya",
+    "text": "Ubah pasangan pertama menjadi **satu kalimat**. Lalu masukkan kata ketiga ke kalimat yang sama."
+   },
+   {
+    "title": "Jenis hubungan",
+    "text": "Alat dan pengguna, sebab dan akibat, bagian dan keseluruhan, sinonim, antonim, bahan dan hasil, serta tahap pertumbuhan."
+   },
+   {
+    "title": "Urutan harus sama",
+    "text": "Jika pasangan pertama **sebab : akibat**, jawabannya juga harus sebab : akibat, bukan sebaliknya."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Rumus",
+    "text": "A **hubungan** B = C **hubungan yang sama** D."
+   }
+  ],
+  "example": {
+   "question": "Kunci : gembok = kata sandi : …",
+   "steps": [
+    "Buat kalimat: \"Kunci dipakai untuk membuka gembok.\"",
+    "Ganti: \"Kata sandi dipakai untuk membuka …\"",
+    "Cari kata yang cocok: akun."
+   ],
+   "answer": "Akun."
+  },
+  "tricks": [
+   "Bila dua pilihan cocok, buat kalimatnya lebih rinci.",
+   "Coret pilihan yang jenis katanya berbeda."
+  ],
+  "mistakes": [
+   "Memilih kata yang terasa dekat tetapi hubungannya berbeda.",
+   "Membalik urutan pasangan."
+  ],
+  "checkpoint": [
+   {
+    "statement": "\"Bibit : pohon\" sejenis dengan \"ayam : telur\".",
+    "truth": false,
+    "why": "Urutannya terbalik. Yang sejenis adalah telur : ayam."
+   },
+   {
+    "statement": "\"Haus : minum\" sejenis dengan \"lapar : makan\".",
+    "truth": true,
+    "why": "Keduanya keadaan dan tindakan yang mengatasinya."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Barometer mengukur …",
+    "back": "Tekanan udara"
+   },
+   {
+    "front": "Higrometer mengukur …",
+    "back": "Kelembapan udara"
+   },
+   {
+    "front": "Anemometer mengukur …",
+    "back": "Kecepatan angin"
+   },
+   {
+    "front": "Sutradara : film sejenis dengan …",
+    "back": "Arsitek : bangunan"
+   }
+  ],
+  "simple": "Cari \"jembatan\" di antara dua kata. Lalu bangun jembatan yang sama untuk pasangan berikutnya.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Dokter : stetoskop",
+     "Profesi : alat"
+    ],
+    [
+     "Hujan : banjir",
+     "Sebab : akibat"
+    ],
+    [
+     "Roda : mobil",
+     "Bagian : keseluruhan"
+    ],
+    [
+     "Hemat : boros",
+     "Lawan kata"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "silogisme",
+  "minutes": 10,
+  "goals": [
+   "Mengubah premis menjadi panah",
+   "Memakai kontraposisi",
+   "Menghindari simpulan terbalik"
+  ],
+  "concepts": [
+   {
+    "title": "Semua A adalah B",
+    "text": "Tulis **A → B**. Artinya setiap A pasti B. Hati-hati, B belum tentu A."
+   },
+   {
+    "title": "Jika P maka Q",
+    "text": "Dua bentuk yang sah: **P terjadi, maka Q terjadi**. **Q tidak terjadi, maka P tidak terjadi**. Bentuk lain tidak memberi kepastian."
+   },
+   {
+    "title": "Kata \"sebagian\"",
+    "text": "Bila satu premis memakai \"sebagian\", simpulannya paling jauh juga memakai **\"sebagian\"**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Kontraposisi",
+    "text": "P → Q sama dengan **bukan Q → bukan P**."
+   },
+   {
+    "title": "Rantai",
+    "text": "P → Q dan Q → R menghasilkan **P → R**."
+   }
+  ],
+  "example": {
+   "question": "Semua arsip merah bersifat rahasia. Dokumen ini tidak rahasia. Apa simpulannya?",
+   "steps": [
+    "Tulis premis pertama: merah → rahasia.",
+    "Balik dengan kontraposisi: tidak rahasia → tidak merah.",
+    "Terapkan pada dokumen: tidak rahasia, jadi tidak merah."
+   ],
+   "answer": "Dokumen itu bukan arsip merah."
+  },
+  "tricks": [
+   "Coret pilihan yang membalik panah.",
+   "Cari contoh tandingan. Satu contoh cukup untuk menggugurkan simpulan."
+  ],
+  "mistakes": [
+   "Menyimpulkan P dari Q, misalnya \"jalan basah, pasti hujan\".",
+   "Mengubah \"sebagian\" menjadi \"semua\"."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Dari \"jika hujan, jalan basah\" dan \"jalan basah\", pasti hujan.",
+    "truth": false,
+    "why": "Jalan bisa basah karena sebab lain."
+   },
+   {
+    "statement": "\"Tidak Q maka tidak P\" sah bila P → Q.",
+    "truth": true,
+    "why": "Bentuk ini disebut modus tollens."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Modus ponens",
+    "back": "P → Q, P terjadi, maka Q terjadi"
+   },
+   {
+    "front": "Modus tollens",
+    "back": "P → Q, Q tidak terjadi, maka P tidak terjadi"
+   },
+   {
+    "front": "Semua A adalah B, apakah semua B adalah A?",
+    "back": "Belum tentu"
+   },
+   {
+    "front": "P atau Q, bukan P",
+    "back": "Maka Q"
+   }
+  ],
+  "simple": "Bayangkan kotak kecil di dalam kotak besar. Semua isi kotak kecil pasti ada di kotak besar, tetapi tidak sebaliknya.",
+  "visual": {
+   "type": "nest",
+   "items": [
+    "Semua dokumen rahasia",
+    "Arsip merah"
+   ]
+  }
+ },
+ {
+  "topic": "penalaran-induktif",
+  "minutes": 7,
+  "goals": [
+   "Menarik generalisasi yang wajar dari data",
+   "Mengenali simpulan yang berlebihan",
+   "Menilai bukti yang menguatkan atau melemahkan"
+  ],
+  "concepts": [
+   {
+    "title": "Dari contoh ke pola",
+    "text": "Penalaran induktif bergerak dari **beberapa pengamatan** menuju **simpulan umum**. Hasilnya bersifat kemungkinan, bukan kepastian."
+   },
+   {
+    "title": "Batas simpulan",
+    "text": "Simpulan mengikuti cakupan data. Data satu kota tidak cukup untuk menyimpulkan seluruh negara."
+   },
+   {
+    "title": "Menguatkan dan melemahkan",
+    "text": "Bukti searah dan pembanding **menguatkan** dugaan. Penjelasan lain yang masuk akal **melemahkan** dugaan."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Kata yang tepat",
+    "text": "Pakai \"**cenderung**\" atau \"**kemungkinan**\". Waspadai \"pasti\", \"selalu\", dan \"satu-satunya\"."
+   }
+  ],
+  "example": {
+   "question": "Lima kantor yang memakai antrean daring mencatat waktu tunggu lebih singkat. Apa simpulan yang wajar?",
+   "steps": [
+    "Kenali datanya: lima kantor, waktu tunggu lebih singkat.",
+    "Batasi simpulannya: gunakan kata \"cenderung\".",
+    "Jangan menambah penyebab atau akibat yang tidak ada di data."
+   ],
+   "answer": "Antrean daring cenderung berkaitan dengan waktu tunggu yang lebih singkat."
+  },
+  "tricks": [
+   "Coret pilihan dengan kata mutlak.",
+   "Untuk soal \"melemahkan\", cari penyebab lain."
+  ],
+  "mistakes": [
+   "Menganggap dua hal yang terjadi bersamaan pasti sebab akibat.",
+   "Memperluas simpulan melebihi sampel."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Simpulan induktif selalu pasti benar.",
+    "truth": false,
+    "why": "Simpulannya berupa kemungkinan yang didukung data."
+   },
+   {
+    "statement": "Kelompok pembanding membuat dugaan sebab akibat lebih kuat.",
+    "truth": true,
+    "why": "Pembanding membantu menyingkirkan penyebab lain."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Generalisasi tergesa-gesa",
+    "back": "Simpulan terlalu luas dari data yang sedikit"
+   },
+   {
+    "front": "Yang melemahkan dugaan",
+    "back": "Penjelasan lain yang masuk akal"
+   },
+   {
+    "front": "Yang menguatkan dugaan",
+    "back": "Tambahan data searah atau pembanding"
+   },
+   {
+    "front": "Deduktif atau induktif: dari contoh ke pola?",
+    "back": "Induktif"
+   }
+  ],
+  "simple": "Seperti mencicipi satu sendok sup untuk menebak rasa sepanci. Tebakannya masuk akal, tetapi belum tentu untuk panci di dapur lain.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Amati data",
+    "Temukan pola",
+    "Buat simpulan sementara",
+    "Uji dengan data lain"
+   ]
+  }
+ },
+ {
+  "topic": "analitis",
+  "minutes": 9,
+  "goals": [
+   "Mengubah syarat menjadi gambar",
+   "Memulai dari informasi yang pasti",
+   "Menguji kemungkinan secara teratur"
+  ],
+  "concepts": [
+   {
+    "title": "Gambar lebih dulu",
+    "text": "Buat **kotak, garis, atau tabel** sesuai soal. Menyimpan semua syarat di kepala membuat kita mudah keliru."
+   },
+   {
+    "title": "Mulai dari yang pasti",
+    "text": "Isi posisi tetap, misalnya \"paling kiri\" atau \"hari Rabu\". Setelah itu letakkan pasangan yang harus **berdampingan**."
+   },
+   {
+    "title": "Uji kemungkinan",
+    "text": "Jika ada dua kemungkinan, kerjakan satu sampai selesai. Kemungkinan yang melanggar syarat langsung dicoret."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tanda bantu",
+    "text": "A sebelum B ditulis **A < B**. A tepat di kiri B ditulis **[AB]** sebagai satu paket."
+   }
+  ],
+  "example": {
+   "question": "Empat orang antre. Rani paling depan. Sinta tepat di belakang Tio. Umi bukan yang terakhir. Siapa di posisi terakhir?",
+   "steps": [
+    "Isi posisi 1: Rani.",
+    "Paket [Tio, Sinta] dapat berada di posisi 2–3 atau 3–4.",
+    "Jika 2–3, Umi berada di posisi 4. Ini melanggar syarat.",
+    "Jadi Umi di posisi 2, Tio 3, Sinta 4."
+   ],
+   "answer": "Sinta."
+  },
+  "tricks": [
+   "Untuk soal \"pasti benar\", cari pilihan yang benar di semua kemungkinan.",
+   "Untuk soal melingkar, tentukan pasangan yang berhadapan lebih dulu."
+  ],
+  "mistakes": [
+   "Menganggap \"sebelum\" berarti \"tepat sebelum\".",
+   "Berhenti setelah menemukan satu susunan, padahal ada susunan lain."
+  ],
+  "checkpoint": [
+   {
+    "statement": "\"A sebelum B\" berarti A tepat di samping B.",
+    "truth": false,
+    "why": "Bisa ada orang lain di antaranya."
+   },
+   {
+    "statement": "Informasi posisi yang pasti sebaiknya diisi lebih dulu.",
+    "truth": true,
+    "why": "Cara ini mengurangi jumlah kemungkinan."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "[AB] artinya",
+    "back": "A tepat sebelum B"
+   },
+   {
+    "front": "Enam kursi melingkar punya berapa pasangan berhadapan?",
+    "back": "Tiga pasang"
+   },
+   {
+    "front": "Langkah pertama soal posisi",
+    "back": "Isi yang pasti"
+   },
+   {
+    "front": "Jika P dipilih, Q harus dipilih. Q tidak dipilih.",
+    "back": "P tidak dipilih"
+   }
+  ],
+  "simple": "Seperti menyusun puzzle. Pasang bagian sudut lebih dulu, lalu isi bagian tengahnya.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Isi yang pasti",
+    "Letakkan pasangan",
+    "Uji sisa kemungkinan",
+    "Cocokkan pilihan"
+   ]
+  }
+ },
+ {
+  "topic": "berhitung",
+  "minutes": 8,
+  "goals": [
+   "Mengerjakan urutan operasi dengan benar",
+   "Menghitung akar dan pangkat",
+   "Memakai jalan pintas perkalian"
+  ],
+  "concepts": [
+   {
+    "title": "Urutan operasi",
+    "text": "Kerjakan **kurung**, lalu **pangkat dan akar**, lalu **kali dan bagi**, terakhir **tambah dan kurang**. Operasi setingkat dikerjakan dari kiri ke kanan."
+   },
+   {
+    "title": "Pangkat dan akar",
+    "text": "5² berarti 5 × 5 = 25. Akar kuadrat 25 adalah bilangan yang bila dikalikan dirinya sendiri menghasilkan 25, yaitu 5."
+   },
+   {
+    "title": "Faktor yang sama",
+    "text": "24 × 37 + 24 × 63 memuat 24 dua kali. Keluarkan menjadi **24 × (37 + 63)** = 24 × 100."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Distributif",
+    "text": "a × b + a × c = **a × (b + c)**"
+   },
+   {
+    "title": "Selisih dua kuadrat",
+    "text": "a² − b² = **(a − b)(a + b)**"
+   }
+  ],
+  "example": {
+   "question": "Berapakah 52² − 48²?",
+   "steps": [
+    "Kenali bentuknya: selisih dua kuadrat.",
+    "Selisih kedua bilangan: 52 − 48 = 4.",
+    "Jumlah kedua bilangan: 52 + 48 = 100.",
+    "Kalikan selisih dan jumlahnya: 4 × 100 = 400."
+   ],
+   "answer": "400"
+  },
+  "tricks": [
+   "Untuk mengalikan 98, kalikan 100 lalu kurangi dua kali bilangannya.",
+   "Cek angka satuan hasil. Sering kali tiga pilihan langsung gugur."
+  ],
+  "mistakes": [
+   "Menjumlahkan sebelum mengalikan.",
+   "Menghitung 3³ sebagai 3 × 3."
+  ],
+  "checkpoint": [
+   {
+    "statement": "6 + 4 × 5 = 50.",
+    "truth": false,
+    "why": "Perkalian lebih dulu: 6 + 20 = 26."
+   },
+   {
+    "statement": "25² − 24² = 49.",
+    "truth": true,
+    "why": "(25 − 24)(25 + 24) = 1 × 49."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "√196",
+    "back": "14"
+   },
+   {
+    "front": "12³",
+    "back": "12 × 12 × 12 = 144 × 12 = 1.728"
+   },
+   {
+    "front": "99 × 46",
+    "back": "4.600 − 46 = 4.554"
+   },
+   {
+    "front": "Urutan operasi",
+    "back": "Kurung, pangkat dan akar, kali dan bagi, tambah dan kurang"
+   }
+  ],
+  "simple": "Anggap kali dan bagi sebagai lem. Angka yang dilem harus disatukan dulu sebelum dijumlahkan dengan angka lain.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Kurung",
+    "Pangkat dan akar",
+    "Kali dan bagi",
+    "Tambah dan kurang"
+   ]
+  }
+ },
+ {
+  "topic": "pecahan-persen",
+  "minutes": 9,
+  "goals": [
+   "Mengubah pecahan, desimal, dan persen",
+   "Menghitung kenaikan dan penurunan berturut-turut",
+   "Menghitung diskon bertingkat"
+  ],
+  "concepts": [
+   {
+    "title": "Persen berarti per seratus",
+    "text": "18% = 18/100 = 0,18. Maka 18% dari 450 = 18 × 450 ÷ 100 = 81. Angka 100 berasal dari arti kata persen itu sendiri."
+   },
+   {
+    "title": "Menjumlahkan pecahan",
+    "text": "Samakan penyebut lebih dulu. 1/2 + 1/3 menjadi 3/6 + 2/6 = 5/6. Angka 6 adalah KPK dari 2 dan 3."
+   },
+   {
+    "title": "Perubahan berturut-turut",
+    "text": "Naik 25% berarti dikali **1,25**. Turun 20% berarti dikali **0,80**. Kalikan faktornya, jangan mengurangkan persennya."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Persentase",
+    "text": "bagian ÷ keseluruhan × **100%**"
+   },
+   {
+    "title": "Faktor perubahan",
+    "text": "naik p% → × **(1 + p/100)**. Turun p% → × **(1 − p/100)**."
+   }
+  ],
+  "example": {
+   "question": "Harga Rp200.000 naik 10%, lalu turun 10%. Berapa harga akhirnya?",
+   "steps": [
+    "Kenaikan: 10% × 200.000 = 20.000. Harga menjadi 220.000.",
+    "Penurunan dihitung dari harga baru: 10% × 220.000 = 22.000.",
+    "Harga akhir: 220.000 − 22.000 = 198.000.",
+    "Ternyata tidak kembali ke 200.000 karena dasar persentasenya berbeda."
+   ],
+   "answer": "Rp198.000"
+  },
+  "tricks": [
+   "Hafalkan 1/8 = 12,5% dan 3/8 = 37,5%.",
+   "Cari 10% dulu dengan menggeser koma satu angka."
+  ],
+  "mistakes": [
+   "Menjumlahkan diskon 20% dan 10% menjadi 30%.",
+   "Menjumlahkan pembilang dan penyebut secara langsung."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Diskon 50% + 50% membuat barang gratis.",
+    "truth": false,
+    "why": "Harga akhirnya 25% dari harga awal."
+   },
+   {
+    "statement": "40% dari 60 sama dengan 60% dari 40.",
+    "truth": true,
+    "why": "Keduanya bernilai 24."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "3/8 dalam persen",
+    "back": "37,5%"
+   },
+   {
+    "front": "Naik 20% lalu turun 20%",
+    "back": "Turun 4%"
+   },
+   {
+    "front": "12,5% dalam pecahan",
+    "back": "1/8"
+   },
+   {
+    "front": "Membagi dengan 7/10 sama dengan",
+    "back": "Mengalikan dengan 10/7"
+   }
+  ],
+  "simple": "Persen itu seperti potongan dari 100 kotak kecil. 25% berarti 25 kotak dari setiap 100 kotak.",
+  "visual": {
+   "type": "bars",
+   "items": [
+    [
+     "1/8",
+     12.5
+    ],
+    [
+     "1/5",
+     20.0
+    ],
+    [
+     "1/4",
+     25.0
+    ],
+    [
+     "1/3",
+     33.3
+    ],
+    [
+     "3/8",
+     37.5
+    ],
+    [
+     "1/2",
+     50.0
+    ],
+    [
+     "5/8",
+     62.5
+    ],
+    [
+     "3/4",
+     75.0
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "perbandingan",
+  "minutes": 8,
+  "goals": [
+   "Membandingkan P dan Q dengan langkah tercepat",
+   "Memakai perkalian silang",
+   "Mengenali hubungan yang tidak dapat ditentukan"
+  ],
+  "concepts": [
+   {
+    "title": "Tidak harus menghitung penuh",
+    "text": "Tujuannya hanya mengetahui **mana yang lebih besar**. Buang bagian yang sama di kedua sisi."
+   },
+   {
+    "title": "Perkalian silang",
+    "text": "Untuk 7/13 dan 8/15, hitung 7 × 15 = 105 dan 8 × 13 = 104. Karena 105 > 104, pecahan pertama lebih besar. Cara ini sama dengan menyamakan penyebut menjadi 13 × 15."
+   },
+   {
+    "title": "Saat ada variabel",
+    "text": "Uji beberapa nilai, misalnya **0, 1, bilangan negatif, dan bilangan besar**. Jika hubungannya berubah, jawabannya tidak dapat ditentukan."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Perkalian silang",
+    "text": "a/b dibanding c/d → bandingkan **a × d** dengan **c × b**."
+   },
+   {
+    "title": "Persen terbalik",
+    "text": "a% dari b = **b% dari a**"
+   }
+  ],
+  "example": {
+   "question": "P = 5/9 dan Q = 6/11. Mana yang lebih besar?",
+   "steps": [
+    "Hitung silang untuk P: 5 × 11 = 55.",
+    "Hitung silang untuk Q: 6 × 9 = 54.",
+    "Bandingkan: 55 > 54."
+   ],
+   "answer": "P lebih besar dari Q."
+  },
+  "tricks": [
+   "Bandingkan dengan 1/2 lebih dulu untuk pecahan yang jauh berbeda.",
+   "Tulis hasil silang tepat di atas pecahannya agar tidak tertukar."
+  ],
+  "mistakes": [
+   "Menganggap x selalu bilangan positif.",
+   "Tertukar saat menulis hasil kali silang."
+  ],
+  "checkpoint": [
+   {
+    "statement": "x² selalu lebih besar dari x.",
+    "truth": false,
+    "why": "Untuk x = 1 keduanya sama, dan untuk x = 1/2 justru lebih kecil."
+   },
+   {
+    "statement": "16% dari 25 sama dengan 25% dari 16.",
+    "truth": true,
+    "why": "Keduanya bernilai 4."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "7/13 dan 8/15, mana lebih besar?",
+    "back": "7/13, karena 105 > 104"
+   },
+   {
+    "front": "Nilai uji untuk variabel",
+    "back": "0, 1, negatif, dan bilangan besar"
+   },
+   {
+    "front": "x + y = 10, x − y = 4",
+    "back": "x = 7 dan y = 3"
+   },
+   {
+    "front": "48% dari 25",
+    "back": "Sama dengan 25% dari 48 = 12"
+   }
+  ],
+  "simple": "Seperti menimbang dua kantong. Kalau ada benda yang sama di keduanya, keluarkan dulu supaya perbandingannya mudah.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Pecahan",
+     "Perkalian silang"
+    ],
+    [
+     "Persen",
+     "a% dari b = b% dari a"
+    ],
+    [
+     "Dua persamaan",
+     "Cari x dan y dulu"
+    ],
+    [
+     "Variabel bebas",
+     "Uji 0, 1, dan negatif"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "deret",
+  "minutes": 9,
+  "goals": [
+   "Membuat baris selisih",
+   "Mengenali deret berselang-seling",
+   "Mengenali pola dua operasi"
+  ],
+  "concepts": [
+   {
+    "title": "Mulai dari selisih",
+    "text": "Tulis **selisih antarsuku** di bawah deret. Jika selisihnya teratur, polanya sudah ditemukan."
+   },
+   {
+    "title": "Cek pola lain",
+    "text": "Selisih membesar cepat menandakan **perkalian**. Angka naik turun menandakan **dua deret** yang berselang-seling."
+   },
+   {
+    "title": "Pola dua operasi",
+    "text": "Contohnya × 2 + 1. Dari 7 ke 15: 7 × 2 = 14, lalu + 1 = 15. Uji pada dua langkah sebelum yakin."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Aturan dua langkah",
+    "text": "Pola dianggap benar bila cocok pada **minimal dua langkah** berturut-turut."
+   }
+  ],
+  "example": {
+   "question": "4, 9, 17, 28, 42, …",
+   "steps": [
+    "Selisih pertama: 9 − 4 = 5.",
+    "Selisih berikutnya: 17 − 9 = 8, 28 − 17 = 11, 42 − 28 = 14.",
+    "Baris selisih 5, 8, 11, 14 bertambah 3 setiap langkah. Selisih berikutnya 14 + 3 = 17.",
+    "Tambahkan ke suku terakhir: 42 + 17 = 59."
+   ],
+   "answer": "59"
+  },
+  "tricks": [
+   "Deret panjang dengan enam suku atau lebih sering berisi dua deret.",
+   "Hafalkan kuadrat 1–20 dan kubik 1–10."
+  ],
+  "mistakes": [
+   "Langsung menebak dari selisih terakhir.",
+   "Lupa menentukan giliran deret ganjil atau genap."
+  ],
+  "checkpoint": [
+   {
+    "statement": "2, 5, 4, 10, 8, 20 berisi dua deret.",
+    "truth": true,
+    "why": "2, 4, 8 dan 5, 10, 20."
+   },
+   {
+    "statement": "Deret 3, 7, 15, 31 memiliki selisih tetap.",
+    "truth": false,
+    "why": "Selisihnya 4, 8, 16. Polanya × 2 + 1."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "3, 7, 15, 31, …",
+    "back": "63, polanya × 2 + 1"
+   },
+   {
+    "front": "1, 1, 2, 3, 5, …",
+    "back": "8, jumlah dua suku sebelumnya"
+   },
+   {
+    "front": "Angka naik turun bergantian",
+    "back": "Pisahkan posisi ganjil dan genap"
+   },
+   {
+    "front": "81, 27, 30, 10, 13, …",
+    "back": "13/3, polanya ÷ 3 lalu + 3"
+   }
+  ],
+  "simple": "Deret seperti langkah kaki. Ukur jarak antarlangkah, maka kamu tahu langkah berikutnya jatuh di mana.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Cek selisih",
+    "Cek perkalian",
+    "Pisahkan ganjil dan genap",
+    "Cek dua operasi"
+   ]
+  }
+ },
+ {
+  "topic": "soal-cerita",
+  "minutes": 11,
+  "goals": [
+   "Mengubah kalimat menjadi hitungan",
+   "Menyelesaikan soal kerja, kecepatan, rata-rata, dan skala",
+   "Memeriksa satuan"
+  ],
+  "concepts": [
+   {
+    "title": "Tulis tiga hal",
+    "text": "**Diketahui, ditanya, dan satuan**. Langkah ini mencegah kita menjawab hal yang tidak ditanyakan."
+   },
+   {
+    "title": "Soal pekerja",
+    "text": "Beban kerja = jumlah pekerja × jumlah hari. 12 orang selama 15 hari berarti **180 orang-hari**. Bila orangnya berkurang, harinya bertambah."
+   },
+   {
+    "title": "Soal kecepatan dan kerja bersama",
+    "text": "Kecepatan rata-rata = **jarak total ÷ waktu total**, bukan rata-rata kedua kecepatan. Untuk kerja bersama, jumlahkan **laju per jam**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Orang-hari",
+    "text": "pekerja × hari = **tetap** untuk pekerjaan yang sama"
+   },
+   {
+    "title": "Kerja bersama",
+    "text": "waktu = **(a × b) ÷ (a + b)**"
+   },
+   {
+    "title": "Himpunan",
+    "text": "gabungan = **A + B − irisan**"
+   }
+  ],
+  "example": {
+   "question": "12 pekerja menyelesaikan renovasi dalam 15 hari. Setelah 5 hari, 4 orang berhenti. Berapa hari lagi pekerjaan selesai?",
+   "steps": [
+    "Beban seluruhnya: 12 orang × 15 hari = 180 orang-hari.",
+    "Yang sudah dikerjakan: 12 × 5 = 60 orang-hari.",
+    "Sisa beban: 180 − 60 = 120 orang-hari.",
+    "Pekerja tersisa: 12 − 4 = 8 orang.",
+    "Waktu yang dibutuhkan: 120 ÷ 8 = 15 hari."
+   ],
+   "answer": "15 hari lagi."
+  },
+  "tricks": [
+   "Sebelum memilih, cek apakah hasilnya masuk akal. Pekerja berkurang berarti waktu bertambah.",
+   "Skala luas adalah skala panjang yang dikuadratkan."
+  ],
+  "mistakes": [
+   "Memakai rata-rata biasa untuk kecepatan pergi dan pulang.",
+   "Menjumlahkan waktu pada soal kerja bersama."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Dua pompa bersama selalu lebih cepat daripada pompa tercepat.",
+    "truth": true,
+    "why": "Karena lajunya bertambah."
+   },
+   {
+    "statement": "Pada skala 1 : 200, 1 cm² mewakili 2 m².",
+    "truth": false,
+    "why": "1 cm = 2 m, jadi 1 cm² = 4 m²."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Kecepatan rata-rata",
+    "back": "Jarak total ÷ waktu total"
+   },
+   {
+    "front": "Kerja bersama 6 jam dan 12 jam",
+    "back": "4 jam"
+   },
+   {
+    "front": "Dua benda saling mendekat",
+    "back": "Kecepatannya dijumlahkan"
+   },
+   {
+    "front": "Rata-rata menjadi jumlah",
+    "back": "Rata-rata × banyak data"
+   }
+  ],
+  "simple": "Soal cerita seperti resep. Kumpulkan bahannya, ikuti langkahnya, lalu cek hasil akhirnya.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Tulis yang diketahui",
+    "Pilih rumus",
+    "Hitung bertahap",
+    "Periksa satuan"
+   ]
+  }
+ },
+ {
+  "topic": "analogi-figural",
+  "minutes": 8,
+  "goals": [
+   "Mengurai perubahan gambar",
+   "Membedakan putaran dan pencerminan",
+   "Menerapkan aturan pada gambar baru"
+  ],
+  "concepts": [
+   {
+    "title": "Satu ciri setiap kali",
+    "text": "Periksa **arah, jumlah, isian, posisi**, dan bentuk secara bergantian. Catat hanya yang berubah."
+   },
+   {
+    "title": "Putar atau cermin?",
+    "text": "Putaran mempertahankan bentuk aslinya. Pencerminan **membalik kiri dan kanan**, sehingga gambarnya tidak bisa disamakan dengan memutar."
+   },
+   {
+    "title": "Terapkan persis sama",
+    "text": "Ciri yang tetap pada pasangan pertama harus **tetap** pada pasangan kedua."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Daftar periksa",
+    "text": "**A-J-I-P-B**: arah, jumlah, isian, posisi, bentuk."
+   }
+  ],
+  "example": {
+   "question": "",
+   "steps": [],
+   "answer": "",
+   "from": "g:contoh:analogi-figural:1"
+  },
+  "tricks": [
+   "Coret pilihan yang isiannya salah lebih dulu.",
+   "Pilih satu titik khas pada gambar, lalu ikuti perpindahannya."
+  ],
+  "mistakes": [
+   "Mengira pencerminan sama dengan putaran 180°.",
+   "Mengubah bentuk padahal yang berubah hanya arahnya."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Panah ke kanan yang dicerminkan terhadap garis tegak menjadi panah ke kiri.",
+    "truth": true,
+    "why": "Kiri dan kanan bertukar."
+   },
+   {
+    "statement": "Panah ke atas yang diputar 90° searah jarum jam mengarah ke kiri.",
+    "truth": false,
+    "why": "Hasilnya mengarah ke kanan."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Atas diputar 90° searah jarum jam",
+    "back": "Kanan"
+   },
+   {
+    "front": "Kanan atas dicerminkan terhadap garis tegak",
+    "back": "Kiri atas"
+   },
+   {
+    "front": "Lima ciri yang diperiksa",
+    "back": "Arah, jumlah, isian, posisi, bentuk"
+   },
+   {
+    "front": "Ciri yang tetap pada pasangan pertama",
+    "back": "Harus tetap pada pasangan kedua"
+   }
+  ],
+  "simple": "Seperti menonton trik sulap dua kali. Lihat apa yang berubah pada trik pertama, lalu ulangi pada benda kedua.",
+  "visual": {
+   "type": "figs",
+   "caption": "Tiga gambar pertama diputar 90°. Gambar keempat dicerminkan.",
+   "cells": [
+    [
+     {
+      "s": "flag",
+      "rot": 0,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "flag",
+      "rot": 90,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "flag",
+      "rot": 180,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "flag",
+      "rot": 0,
+      "r": 30,
+      "fill": 0,
+      "flip": true
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "ketidaksamaan",
+  "minutes": 7,
+  "goals": [
+   "Mencari aturan yang dimiliki empat gambar",
+   "Mengabaikan ciri yang tidak relevan",
+   "Mengenali gambar cermin"
+  ],
+  "concepts": [
+   {
+    "title": "Cari yang sama",
+    "text": "Lebih mudah mencari **kesamaan empat gambar** daripada langsung mencari yang aneh."
+   },
+   {
+    "title": "Ciri pengecoh",
+    "text": "Bila suatu ciri berbeda pada semua gambar, ciri itu **bukan aturannya**. Misalnya jumlah bentuk 2, 3, 4, 5, dan 6."
+   },
+   {
+    "title": "Gambar cermin",
+    "text": "Bila semua gambar tampak sama tetapi arahnya berbeda, putar di pikiran. Yang tidak pernah cocok adalah **hasil pencerminan**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji 4 lawan 1",
+    "text": "Aturan yang benar cocok untuk **tepat empat** gambar."
+   }
+  ],
+  "example": {
+   "question": "",
+   "steps": [],
+   "answer": "",
+   "from": "g:contoh:ketidaksamaan:2"
+  },
+  "tricks": [
+   "Bandingkan dua gambar pertama untuk mendapat dugaan aturan.",
+   "Hitung bentuk yang berisi penuh, bukan jumlah seluruhnya."
+  ],
+  "mistakes": [
+   "Memilih gambar hanya karena terlihat paling ramai.",
+   "Berhenti sebelum menguji aturan pada semua gambar."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Aturan yang hanya cocok untuk tiga gambar sudah cukup.",
+    "truth": false,
+    "why": "Aturannya harus cocok untuk empat gambar."
+   },
+   {
+    "statement": "Gambar yang diputar tetap dianggap gambar yang sama.",
+    "truth": true,
+    "why": "Bentuk aslinya tidak berubah."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Uji 4 lawan 1",
+    "back": "Aturan cocok untuk tepat empat gambar"
+   },
+   {
+    "front": "Ciri yang berbeda di semua gambar",
+    "back": "Bukan aturan, abaikan"
+   },
+   {
+    "front": "Cara mengecek cermin",
+    "back": "Putar sampai tegak, lalu lihat sisi yang menonjol"
+   },
+   {
+    "front": "Langkah pertama",
+    "back": "Cari kesamaan, bukan perbedaan"
+   }
+  ],
+  "simple": "Bayangkan empat orang memakai seragam yang sama. Kamu mencari satu orang yang seragamnya lain, bukan yang tingginya berbeda.",
+  "visual": {
+   "type": "figs",
+   "caption": "Gambar keempat berbeda karena tercermin.",
+   "cells": [
+    [
+     {
+      "s": "ell",
+      "rot": 0,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "ell",
+      "rot": 90,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "ell",
+      "rot": 180,
+      "r": 30,
+      "fill": 0,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "ell",
+      "rot": 0,
+      "r": 30,
+      "fill": 0,
+      "flip": true
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "serial-figural",
+  "minutes": 8,
+  "goals": [
+   "Mengikuti perubahan antargambar",
+   "Memisahkan beberapa pola yang berjalan bersamaan",
+   "Memeriksa isian dan jumlah"
+  ],
+  "concepts": [
+   {
+    "title": "Pecah polanya",
+    "text": "Satu deret gambar dapat memuat **dua atau tiga pola** sekaligus. Ikuti satu pola sampai selesai, baru pindah ke pola berikutnya."
+   },
+   {
+    "title": "Pola yang umum",
+    "text": "Berputar dengan sudut tetap, berpindah sudut, bertambah jumlah, dan berganti isian."
+   },
+   {
+    "title": "Uji dua langkah",
+    "text": "Pastikan pola cocok dari gambar **1 ke 2** dan **2 ke 3**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tabel kecil",
+    "text": "Tulis kolom **arah, jumlah, isian**, lalu isi untuk setiap gambar."
+   }
+  ],
+  "example": {
+   "question": "",
+   "steps": [],
+   "answer": "",
+   "from": "g:contoh:serial-figural:2"
+  },
+  "tricks": [
+   "Hitung jumlah bentuk lebih dulu karena paling cepat menggugurkan pilihan.",
+   "Untuk pola selang-seling, gambar kelima mengikuti gambar pertama dan ketiga."
+  ],
+  "mistakes": [
+   "Hanya memeriksa arah dan melupakan isian.",
+   "Menghitung putaran dari gambar pertama, bukan dari gambar sebelumnya."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Bila isian berganti kosong–penuh, gambar kelima kosong jika gambar pertama kosong.",
+    "truth": true,
+    "why": "Posisi ganjil memiliki isian yang sama."
+   },
+   {
+    "statement": "Satu deret hanya boleh memiliki satu pola.",
+    "truth": false,
+    "why": "Beberapa pola sering berjalan bersamaan."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Empat kali putaran 90°",
+    "back": "Kembali ke arah semula"
+   },
+   {
+    "front": "Yang paling cepat diperiksa",
+    "back": "Jumlah bentuk"
+   },
+   {
+    "front": "Pola selang-seling",
+    "back": "Posisi ganjil sama, posisi genap sama"
+   },
+   {
+    "front": "Uji pola",
+    "back": "Cocok pada minimal dua langkah"
+   }
+  ],
+  "simple": "Seperti membaca komik tanpa kata. Lihat apa yang berubah dari satu panel ke panel berikutnya.",
+  "visual": {
+   "type": "figs",
+   "caption": "Setiap langkah berputar 90° searah jarum jam.",
+   "cells": [
+    [
+     {
+      "s": "arrow",
+      "rot": 0,
+      "r": 30,
+      "fill": 1,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 90,
+      "r": 30,
+      "fill": 1,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 180,
+      "r": 30,
+      "fill": 1,
+      "flip": false
+     }
+    ],
+    [
+     {
+      "s": "arrow",
+      "rot": 270,
+      "r": 30,
+      "fill": 1,
+      "flip": false
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "matriks",
+  "minutes": 9,
+  "goals": [
+   "Membaca pola baris dan kolom",
+   "Menggabungkan dua aturan",
+   "Memilih gambar yang memenuhi keduanya"
+  ],
+  "concepts": [
+   {
+    "title": "Dua arah",
+    "text": "Matriks 3 × 3 dibaca **ke kanan** dan **ke bawah**. Biasanya setiap arah memiliki aturan sendiri."
+   },
+   {
+    "title": "Tiga pola umum",
+    "text": "Baris menentukan bentuk dan kolom menentukan isian. Setiap baris memuat tiga bentuk berbeda. Gambar berputar dengan sudut tetap ke kanan."
+   },
+   {
+    "title": "Pakai baris lengkap",
+    "text": "Temukan aturan dari **dua baris yang sudah lengkap**, lalu terapkan pada baris ketiga."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Uji silang",
+    "text": "Jawaban harus cocok dengan **aturan baris** dan **aturan kolom** sekaligus."
+   }
+  ],
+  "example": {
+   "question": "",
+   "steps": [],
+   "answer": "",
+   "from": "g:contoh:matriks:1"
+  },
+  "tricks": [
+   "Lihat kotak di kiri dan di atas kotak kosong. Dua kotak itu sering sudah cukup.",
+   "Bila bingung, daftar bentuk yang belum muncul di baris ketiga."
+  ],
+  "mistakes": [
+   "Hanya memakai aturan baris dan melupakan kolom.",
+   "Terpaku pada diagonal sebelum memeriksa baris."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Jawaban cukup memenuhi aturan baris saja.",
+    "truth": false,
+    "why": "Jawaban harus memenuhi aturan baris dan kolom."
+   },
+   {
+    "statement": "Bila setiap baris memuat tiga bentuk, bentuk yang hilang bisa dicari dari dua kotak lainnya.",
+    "truth": true,
+    "why": "Bentuk ketiga adalah yang belum muncul."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Dua arah membaca matriks",
+    "back": "Ke kanan dan ke bawah"
+   },
+   {
+    "front": "Sumber aturan yang paling aman",
+    "back": "Baris dan kolom yang sudah lengkap"
+   },
+   {
+    "front": "Setiap baris berisi A, B, C. Baris ketiga: C, A, …",
+    "back": "B"
+   },
+   {
+    "front": "Penalaran matriks termasuk …",
+    "back": "TIU kemampuan figural"
+   }
+  ],
+  "simple": "Seperti teka-teki sudoku bergambar. Isi kotaknya harus cocok ke samping dan ke atas.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Ke kanan",
+     "Cari perubahan antar kolom"
+    ],
+    [
+     "Ke bawah",
+     "Cari perubahan antar baris"
+    ],
+    [
+     "Kotak kosong",
+     "Harus memenuhi keduanya"
+    ]
+   ]
+  }
+ },
+ {
+  "topic": "pelayanan-publik",
+  "minutes": 8,
+  "goals": [
+   "Mengurutkan mutu tindakan pelayanan",
+   "Menyeimbangkan empati dan aturan",
+   "Mengenali jawaban bernilai 5"
+  ],
+  "concepts": [
+   {
+    "title": "Cara TKP dinilai",
+    "text": "Setiap pilihan bernilai **1 sampai 5**. Tidak ada jawaban yang bernilai nol selama dijawab, jadi jangan mengosongkan soal TKP."
+   },
+   {
+    "title": "Ciri nilai 5",
+    "text": "Kebutuhan warga **tuntas hari ini**, sesuai aturan, dan ada langkah **mencegah masalah berulang**."
+   },
+   {
+    "title": "Empati dan aturan",
+    "text": "Ramah saja belum cukup. Melanggar syarat demi menolong satu orang membuat layanan tidak adil bagi yang lain."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tangga nilai",
+    "text": "5 tuntas dan mencegah. 4 tuntas. 3 membantu sebagian. 2 pasif atau mengalihkan. 1 merugikan."
+   }
+  ],
+  "example": {
+   "question": "Papan informasi salah menuliskan syarat sehingga warga membawa berkas yang keliru. Apa tindakan terbaik?",
+   "steps": [
+    "Lihat kebutuhan hari ini: warga perlu tetap terlayani.",
+    "Lihat penyebabnya: papan informasi keliru.",
+    "Cari pilihan yang menangani keduanya tanpa melanggar aturan."
+   ],
+   "answer": "Membantu warga melengkapi syarat melalui jalur yang tersedia, lalu mengurus perbaikan papan."
+  },
+  "tricks": [
+   "Bila dua pilihan sama-sama baik, pilih yang juga memperbaiki penyebab.",
+   "Coret pilihan yang meminta warga mengurus kesalahan petugas."
+  ],
+  "mistakes": [
+   "Memilih tindakan paling ramah walaupun melanggar syarat.",
+   "Memilih tindakan yang benar tetapi hanya memberi informasi."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Soal TKP yang ragu sebaiknya dikosongkan.",
+    "truth": false,
+    "why": "Jawaban kosong bernilai 0, sedangkan jawaban apa pun bernilai minimal 1."
+   },
+   {
+    "statement": "Membocorkan data demi membantu keluarga pemohon dapat dibenarkan.",
+    "truth": false,
+    "why": "Kerahasiaan data tetap wajib dijaga."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Ciri jawaban bernilai 5",
+    "back": "Tuntas, sesuai aturan, mencegah berulang"
+   },
+   {
+    "front": "Nilai jawaban kosong TKP",
+    "back": "0"
+   },
+   {
+    "front": "Pelayanan proaktif",
+    "back": "Membantu sebelum diminta"
+   },
+   {
+    "front": "Mengalihkan warga tanpa solusi biasanya bernilai …",
+    "back": "2"
+   }
+  ],
+  "simple": "Perlakukan warga seperti tamu yang sudah jauh-jauh datang. Bantu sampai urusannya selesai, tetapi aturan rumah tetap berlaku.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Dengarkan",
+    "Pastikan aturannya",
+    "Selesaikan",
+    "Cegah berulang"
+   ]
+  }
+ },
+ {
+  "topic": "jejaring-kerja",
+  "minutes": 7,
+  "goals": [
+   "Membangun kerja sama yang jelas",
+   "Menangani perbedaan pendapat",
+   "Menilai tindakan kolaboratif"
+  ],
+  "concepts": [
+   {
+    "title": "Tujuan bersama",
+    "text": "Kerja sama yang baik memiliki **tujuan, pembagian peran, dan waktu evaluasi** yang disepakati."
+   },
+   {
+    "title": "Berbagi secara berguna",
+    "text": "Mengirim data saja sudah baik. Menjelaskan **cara memakainya** membuat rekan benar-benar terbantu."
+   },
+   {
+    "title": "Saat berbeda pendapat",
+    "text": "Dengarkan setiap pihak, cari kepentingan yang sama, lalu sepakati langkah yang bisa diperiksa."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Rumus kolaborasi",
+    "text": "**Komunikasi langsung** + **kesepakatan** + **tindak lanjut**"
+   }
+  ],
+  "example": {
+   "question": "Dua unit memakai definisi \"selesai\" yang berbeda dalam laporan bersama. Apa tindakan terbaik?",
+   "steps": [
+    "Kenali masalahnya: definisi yang tidak sama.",
+    "Coret pilihan yang sepihak atau sekadar menggabungkan angka.",
+    "Pilih tindakan yang menghasilkan kesepakatan tertulis."
+   ],
+   "answer": "Memfasilitasi kesepakatan indikator dan mencatat contohnya."
+  },
+  "tricks": [
+   "Pilihan yang memuat kata \"bersama\" belum tentu terbaik. Periksa apakah ada hasilnya.",
+   "Dahulukan bicara langsung sebelum melapor ke atasan."
+  ],
+  "mistakes": [
+   "Menghindari konflik dengan membagi tugas agar tidak bertemu.",
+   "Mengorbankan kepentingan publik demi hubungan dengan mitra."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Usulan yang ditolak menjadi alasan mengurangi kontribusi.",
+    "truth": false,
+    "why": "Tujuan bersama lebih penting daripada asal usulannya."
+   },
+   {
+    "statement": "Kesepakatan kerja sama sebaiknya dicatat.",
+    "truth": true,
+    "why": "Catatan mencegah salah paham."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Rumus kolaborasi",
+    "back": "Komunikasi langsung, kesepakatan, tindak lanjut"
+   },
+   {
+    "front": "Ego sektoral",
+    "back": "Mementingkan unit sendiri di atas tujuan bersama"
+   },
+   {
+    "front": "Langkah pertama saat rekan menghambat pekerjaan",
+    "back": "Bicara langsung dan tanyakan hambatannya"
+   },
+   {
+    "front": "Tugas moderator",
+    "back": "Membagi giliran dan merangkum titik temu"
+   }
+  ],
+  "simple": "Seperti mendayung perahu bersama. Semua perlu tahu arah dan irama yang sama.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Samakan tujuan",
+    "Bagi peran",
+    "Sepakati waktu",
+    "Periksa bersama"
+   ]
+  }
+ },
+ {
+  "topic": "sosial-budaya",
+  "minutes": 7,
+  "goals": [
+   "Menanggapi perbedaan tanpa prasangka",
+   "Bertanya sebelum mengasumsikan",
+   "Menjaga kesempatan yang setara"
+  ],
+  "concepts": [
+   {
+    "title": "Tanyakan, jangan menebak",
+    "text": "Orang yang paling tahu kebutuhannya adalah **dirinya sendiri**. Bertanya secara pribadi menjaga martabatnya."
+   },
+   {
+    "title": "Setara tidak selalu sama",
+    "text": "Kesempatan yang setara kadang membutuhkan **penyesuaian**, misalnya jadwal rapat atau format dokumen."
+   },
+   {
+    "title": "Menghadapi candaan dan prasangka",
+    "text": "Hentikan perilakunya dengan santun, lalu **perhatikan orang yang terdampak**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tangga nilai",
+    "text": "5 melibatkan dan menyesuaikan. 3 menghormati tetapi pasif. 1 memaksa atau menyingkirkan."
+   }
+  ],
+  "example": {
+   "question": "Jadwal rapat bertabrakan dengan waktu ibadah sebagian anggota. Apa tindakan terbaik?",
+   "steps": [
+    "Kenali dampaknya: sebagian anggota tidak dapat ikut.",
+    "Mengirim notulen membantu, tetapi mereka tetap tidak bisa memberi pendapat.",
+    "Cari pilihan yang mengubah jadwal bersama dan memastikan semua dapat ikut."
+   ],
+   "answer": "Mencari jam alternatif bersama dan memastikan semua dapat memberi pendapat."
+  },
+  "tricks": [
+   "Bandingkan pilihan dari satu pertanyaan: siapa yang masih tertinggal?",
+   "Coret pilihan yang menyeragamkan budaya."
+  ],
+  "mistakes": [
+   "Menganggap diam berarti setuju.",
+   "Membuka informasi pribadi seseorang dengan maksud baik."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Membicarakan keyakinan rekan di grup agar semua memahami adalah tindakan tepat.",
+    "truth": false,
+    "why": "Informasi pribadi tidak dibagikan tanpa izin."
+   },
+   {
+    "statement": "Mengirim notulen sama nilainya dengan memberi kesempatan ikut rapat.",
+    "truth": false,
+    "why": "Notulen tidak memberi kesempatan berpendapat."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Cara mengetahui kebutuhan rekan",
+    "back": "Bertanya secara pribadi"
+   },
+   {
+    "front": "Kesetaraan",
+    "back": "Kesempatan yang sama, kadang dengan penyesuaian"
+   },
+   {
+    "front": "Saat ada lelucon yang menyakitkan",
+    "back": "Hentikan dengan santun dan dukung orang yang terdampak"
+   },
+   {
+    "front": "Warga menolak karena adat",
+    "back": "Libatkan tokoh yang dipercaya"
+   }
+  ],
+  "simple": "Seperti menyiapkan makan malam untuk banyak tamu. Tanyakan dulu apa yang tidak bisa mereka makan.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Kenali perbedaan",
+    "Tanyakan kebutuhan",
+    "Sesuaikan",
+    "Pastikan semua ikut"
+   ]
+  }
+ },
+ {
+  "topic": "tik",
+  "minutes": 7,
+  "goals": [
+   "Memakai teknologi untuk memperbaiki kerja",
+   "Menjaga keamanan data",
+   "Bertindak tepat saat ada insiden"
+  ],
+  "concepts": [
+   {
+    "title": "Adaptif",
+    "text": "Mau belajar, **menerapkannya dalam pekerjaan**, dan membantu orang lain ikut belajar."
+   },
+   {
+    "title": "Data adalah amanah",
+    "text": "Data warga hanya diproses di **sarana yang disetujui**. Menghapus nama saja belum tentu cukup untuk menyamarkan identitas."
+   },
+   {
+    "title": "Saat ada insiden",
+    "text": "**Batasi dampak**, **laporkan** melalui jalur resmi, dan **simpan riwayatnya**. Jangan menghapus jejak."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tiga pertanyaan",
+    "text": "Apakah alat ini disetujui? Apakah datanya aman? Apakah hasilnya sudah diperiksa?"
+   }
+  ],
+  "example": {
+   "question": "Berkas internal tidak sengaja dibagikan secara publik dan Anda dapat mengatur aksesnya. Apa tindakan terbaik?",
+   "steps": [
+    "Dampak masih berjalan, jadi akses ditutup lebih dulu.",
+    "Setelah itu laporkan kejadian beserta riwayatnya.",
+    "Coret pilihan yang menunggu atau menghapus jejak."
+   ],
+   "answer": "Menutup akses, lalu melaporkan kejadian beserta riwayatnya."
+  },
+  "tricks": [
+   "Pilihan bernilai 5 biasanya menggabungkan tindakan cepat dan laporan resmi.",
+   "Akun dan kata sandi tidak pernah dibagikan, apa pun alasannya."
+  ],
+  "mistakes": [
+   "Mengira data aman setelah nama dihapus.",
+   "Mengerjakan semuanya sendiri karena rekan belum bisa."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Kata sandi boleh dipinjamkan jika pekerjaan mendesak.",
+    "truth": false,
+    "why": "Setiap akses harus dapat ditelusuri kepada pemiliknya."
+   },
+   {
+    "statement": "Hasil alat kecerdasan buatan tetap perlu diperiksa.",
+    "truth": true,
+    "why": "Pengguna bertanggung jawab atas kebenarannya."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Urutan menangani insiden",
+    "back": "Batasi, laporkan, simpan bukti, perbaiki"
+   },
+   {
+    "front": "Tautan mencurigakan",
+    "back": "Jangan dibuka, laporkan, cek lewat alamat resmi"
+   },
+   {
+    "front": "Banyak versi dokumen",
+    "back": "Satu dokumen induk dengan riwayat versi"
+   },
+   {
+    "front": "Rekan belum punya akses",
+    "back": "Bantu ajukan akses resmi"
+   }
+  ],
+  "simple": "Anggap data warga seperti kunci rumah yang dititipkan. Kamu boleh memakainya untuk tugas, bukan meminjamkannya.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Batasi akses",
+    "Laporkan",
+    "Simpan bukti",
+    "Perbaiki sistem"
+   ]
+  }
+ },
+ {
+  "topic": "profesionalisme",
+  "minutes": 8,
+  "goals": [
+   "Bekerja berdasarkan bukti",
+   "Mengelola prioritas dan kesalahan",
+   "Mengenali batas kewenangan"
+  ],
+  "concepts": [
+   {
+    "title": "Fakta sebelum keputusan",
+    "text": "Pisahkan **dugaan** dari **data**. Verifikasi bersama lebih kuat daripada penilaian sepihak."
+   },
+   {
+    "title": "Saat membuat kesalahan",
+    "text": "Akui, telusuri **dampaknya**, kirim koreksi kepada **semua yang memakai** hasil kerja itu, lalu cegah agar tidak berulang."
+   },
+   {
+    "title": "Saat beban bertumpuk",
+    "text": "Sampaikan sejak awal. Petakan dampak, lalu **sepakati prioritas** dengan pemberi tugas."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tangga nilai",
+    "text": "5 bertanggung jawab dan mencegah berulang. 3 menyerahkan kepada orang lain. 1 menutupi."
+   }
+  ],
+  "example": {
+   "question": "Laporan yang sudah terkirim memuat salah hitung. Apa tindakan terbaik?",
+   "steps": [
+    "Siapa yang terdampak? Semua penerima laporan.",
+    "Memperbaiki salinan sendiri tidak membantu mereka.",
+    "Pilih tindakan yang mengecek dampak dan mengirim koreksi kepada penerima."
+   ],
+   "answer": "Mengecek dampaknya dan segera mengirim koreksi yang jelas kepada penerima."
+  },
+  "tricks": [
+   "Bandingkan pilihan dari siapa yang menerima manfaatnya.",
+   "Mengakui batas keahlian adalah sikap profesional."
+  ],
+  "mistakes": [
+   "Menjanjikan semuanya selesai tanpa rencana.",
+   "Memilih jawaban yang tampak tegas tetapi mempermalukan orang."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Meminta bantuan ahli menunjukkan kelemahan.",
+    "truth": false,
+    "why": "Mengakui batas kompetensi menjaga mutu keputusan."
+   },
+   {
+    "statement": "Target tercapai tetapi keluhan naik berarti kinerja perlu dievaluasi.",
+    "truth": true,
+    "why": "Kinerja mencakup mutu yang dirasakan warga."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Langkah saat salah",
+    "back": "Akui, cek dampak, koreksi, cegah"
+   },
+   {
+    "front": "Dua instruksi bertentangan",
+    "back": "Sampaikan kepada keduanya dan minta kesepakatan"
+   },
+   {
+    "front": "Hadiah dari vendor",
+    "back": "Tolak, catat, dan laporkan sesuai aturan"
+   },
+   {
+    "front": "Cuti saat proyek penting",
+    "back": "Serah terima tertulis kepada pengganti"
+   }
+  ],
+  "simple": "Seperti pilot yang memeriksa daftar sebelum terbang. Bukan karena ragu, melainkan karena tanggung jawabnya besar.",
+  "visual": {
+   "type": "flow",
+   "items": [
+    "Periksa fakta",
+    "Sampaikan dampak",
+    "Sepakati langkah",
+    "Evaluasi hasil"
+   ]
+  }
+ },
+ {
+  "topic": "antiradikalisme",
+  "minutes": 7,
+  "goals": [
+   "Membedakan perbedaan pendapat dan ancaman",
+   "Menanggapi ujaran kebencian dengan aman",
+   "Mengajak dialog tanpa membenarkan kekerasan"
+  ],
+  "concepts": [
+   {
+    "title": "Nilai perilaku, bukan identitas",
+    "text": "Pakaian, suku, atau pandangan yang disampaikan dengan damai **bukan bukti** seseorang berbahaya. Yang dinilai adalah ajakan atau tindakan nyata."
+   },
+   {
+    "title": "Dua jenis situasi",
+    "text": "**Perbedaan pendapat** dijawab dengan dialog. **Ancaman atau ajakan kekerasan** dilaporkan ke pihak berwenang."
+   },
+   {
+    "title": "Jangan ikut menyebarkan",
+    "text": "Meneruskan pesan kebencian, walaupun untuk mengecamnya, tetap **memperluas jangkauannya**."
+   }
+  ],
+  "formulas": [
+   {
+    "title": "Tegas dan manusiawi",
+    "text": "**Akui keresahannya**, **tolak kekerasannya**, dan **tunjukkan jalur damai**."
+   }
+  ],
+  "example": {
+   "question": "Seseorang dituduh ekstrem hanya karena pakaiannya. Apa tindakan terbaik?",
+   "steps": [
+    "Cari buktinya: hanya pakaian, belum ada perilaku berbahaya.",
+    "Coret pilihan yang mengucilkan atau menyebarkan namanya.",
+    "Pilih tindakan yang meluruskan cara menilai."
+   ],
+   "answer": "Menolak anggapan itu dan mengajak semua orang menilai dari perilaku nyata."
+  },
+  "tricks": [
+   "Tanyakan dulu: apakah ada ancaman nyata?",
+   "Pilihan yang menggabungkan klarifikasi dan laporan biasanya lebih baik daripada diam."
+  ],
+  "mistakes": [
+   "Menganggap diam sebagai sikap paling aman.",
+   "Memberi cap radikal kepada orang yang hanya berbeda pendapat."
+  ],
+  "checkpoint": [
+   {
+    "statement": "Membagikan pesan kebencian untuk mengecamnya adalah cara yang aman.",
+    "truth": false,
+    "why": "Pesannya tetap tersebar."
+   },
+   {
+    "statement": "Ajakan kekerasan yang nyata sebaiknya segera dilaporkan.",
+    "truth": true,
+    "why": "Keselamatan orang lain diutamakan."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Dasar menilai seseorang",
+    "back": "Perilaku nyata, bukan identitas"
+   },
+   {
+    "front": "Menghadapi ajakan kekerasan",
+    "back": "Simpan bukti seperlunya dan segera lapor"
+   },
+   {
+    "front": "Menghadapi perbedaan pendapat damai",
+    "back": "Dialog dan tetap bekerja sama"
+   },
+   {
+    "front": "Pencegahan paling awal",
+    "back": "Hubungan yang hangat dan ruang dialog"
+   }
+  ],
+  "simple": "Bila ada tetangga yang berbeda selera, ajak mengobrol. Bila ada yang membawa api ke dekat rumah, segera cari bantuan.",
+  "visual": {
+   "type": "compare",
+   "items": [
+    [
+     "Berbeda pendapat secara damai",
+     "Dialog"
+    ],
+    [
+     "Ujaran kebencian",
+     "Luruskan dan laporkan"
+    ],
+    [
+     "Ancaman kekerasan",
+     "Amankan dan segera lapor"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,777 @@
+[
+ {
+  "id": "d-lama-1",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "uud-1945",
+  "difficulty": "easy",
+  "question": "UU diduga melanggar UUD. Ke mana pengujian diajukan?",
+  "options": [
+   {
+    "text": "KY"
+   },
+   {
+    "text": "MA"
+   },
+   {
+    "text": "MK"
+   },
+   {
+    "text": "DPR"
+   },
+   {
+    "text": "BPK"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Lihat dulu objeknya. UU terhadap UUD diuji MK menurut Pasal 24C. Aturan di bawah UU terhadap UU diuji MA.",
+  "optionExplanations": [
+   "KY menjaga perilaku hakim.",
+   "MA menguji aturan di bawah undang-undang.",
+   "MK menguji undang-undang terhadap UUD.",
+   "DPR membentuk undang-undang.",
+   "BPK memeriksa keuangan negara."
+  ],
+  "hints": [
+   "Tentukan topik pasal atau lembaga yang ditanyakan.",
+   "Kelompokkan: 1 bentuk negara, 24 kehakiman, 27–28 hak, 29 agama, 30 pertahanan, 31–34 kesejahteraan, 37 perubahan.",
+   "Coret pasal atau lembaga dari kelompok yang berbeda."
+  ],
+  "reference": "UUD 1945 Pasal 24C ayat 1",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-lama-2",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "bahasa-indonesia",
+  "difficulty": "easy",
+  "question": "Manakah penulisan yang tepat?",
+  "options": [
+   {
+    "text": "Surat dikirim ke kantor."
+   },
+   {
+    "text": "Surat di kirim ke kantor."
+   },
+   {
+    "text": "Surat di kirim kekantor."
+   },
+   {
+    "text": "Surat dikirim kekantor."
+   },
+   {
+    "text": "Surat di-kirim ke kantor."
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Dikirim adalah verba pasif. Ke menunjukkan tempat tujuan dan ditulis terpisah.",
+  "optionExplanations": [
+   "Imbuhan serangkai, kata depan terpisah.",
+   "\"Di kirim\" harus serangkai.",
+   "Kedua penulisannya terbalik.",
+   "\"Kekantor\" harus terpisah.",
+   "Imbuhan tidak memakai tanda hubung."
+  ],
+  "hints": [
+   "Tentukan yang diuji: ejaan, kalimat, atau isi bacaan.",
+   "Uji di- dengan me-, cek subjek kalimat, dan jangan melampaui bacaan.",
+   "Tandai kata ganda, ejaan yang janggal, atau klaim yang terlalu luas."
+  ],
+  "reference": "EYD Edisi V",
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-lama-3",
+  "bank": "diagnostik",
+  "subject": "TIU",
+  "topic": "soal-cerita",
+  "difficulty": "medium",
+  "question": "Denah berskala 1 banding 200. Luas 6 cm² mewakili berapa m²?",
+  "options": [
+   {
+    "text": "24"
+   },
+   {
+    "text": "60"
+   },
+   {
+    "text": "120"
+   },
+   {
+    "text": "36"
+   },
+   {
+    "text": "12"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Ubah dahulu 200 cm ke 2 m. Setiap 1 cm² menjadi 2 × 2 m². Maka 6 × 4 = 24.",
+  "steps": [
+   "1 cm pada denah = 200 cm = 2 m.",
+   "1 cm² pada denah = 2 × 2 = 4 m².",
+   "6 × 4 = 24 m²."
+  ],
+  "optionExplanations": [
+   "6 × 4 = 24.",
+   "Skala luas belum diterapkan.",
+   "6 × 20, salah mengubah satuan.",
+   "6 × 6, bukan skala soal ini.",
+   "6 × 2 memakai skala panjang."
+  ],
+  "hints": [
+   "Tulis yang diketahui dan yang ditanya.",
+   "Pilih rumus yang sesuai, lalu periksa satuannya.",
+   "Hitung jumlah atau beban keseluruhan lebih dulu."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "d-lama-4",
+  "bank": "diagnostik",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "medium",
+  "question": "Semua teknisi memakai helm. Rani memakai helm. Apa simpulan yang sah?",
+  "options": [
+   {
+    "text": "Semua teknisi bernama Rani"
+   },
+   {
+    "text": "Rani teknisi"
+   },
+   {
+    "text": "Rani bukan teknisi"
+   },
+   {
+    "text": "Profesi Rani belum tentu teknisi"
+   },
+   {
+    "text": "Semua pemakai helm teknisi"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Bayangkan pengunjung juga memakai helm. Contoh tandingan ini menggugurkan simpulan terbalik.",
+  "optionExplanations": [
+   "Premis tidak membahas nama.",
+   "Menyimpulkan sebab dari akibat.",
+   "Kemungkinan itu belum tertutup.",
+   "Orang lain juga bisa memakai helm.",
+   "Premis tidak berlaku terbalik."
+  ],
+  "hints": [
+   "Ubah setiap premis menjadi panah.",
+   "P → Q setara dengan bukan Q → bukan P. Panah tidak boleh dibalik begitu saja.",
+   "Tulis premis pertama sebagai panah, lalu letakkan informasi kedua."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "d-lama-5",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Warga datang jauh dengan satu dokumen kurang. Anda …",
+  "options": [
+   {
+    "text": "Memberinya daftar lengkap kekurangan dan jadwal untuk kembali"
+   },
+   {
+    "text": "Memintanya pulang dan melengkapi dokumennya lebih dahulu"
+   },
+   {
+    "text": "Menunjukkan papan syarat supaya ia dapat memeriksanya sendiri"
+   },
+   {
+    "text": "Memeriksa semuanya dan mencari cara sah melengkapi hari ini"
+   },
+   {
+    "text": "Meloloskan berkasnya karena ia sudah datang dari jauh"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   4,
+   2,
+   3,
+   5,
+   1
+  ],
+  "explanation": "Empati dapat mengurangi perjalanan ulang sambil menjaga persyaratan.",
+  "optionExplanations": [
+   "Jelas, tetapi ia harus kembali.",
+   "Tanpa rincian.",
+   "Informasi umum.",
+   "Mengurangi perjalanan ulang.",
+   "Melanggar syarat wajib."
+  ],
+  "hints": [
+   "Siapa yang harus terbantu, dan apa kebutuhannya?",
+   "Nilai tertinggi: tuntas, sesuai aturan, dan mencegah berulang.",
+   "Coret pilihan yang mengabaikan atau merugikan warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "d-lama-6",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Angka progres lapangan berbeda dari laporan mingguan. Anda …",
+  "options": [
+   {
+    "text": "Menghapus data yang berbeda supaya laporannya terlihat rapi"
+   },
+   {
+    "text": "Mencocokkan tanggal dan bukti ukur bersama lalu mengoreksi"
+   },
+   {
+    "text": "Memakai angka terbesar supaya progres terlihat memuaskan"
+   },
+   {
+    "text": "Meminta klarifikasi dari petugas lapangan beserta buktinya"
+   },
+   {
+    "text": "Menandai selisih itu untuk dibahas pada rapat berikutnya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   1,
+   5,
+   2,
+   4,
+   3
+  ],
+  "explanation": "Periksa apakah tanggal pengukuran sama sebelum menyimpulkan ada kesalahan.",
+  "optionExplanations": [
+   "Menghilangkan bukti.",
+   "Sebab selisih ditemukan.",
+   "Tidak jujur.",
+   "Tepat, belum dicocokkan bersama.",
+   "Tertunda."
+  ],
+  "hints": [
+   "Fakta apa yang sudah pasti, dan siapa yang terdampak?",
+   "Bukti + tanggung jawab + pencegahan.",
+   "Coret pilihan yang menutupi atau melempar masalah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "d-nasionalisme-01",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "nasionalisme",
+  "difficulty": "easy",
+  "question": "Produk kerajinan lokal kalah bersaing dengan barang impor. Sikap pembeli yang mencerminkan cinta tanah air secara wajar adalah …",
+  "options": [
+   {
+    "text": "Menunggu pemerintah melarang semua impor"
+   },
+   {
+    "text": "Menyebarkan kabar buruk tentang produk asing"
+   },
+   {
+    "text": "Memusnahkan barang impor yang sudah dimiliki"
+   },
+   {
+    "text": "Membeli semua produk lokal berapa pun mutunya"
+   },
+   {
+    "text": "Memilih produk lokal yang mutunya memadai"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "explanation": "Cinta tanah air diwujudkan dengan dukungan nyata yang masuk akal.",
+  "optionExplanations": [
+   "Bersikap pasif.",
+   "Tidak jujur dan merendahkan pihak lain.",
+   "Tindakan berlebihan dan merugikan.",
+   "Dukungan tetap perlu akal sehat.",
+   "Mendukung ekonomi bangsa secara rasional."
+  ],
+  "hints": [
+   "Cari sikap aktif yang tetap wajar.",
+   "Mendukung ≠ merendahkan yang lain.",
+   "Coret pilihan yang berlebihan."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-pancasila-01",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "pancasila",
+  "difficulty": "easy",
+  "question": "Perbedaan pendapat dalam rapat desa diselesaikan dengan mendengar semua pihak sampai tercapai kesepakatan. Ini merupakan pengamalan sila …",
+  "options": [
+   {
+    "text": "Ketiga"
+   },
+   {
+    "text": "Keempat"
+   },
+   {
+    "text": "Pertama"
+   },
+   {
+    "text": "Kelima"
+   },
+   {
+    "text": "Kedua"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   0,
+   5,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Inti cerita adalah cara mengambil keputusan, yaitu musyawarah.",
+  "optionExplanations": [
+   "Berkaitan dengan persatuan.",
+   "Musyawarah untuk mufakat.",
+   "Berkaitan dengan ketuhanan.",
+   "Berkaitan dengan keadilan sosial.",
+   "Berkaitan dengan martabat manusia."
+  ],
+  "hints": [
+   "Lihat cara keputusannya diambil.",
+   "Kata kunci sila keempat: musyawarah.",
+   "Cocokkan \"kesepakatan\" dengan kata kunci sila."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-sejarah-01",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "sejarah",
+  "difficulty": "medium",
+  "question": "Peristiwa yang terjadi paling akhir adalah …",
+  "options": [
+   {
+    "text": "Penyerahan kedaulatan oleh Belanda"
+   },
+   {
+    "text": "Pengesahan UUD 1945 oleh PPKI"
+   },
+   {
+    "text": "Penandatanganan Perjanjian Renville"
+   },
+   {
+    "text": "Kongres Pemuda II di Batavia"
+   },
+   {
+    "text": "Sidang pertama BPUPKI"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  "explanation": "Urutannya 1928, Mei 1945, Agustus 1945, 1948, 1949.",
+  "optionExplanations": [
+   "Terjadi 27 Desember 1949.",
+   "Terjadi 18 Agustus 1945.",
+   "Terjadi 17 Januari 1948.",
+   "Terjadi Oktober 1928.",
+   "Dimulai 29 Mei 1945."
+  ],
+  "hints": [
+   "Tuliskan tahun setiap peristiwa.",
+   "Urutkan dari kecil ke besar.",
+   "Peristiwa mana yang terjadi setelah 1948?"
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-nkri-01",
+  "bank": "diagnostik",
+  "subject": "TWK",
+  "topic": "nkri",
+  "difficulty": "medium",
+  "question": "Pembagian kewenangan antara pusat dan daerah di Indonesia tetap berada dalam negara kesatuan karena …",
+  "options": [
+   {
+    "text": "Daerah berhak memisahkan diri lewat pemilu"
+   },
+   {
+    "text": "Kedaulatan dibagi rata kepada semua provinsi"
+   },
+   {
+    "text": "Kewenangan daerah bersumber dari pemerintah pusat"
+   },
+   {
+    "text": "Setiap provinsi memiliki konstitusi sendiri"
+   },
+   {
+    "text": "Pusat tidak memiliki kewenangan di daerah"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Dalam negara kesatuan, daerah menerima wewenang dari pusat dan tidak berdaulat sendiri.",
+  "optionExplanations": [
+   "Tidak dikenal dalam NKRI.",
+   "Kedaulatan tidak terbagi kepada daerah.",
+   "Inilah ciri otonomi dalam negara kesatuan.",
+   "Itu ciri negara bagian.",
+   "Pusat tetap membina dan mengawasi."
+  ],
+  "hints": [
+   "Bedakan negara kesatuan dan federal.",
+   "Kesatuan: wewenang daerah berasal dari pusat.",
+   "Coret ciri negara bagian."
+  ],
+  "estimatedTime": 40,
+  "reviewed": true
+ },
+ {
+  "id": "d-silogisme-01",
+  "bank": "diagnostik",
+  "subject": "TIU",
+  "topic": "silogisme",
+  "difficulty": "easy",
+  "question": "Semua penerima beasiswa rajin. Sebagian mahasiswa adalah penerima beasiswa. Simpulannya …",
+  "options": [
+   {
+    "text": "Tidak ada mahasiswa rajin"
+   },
+   {
+    "text": "Mahasiswa lain tidak rajin"
+   },
+   {
+    "text": "Semua mahasiswa rajin"
+   },
+   {
+    "text": "Sebagian mahasiswa rajin"
+   },
+   {
+    "text": "Semua yang rajin penerima beasiswa"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  "explanation": "Sebagian A adalah B, semua B adalah C, maka sebagian A adalah C.",
+  "optionExplanations": [
+   "Bertentangan dengan premis.",
+   "Tidak ada informasi.",
+   "Hanya sebagian yang diketahui.",
+   "Mahasiswa penerima beasiswa pasti rajin.",
+   "Premis tidak berlaku terbalik."
+  ],
+  "hints": [
+   "Perhatikan kata \"sebagian\".",
+   "Simpulan mengikuti premis terlemah.",
+   "Mahasiswa → penerima beasiswa → rajin."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "d-analitis-01",
+  "bank": "diagnostik",
+  "subject": "TIU",
+  "topic": "analitis",
+  "difficulty": "easy",
+  "question": "Rumah Ayu di utara rumah Bima. Rumah Candra di selatan rumah Bima. Rumah Dina di utara rumah Ayu. Rumah paling selatan milik …",
+  "options": [
+   {
+    "text": "Bima"
+   },
+   {
+    "text": "Belum dapat ditentukan"
+   },
+   {
+    "text": "Candra"
+   },
+   {
+    "text": "Ayu"
+   },
+   {
+    "text": "Dina"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  "explanation": "Dari utara ke selatan: Dina, Ayu, Bima, Candra.",
+  "optionExplanations": [
+   "Bima berada di utara Candra.",
+   "Syaratnya cukup untuk satu urutan.",
+   "Urutan dari utara: Dina, Ayu, Bima, Candra.",
+   "Ayu berada di utara Bima.",
+   "Dina berada paling utara."
+  ],
+  "hints": [
+   "Gambar garis utara–selatan.",
+   "Letakkan Bima lebih dulu.",
+   "Ayu di atas Bima, Candra di bawahnya."
+  ],
+  "estimatedTime": 60,
+  "reviewed": true
+ },
+ {
+  "id": "d-jejaring-kerja-01",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Rekan dari kantor cabang meminta saran untuk masalah yang pernah Anda selesaikan. Anda …",
+  "options": [
+   {
+    "text": "Menjawab bahwa setiap cabang punya masalahnya sendiri"
+   },
+   {
+    "text": "Membagikan catatan lengkap tentang langkah yang Anda pakai"
+   },
+   {
+    "text": "Membagikan langkah Anda lalu menanyakan hasil penerapannya"
+   },
+   {
+    "text": "Menyarankan ia menghubungi atasannya untuk meminta arahan"
+   },
+   {
+    "text": "Memintanya menunggu sampai pekerjaan Anda lebih longgar"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   1,
+   4,
+   5,
+   3,
+   2
+  ],
+  "explanation": "Berbagi pengalaman paling bermanfaat bila diikuti pengecekan hasil.",
+  "optionExplanations": [
+   "Menutup kerja sama.",
+   "Membantu, tetapi tanpa tindak lanjut.",
+   "Berbagi dan memastikan manfaatnya.",
+   "Ada arah, tetapi pengalaman Anda tidak dibagikan.",
+   "Bantuan tertunda tanpa kepastian."
+  ],
+  "hints": [
+   "Anda punya pengalaman yang dibutuhkan.",
+   "Berbagi + tindak lanjut.",
+   "Bandingkan dua pilihan yang membagikan langkah."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "d-sosial-budaya-01",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Kelompok kerja Anda berisi orang dari banyak daerah dan beberapa salah paham karena gaya bicara. Anda …",
+  "options": [
+   {
+    "text": "Menempatkan mereka dalam subtim sesuai daerah asalnya"
+   },
+   {
+    "text": "Menengahi setiap kali terjadi salah paham di antara mereka"
+   },
+   {
+    "text": "Mengajak tim menyepakati cara berkomunikasi yang nyaman"
+   },
+   {
+    "text": "Menjelaskan kepada tim bahwa gaya bicara tiap daerah berbeda"
+   },
+   {
+    "text": "Meminta semua anggota meniru gaya bicara Anda saat bekerja"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   1,
+   3,
+   5,
+   4,
+   2
+  ],
+  "explanation": "Kesepakatan bersama menghargai perbedaan dan mencegah salah paham berulang.",
+  "optionExplanations": [
+   "Memperlebar jarak.",
+   "Membantu, tetapi bergantung pada Anda.",
+   "Solusi dibangun bersama.",
+   "Menambah pengertian, tetapi belum ada kesepakatan.",
+   "Menyeragamkan menurut diri sendiri."
+  ],
+  "hints": [
+   "Semua pihak perlu merasa nyaman.",
+   "Kesepakatan bersama lebih kuat daripada aturan sepihak.",
+   "Coret pilihan yang memisahkan atau menyeragamkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "d-tik-01",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "easy",
+  "question": "Anda menerima banyak pesan tugas dari beberapa aplikasi dan mulai ada yang terlewat. Anda …",
+  "options": [
+   {
+    "text": "Meminta rekan mengingatkan bila ada tugas yang terlewat"
+   },
+   {
+    "text": "Mematikan pemberitahuan agar bisa bekerja dengan tenang"
+   },
+   {
+    "text": "Menyalin semua tugas ke daftar digital milik Anda sendiri"
+   },
+   {
+    "text": "Mengecek semua aplikasi pada jam tertentu setiap harinya"
+   },
+   {
+    "text": "Memusatkan daftar tugas di satu aplikasi yang disepakati tim"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   1,
+   4,
+   3,
+   5
+  ],
+  "explanation": "Teknologi dimanfaatkan untuk menyederhanakan kerja bersama.",
+  "optionExplanations": [
+   "Tanggung jawab dialihkan.",
+   "Lebih banyak tugas akan terlewat.",
+   "Tertib, tetapi sumber masalah di tim tetap ada.",
+   "Ada kebiasaan, tetapi masih rawan terlewat.",
+   "Masalah diselesaikan untuk diri sendiri dan tim."
+  ],
+  "hints": [
+   "Masalahnya adalah informasi yang tersebar.",
+   "Satukan sumber informasi.",
+   "Pilihan mana yang juga membantu tim?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "d-antiradikalisme-01",
+  "bank": "diagnostik",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Seorang tetangga menuduh kelompok pengajian lain sesat dan mengajak warga mengusirnya. Anda …",
+  "options": [
+   {
+    "text": "Menjauhi kedua pihak agar tidak terlibat dalam perselisihan"
+   },
+   {
+    "text": "Mendukung pengusiran bila sebagian besar warga setuju"
+   },
+   {
+    "text": "Mengajak warga menahan diri dan melibatkan tokoh serta aparat"
+   },
+   {
+    "text": "Melaporkan ajakan itu kepada pengurus RT di lingkungan Anda"
+   },
+   {
+    "text": "Menasihati tetangga itu agar tidak menghakimi kelompok lain"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   1,
+   5,
+   3,
+   4
+  ],
+  "explanation": "Ajakan mengusir berpotensi menjadi kekerasan sehingga perlu dicegah bersama pihak berwenang.",
+  "optionExplanations": [
+   "Membiarkan risiko kekerasan.",
+   "Tindakan main hakim sendiri.",
+   "Mencegah kekerasan lewat jalur yang sah.",
+   "Jalurnya ada, tetapi Anda tidak ikut menenangkan.",
+   "Tepat, tetapi ancamannya melibatkan banyak warga."
+  ],
+  "hints": [
+   "Apa risiko terbesarnya?",
+   "Tenangkan + libatkan pihak berwenang.",
+   "Coret pilihan yang membiarkan atau mendukung."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ }
+]

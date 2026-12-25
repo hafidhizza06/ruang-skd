@@ -1,0 +1,1730 @@
+[
+ {
+  "id": "b-pelayanan-publik-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "easy",
+  "question": "Lima menit sebelum loket tutup, seorang warga datang dengan berkas lengkap yang butuh sepuluh menit proses. Anda …",
+  "options": [
+   {
+    "text": "Memproses berkasnya sampai selesai hari itu"
+   },
+   {
+    "text": "Merapikan meja agar ia mengerti loket sudah selesai"
+   },
+   {
+    "text": "Memberinya nomor antrean pertama untuk besok"
+   },
+   {
+    "text": "Menerima berkas dan menjanjikan hasil besok pagi"
+   },
+   {
+    "text": "Menyampaikan bahwa loket sebentar lagi akan tutup"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   3,
+   4,
+   2
+  ],
+  "explanation": "Warga datang pada jam layanan dengan berkas lengkap. Menyelesaikan layanan adalah bentuk orientasi pada kebutuhan warga.",
+  "optionExplanations": [
+   "Kebutuhan warga tuntas dan selisih waktunya masih wajar.",
+   "Mengabaikan warga yang datang pada jam layanan.",
+   "Ada kepastian, tetapi tidak ada layanan hari ini.",
+   "Berkas aman, tetapi warga perlu datang lagi.",
+   "Informasi saja belum membantu kebutuhannya."
+  ],
+  "hints": [
+   "Siapa yang harus terlayani saat ini?",
+   "Urutkan pilihan dari yang tuntas sampai yang mengabaikan.",
+   "Cari pilihan yang membuat warga tidak perlu kembali."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-pelayanan-publik-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Warga mengeluh hasil layanan Anda lebih lambat daripada loket sebelah. Anda …",
+  "options": [
+   {
+    "text": "Meminta maaf dan mempercepat berkas yang tersisa"
+   },
+   {
+    "text": "Meminta maaf, lalu mengecek dan memberi estimasi baru"
+   },
+   {
+    "text": "Mempersilakannya mengisi formulir pengaduan resmi"
+   },
+   {
+    "text": "Menjelaskan bahwa jenis layanannya memang berbeda"
+   },
+   {
+    "text": "Menyarankannya pindah ke loket yang lebih cepat"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   4,
+   5,
+   2,
+   3,
+   1
+  ],
+  "explanation": "Tanggapan terbaik mengakui keluhan dan langsung memberi kepastian yang bisa dipegang.",
+  "optionExplanations": [
+   "Ada perbaikan, tetapi warga belum tahu kepastiannya.",
+   "Keluhan diterima dan ada kepastian yang nyata.",
+   "Tanggung jawab dialihkan sebelum mencoba membantu.",
+   "Benar sebagai informasi, tetapi terasa membela diri.",
+   "Warga harus mengulang dari awal."
+  ],
+  "hints": [
+   "Keluhan adalah masukan, bukan serangan.",
+   "Akui, periksa, lalu beri kepastian.",
+   "Bedakan pilihan yang menjelaskan dan yang menyelesaikan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-pelayanan-publik-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "easy",
+  "question": "Seorang ibu dengan bayi menunggu di antrean panjang, sedangkan kantor memiliki jalur prioritas yang jarang diketahui. Anda …",
+  "options": [
+   {
+    "text": "Meminta pengunjung lain bersedia bertukar nomor antrean"
+   },
+   {
+    "text": "Mengantarnya ke jalur prioritas yang tersedia di kantor"
+   },
+   {
+    "text": "Memberitahukan adanya jalur prioritas lewat pengeras suara"
+   },
+   {
+    "text": "Membiarkannya karena ia tidak mengajukan permintaan apa pun"
+   },
+   {
+    "text": "Mengarahkannya ke jalur prioritas dan memasang penanda"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   4,
+   3,
+   1,
+   5
+  ],
+  "explanation": "Pelayanan yang baik proaktif. Masalah hari ini diatasi, lalu penyebabnya diperbaiki.",
+  "optionExplanations": [
+   "Beban dialihkan kepada pengunjung.",
+   "Kebutuhan hari ini terpenuhi, akar masalah belum.",
+   "Informasi sampai, tetapi pendampingan kurang.",
+   "Tidak peka terhadap kebutuhan yang terlihat.",
+   "Membantu sekarang dan mencegah kejadian berulang."
+  ],
+  "hints": [
+   "Fasilitasnya sudah ada, apa yang kurang?",
+   "Nilai 5 biasanya membantu sekarang dan mencegah terulang.",
+   "Bandingkan dua pilihan teratas dari dampak jangka panjangnya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-pelayanan-publik-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Anda diminta membuka layanan di desa terpencil pada hari libur Anda karena rekan yang bertugas sakit. Anda …",
+  "options": [
+   {
+    "text": "Mengusulkan layanan desa itu digeser ke pekan berikutnya"
+   },
+   {
+    "text": "Menolak karena jadwal libur Anda sudah disetujui kantor"
+   },
+   {
+    "text": "Bersedia berangkat sambil meminta pengganti hari libur"
+   },
+   {
+    "text": "Mencarikan rekan lain yang bersedia menggantikan Anda"
+   },
+   {
+    "text": "Bersedia, lalu menyiapkan berkas dan rute sejak sore ini"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   1,
+   4,
+   3,
+   5
+  ],
+  "explanation": "Komitmen melayani terlihat dari kesediaan dan persiapan. Meminta hak pengganti tetap wajar.",
+  "optionExplanations": [
+   "Warga yang sudah menunggu dirugikan.",
+   "Hak benar, tetapi tidak membantu mencari jalan keluar.",
+   "Tetap melayani dan haknya diminta secara wajar.",
+   "Ada usaha, tetapi hasilnya belum pasti.",
+   "Kebutuhan warga terjamin dengan persiapan yang baik."
+  ],
+  "hints": [
+   "Pikirkan warga desa yang sudah menunggu.",
+   "Bandingkan kepastian layanan pada setiap pilihan.",
+   "Pilihan mana yang paling menjamin layanan berjalan baik?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-pelayanan-publik-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "medium",
+  "question": "Pemohon lansia memberi Anda sekotak kue sebagai ucapan terima kasih setelah urusannya selesai. Anda …",
+  "options": [
+   {
+    "text": "Menerima lalu melaporkannya kepada unit pengendali gratifikasi"
+   },
+   {
+    "text": "Menerima karena nilainya kecil dan beliau tampak tulus"
+   },
+   {
+    "text": "Menerima lalu membagikannya kepada semua pengunjung loket"
+   },
+   {
+    "text": "Menolak dengan sopan sambil mengucapkan terima kasih"
+   },
+   {
+    "text": "Menolak dengan hangat dan menjelaskan layanan ini gratis"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   3,
+   1,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Layanan publik tidak membutuhkan imbalan. Penolakan yang hangat disertai penjelasan mendidik kedua pihak.",
+  "optionExplanations": [
+   "Dapat dibenarkan, tetapi menolak sejak awal lebih baik.",
+   "Nilai kecil dapat membentuk kebiasaan memberi.",
+   "Dibagikan pun, pemberian tetap diterima.",
+   "Tepat, tetapi warga belum paham alasannya.",
+   "Integritas terjaga dan warga tetap merasa dihargai."
+  ],
+  "hints": [
+   "Ada dua hal yang perlu dijaga: aturan dan perasaan warga.",
+   "Tolak + jelaskan + tetap ramah.",
+   "Bandingkan pilihan yang sama-sama menolak."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-pelayanan-publik-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "pelayanan-publik",
+  "difficulty": "hard",
+  "question": "Formulir layanan memuat tiga kolom yang tidak pernah dipakai dan membuat warga bingung. Anda …",
+  "options": [
+   {
+    "text": "Mengusulkan penghapusan tiga kolom itu kepada atasan Anda"
+   },
+   {
+    "text": "Mengumpulkan contoh kebingungan warga lalu mengusulkan revisi"
+   },
+   {
+    "text": "Memberi tahu setiap warga bahwa kolom itu boleh dikosongkan"
+   },
+   {
+    "text": "Membiarkannya karena formulir ditetapkan oleh kantor pusat"
+   },
+   {
+    "text": "Mengisi sendiri ketiga kolom itu agar warga cepat selesai"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   4,
+   5,
+   3,
+   1,
+   2
+  ],
+  "explanation": "Perbaikan layanan yang baik bertumpu pada bukti dan ditempuh lewat jalur resmi.",
+  "optionExplanations": [
+   "Arahnya tepat, tetapi belum disertai bukti.",
+   "Usulan perbaikan didukung bukti.",
+   "Membantu sesaat dan harus diulang terus.",
+   "Tidak ada usaha memperbaiki layanan.",
+   "Data dapat keliru dan masalahnya tersembunyi."
+  ],
+  "hints": [
+   "Masalah ini berulang setiap hari.",
+   "Perbaikan sistem lebih bernilai daripada bantuan sesaat.",
+   "Pilih usulan yang paling kuat dasarnya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "easy",
+  "question": "Rekan dari unit lain meminta data yang Anda kelola untuk laporan bersama. Data itu tidak rahasia. Anda …",
+  "options": [
+   {
+    "text": "Menyuruhnya mencari di folder bersama kantor"
+   },
+   {
+    "text": "Mengatakan bahwa data itu hanya untuk unit Anda"
+   },
+   {
+    "text": "Memintanya mengirim surat permintaan resmi dulu"
+   },
+   {
+    "text": "Mengirim data yang diminta pada hari yang sama"
+   },
+   {
+    "text": "Mengirim data beserta penjelasan cara membacanya"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   1,
+   3,
+   4,
+   5
+  ],
+  "explanation": "Kolaborasi berarti membantu rekan mencapai hasil, bukan sekadar menyerahkan berkas.",
+  "optionExplanations": [
+   "Rekan dibiarkan mencari sendiri.",
+   "Ego sektoral menghambat laporan bersama.",
+   "Tertib, tetapi memperlambat data yang tidak rahasia.",
+   "Cepat, tetapi berisiko salah tafsir.",
+   "Rekan langsung bisa memakai data dengan benar."
+  ],
+  "hints": [
+   "Laporan ini milik bersama.",
+   "Lihat seberapa siap data itu dipakai penerima.",
+   "Bandingkan dua pilihan yang sama-sama mengirim data."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Dalam proyek lintas instansi, usulan Anda ditolak dan usulan instansi lain dipilih. Anda …",
+  "options": [
+   {
+    "text": "Meminta penjelasan mengapa usulan Anda tidak terpilih"
+   },
+   {
+    "text": "Mengurangi keterlibatan karena usulan Anda tidak dipakai"
+   },
+   {
+    "text": "Mengerjakan bagian Anda sambil menunggu usulan itu gagal"
+   },
+   {
+    "text": "Mendukung keputusan dan menawarkan bagian yang bisa dibantu"
+   },
+   {
+    "text": "Menerima keputusan dan mengerjakan tugas sesuai pembagian"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   3,
+   1,
+   2,
+   5,
+   4
+  ],
+  "explanation": "Dalam jejaring kerja, keberhasilan bersama lebih penting daripada asal idenya.",
+  "optionExplanations": [
+   "Wajar untuk belajar, tetapi berfokus pada diri sendiri.",
+   "Merugikan proyek karena kekecewaan pribadi.",
+   "Kerja samanya tidak tulus.",
+   "Tujuan bersama didahulukan.",
+   "Profesional, tetapi belum berinisiatif."
+  ],
+  "hints": [
+   "Apa tujuan utama proyek itu?",
+   "Dukungan aktif lebih baik daripada sekadar patuh.",
+   "Cari pilihan yang menambah kontribusi."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Dua anggota tim Anda berselisih sehingga pekerjaan tertunda. Sebagai ketua tim, Anda …",
+  "options": [
+   {
+    "text": "Membiarkan mereka menyelesaikannya karena sudah dewasa"
+   },
+   {
+    "text": "Membagi ulang tugas supaya keduanya jarang bertemu"
+   },
+   {
+    "text": "Mengingatkan keduanya tentang tenggat di grup kerja"
+   },
+   {
+    "text": "Mempertemukan keduanya untuk segera mencari titik temu"
+   },
+   {
+    "text": "Mendengar keduanya terpisah lalu mempertemukan mereka"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   3,
+   2,
+   4,
+   5
+  ],
+  "explanation": "Mediasi yang baik memahami setiap pihak dahulu, lalu menyusun kesepakatan bersama.",
+  "optionExplanations": [
+   "Penundaan berlanjut tanpa penanganan.",
+   "Pekerjaan jalan, konflik tetap ada.",
+   "Dapat mempermalukan dan tidak menyentuh sebabnya.",
+   "Baik, tetapi emosi dan sebabnya belum dipahami.",
+   "Akar masalah dipahami sebelum mencari kesepakatan."
+  ],
+  "hints": [
+   "Pekerjaan tertunda karena hubungan, bukan kemampuan.",
+   "Dengar, pahami, pertemukan.",
+   "Mana yang menyentuh akar masalah?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "easy",
+  "question": "Anda ditunjuk mewakili kantor dalam forum baru yang anggotanya belum Anda kenal. Anda …",
+  "options": [
+   {
+    "text": "Berkenalan dengan sebanyak mungkin peserta forum"
+   },
+   {
+    "text": "Menghadiri pembukaan lalu kembali menyelesaikan tugas"
+   },
+   {
+    "text": "Memperkenalkan diri dan mencatat peluang kerja sama"
+   },
+   {
+    "text": "Duduk dengan peserta yang sudah lebih dulu Anda kenal"
+   },
+   {
+    "text": "Mengikuti acara dan menyimpan daftar kontak peserta"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   4,
+   1,
+   5,
+   2,
+   3
+  ],
+  "explanation": "Jejaring kerja bermanfaat bila hubungan diikuti pemahaman tentang apa yang dapat dikerjakan bersama.",
+  "optionExplanations": [
+   "Aktif, tetapi belum terarah.",
+   "Peran sebagai wakil tidak dijalankan.",
+   "Hubungan dibangun dengan tujuan yang jelas.",
+   "Jaringan tidak bertambah.",
+   "Ada bekal, tetapi hubungan belum terbentuk."
+  ],
+  "hints": [
+   "Apa gunanya kantor mengirim Anda?",
+   "Jejaring = relasi + tujuan.",
+   "Bandingkan jumlah kenalan dengan manfaatnya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "hard",
+  "question": "Mitra lapangan bekerja dengan cara yang berbeda dari kebiasaan kantor Anda, tetapi hasilnya memenuhi standar. Anda …",
+  "options": [
+   {
+    "text": "Menerima caranya karena hasilnya sudah memenuhi standar"
+   },
+   {
+    "text": "Menyepakati titik periksa dan membiarkan caranya berbeda"
+   },
+   {
+    "text": "Memintanya menjelaskan cara kerja itu secara tertulis"
+   },
+   {
+    "text": "Mengganti mitra dengan pihak yang caranya sudah sama"
+   },
+   {
+    "text": "Mengarahkannya agar perlahan mengikuti kebiasaan kantor"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   4,
+   5,
+   3,
+   1,
+   2
+  ],
+  "explanation": "Kolaborasi yang matang menyepakati hasil dan pemantauan, bukan menyeragamkan cara.",
+  "optionExplanations": [
+   "Menghargai, tetapi tanpa cara memantau.",
+   "Mutu terjaga dan mitra tetap leluasa.",
+   "Berguna, tetapi menambah beban.",
+   "Memutus kerja sama yang hasilnya baik.",
+   "Mengubah hal yang tidak bermasalah."
+  ],
+  "hints": [
+   "Hasilnya sudah memenuhi standar.",
+   "Sepakati apa yang diperiksa, bukan cara kerjanya.",
+   "Bandingkan pilihan yang sama-sama menerima perbedaan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-jejaring-kerja-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "jejaring-kerja",
+  "difficulty": "medium",
+  "question": "Rekan satu tim sering lupa mengabarkan perkembangan tugasnya sehingga pekerjaan Anda terhambat. Anda …",
+  "options": [
+   {
+    "text": "Menanyakan perkembangannya langsung setiap dua hari sekali"
+   },
+   {
+    "text": "Mengerjakan bagian yang tidak bergantung pada tugasnya"
+   },
+   {
+    "text": "Melaporkannya kepada atasan agar segera mendapat teguran"
+   },
+   {
+    "text": "Menyampaikan hambatan itu dalam rapat tim berikutnya"
+   },
+   {
+    "text": "Membahasnya berdua dan menyepakati jadwal kabar singkat"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   4,
+   2,
+   1,
+   3,
+   5
+  ],
+  "explanation": "Mulailah dari pembicaraan langsung yang menghasilkan kebiasaan baru.",
+  "optionExplanations": [
+   "Informasi didapat, tetapi bergantung pada Anda.",
+   "Menghindari masalah yang tetap ada.",
+   "Melompati pembicaraan langsung.",
+   "Terbuka, tetapi menunggu dan dapat menyinggung.",
+   "Masalah dibahas dengan hormat dan ada solusi rutin."
+  ],
+  "hints": [
+   "Coba selesaikan di tingkat terdekat dulu.",
+   "Bicara langsung + kesepakatan yang bisa dijalankan.",
+   "Pilihan mana yang membuat masalah tidak terulang?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "easy",
+  "question": "Anda dipindahkan ke daerah dengan adat dan bahasa yang belum Anda kenal. Anda …",
+  "options": [
+   {
+    "text": "Meminta rekan kantor mendampingi saat bertemu warga"
+   },
+   {
+    "text": "Membatasi pergaulan pada sesama pendatang di sana"
+   },
+   {
+    "text": "Mempelajari kebiasaan setempat sambil banyak bertanya"
+   },
+   {
+    "text": "Mempelajari adatnya lewat buku sebelum berangkat"
+   },
+   {
+    "text": "Bersikap seperti biasa sampai ada yang mengingatkan"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   3,
+   1,
+   5,
+   4,
+   2
+  ],
+  "explanation": "Adaptasi terbaik terjadi melalui interaksi langsung dengan sikap mau belajar.",
+  "optionExplanations": [
+   "Membantu di awal, tetapi membuat Anda bergantung.",
+   "Menutup diri dari masyarakat yang dilayani.",
+   "Belajar aktif dan melibatkan warga setempat.",
+   "Persiapan baik, tetapi belum berinteraksi.",
+   "Berisiko menyinggung sebelum belajar."
+  ],
+  "hints": [
+   "Siapa sumber terbaik tentang adat setempat?",
+   "Aktif belajar + berinteraksi.",
+   "Bandingkan belajar dari buku dan dari warga."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Dalam rapat, seorang peserta menyela dengan nada tinggi. Menurut kebiasaan daerahnya, itu hal yang wajar. Anda sebagai pemimpin rapat …",
+  "options": [
+   {
+    "text": "Mengingatkan semua peserta tentang giliran berbicara"
+   },
+   {
+    "text": "Menanggapi isinya dengan tenang lalu mengatur giliran"
+   },
+   {
+    "text": "Mengalihkan pembicaraan kepada peserta yang lebih sopan"
+   },
+   {
+    "text": "Membiarkannya karena memahami kebiasaan daerahnya"
+   },
+   {
+    "text": "Menegurnya langsung agar menurunkan nada suaranya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   4,
+   5,
+   1,
+   3,
+   2
+  ],
+  "explanation": "Pisahkan gaya bicara dari isi. Keduanya dikelola tanpa menghakimi budaya seseorang.",
+  "optionExplanations": [
+   "Adil, tetapi gagasannya belum ditanggapi.",
+   "Isi dihargai dan suasana tetap tertib.",
+   "Gagasannya diabaikan karena gaya bicara.",
+   "Memahami, tetapi peserta lain dapat terganggu.",
+   "Dapat mempermalukan di depan umum."
+  ],
+  "hints": [
+   "Nada bicara belum tentu berarti marah.",
+   "Hargai isi, atur prosesnya.",
+   "Cari pilihan yang melakukan keduanya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Kantor merencanakan kegiatan pada tanggal yang ternyata hari raya kelompok minoritas pegawai. Anda panitianya. Anda …",
+  "options": [
+   {
+    "text": "Melanjutkan rencana karena jumlah mereka hanya sedikit"
+   },
+   {
+    "text": "Memindahkan kegiatan ke pekan berikutnya sesuai ruang tersedia"
+   },
+   {
+    "text": "Mengusulkan tanggal baru setelah mengecek kalender semua pihak"
+   },
+   {
+    "text": "Memberi izin tidak hadir bagi pegawai yang merayakan"
+   },
+   {
+    "text": "Merekam kegiatan supaya mereka dapat menontonnya nanti"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   1,
+   4,
+   5,
+   3,
+   2
+  ],
+  "explanation": "Kegiatan bersama sebaiknya memungkinkan semua orang ikut serta.",
+  "optionExplanations": [
+   "Mengabaikan kelompok yang lebih kecil.",
+   "Inklusif, tetapi belum mengecek tanggal penggantinya.",
+   "Masalah kini selesai dan tidak terulang.",
+   "Menghormati, tetapi mereka tetap tidak dapat ikut.",
+   "Mereka kehilangan kesempatan berpartisipasi."
+  ],
+  "hints": [
+   "Siapa yang akan tertinggal?",
+   "Kesetaraan = kesempatan ikut, bukan sekadar izin absen.",
+   "Bandingkan dua pilihan yang mengubah tanggal."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "hard",
+  "question": "Warga menolak program kesehatan karena dianggap bertentangan dengan tradisi. Anda petugas lapangan. Anda …",
+  "options": [
+   {
+    "text": "Menjelaskan manfaat program memakai contoh dari warga sekitar"
+   },
+   {
+    "text": "Menunda program sampai warga berubah pikiran dengan sendirinya"
+   },
+   {
+    "text": "Menjalankan program pada keluarga yang sudah bersedia dulu"
+   },
+   {
+    "text": "Menyampaikan bahwa program ini wajib diikuti seluruh warga"
+   },
+   {
+    "text": "Berdialog dengan tokoh adat untuk mencari cara yang selaras"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   4,
+   2,
+   3,
+   1,
+   5
+  ],
+  "explanation": "Melibatkan tokoh yang dipercaya membuka jalan agar program diterima tanpa merendahkan tradisi.",
+  "optionExplanations": [
+   "Komunikatif, tetapi keberatan adat belum dibahas.",
+   "Kebutuhan kesehatan tidak tertangani.",
+   "Ada kemajuan, tetapi dapat membelah warga.",
+   "Pemaksaan memperkuat penolakan.",
+   "Tradisi dihormati dan tujuan kesehatan tetap dikejar."
+  ],
+  "hints": [
+   "Akar penolakannya adalah tradisi.",
+   "Dialog dua arah lebih kuat daripada penjelasan satu arah.",
+   "Siapa yang dipercaya warga dalam urusan adat?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "medium",
+  "question": "Rekan baru penyandang disabilitas netra bergabung dalam tim Anda. Anda …",
+  "options": [
+   {
+    "text": "Memberinya tugas yang lebih ringan daripada anggota lain"
+   },
+   {
+    "text": "Menyiapkan semua berkas dalam format yang bisa dibaca mesin"
+   },
+   {
+    "text": "Meminta satu anggota tim selalu mendampinginya setiap hari"
+   },
+   {
+    "text": "Mengusulkan agar ia ditempatkan di unit yang lebih sesuai"
+   },
+   {
+    "text": "Menanyakan cara kerja yang nyaman lalu menyesuaikan berkas"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   4,
+   3,
+   1,
+   5
+  ],
+  "explanation": "Kesetaraan dimulai dengan bertanya dan menyesuaikan lingkungan kerja, bukan menurunkan harapan.",
+  "optionExplanations": [
+   "Meremehkan kemampuannya.",
+   "Sangat membantu, tetapi belum menanyakan kebutuhannya.",
+   "Bermaksud baik, tetapi dapat mengurangi kemandiriannya.",
+   "Menyingkirkan rekan sebelum bekerja sama.",
+   "Kebutuhan ditanyakan, bukan diasumsikan."
+  ],
+  "hints": [
+   "Siapa yang paling tahu kebutuhannya?",
+   "Tanya, sesuaikan, percayai.",
+   "Bedakan membantu dan mengasumsikan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-sosial-budaya-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "sosial-budaya",
+  "difficulty": "easy",
+  "question": "Tetangga dari suku lain mengundang Anda ke acara adatnya, padahal Anda belum memahami tata caranya. Anda …",
+  "options": [
+   {
+    "text": "Datang dan mengikuti apa yang dilakukan tamu lainnya"
+   },
+   {
+    "text": "Mengabaikan undangan karena bukan bagian dari adat Anda"
+   },
+   {
+    "text": "Meminta maaf karena khawatir melakukan kesalahan adat"
+   },
+   {
+    "text": "Datang setelah menanyakan tata krama yang perlu dijaga"
+   },
+   {
+    "text": "Mengirim hadiah dan ucapan selamat lewat keluarganya"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   4,
+   1,
+   2,
+   5,
+   3
+  ],
+  "explanation": "Bertanya lebih dulu menunjukkan rasa hormat sekaligus keinginan belajar.",
+  "optionExplanations": [
+   "Hadir dengan hormat, tetapi kurang persiapan.",
+   "Menutup diri dari perbedaan.",
+   "Kesempatan menjalin hubungan terlewat.",
+   "Menghargai undangan dan adatnya.",
+   "Perhatian ada, kebersamaan kurang."
+  ],
+  "hints": [
+   "Undangan adalah kesempatan membangun hubungan.",
+   "Hadir + menghormati aturan.",
+   "Bandingkan dua pilihan yang sama-sama datang."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "easy",
+  "question": "Kantor mengganti sistem surat menjadi digital, sedangkan Anda terbiasa dengan kertas. Anda …",
+  "options": [
+   {
+    "text": "Meminta rekan yang lebih muda mengerjakan bagian digitalnya"
+   },
+   {
+    "text": "Mempelajari sistemnya lalu langsung memakainya untuk tugas"
+   },
+   {
+    "text": "Memakai sistem digital sambil tetap mencetak setiap surat"
+   },
+   {
+    "text": "Menunggu sampai semua orang di kantor sudah memakainya"
+   },
+   {
+    "text": "Mengikuti pelatihan yang disediakan sampai benar-benar paham"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   2,
+   5,
+   3,
+   1,
+   4
+  ],
+  "explanation": "Adaptif berarti segera belajar dan menerapkannya dalam pekerjaan.",
+  "optionExplanations": [
+   "Menghindari belajar.",
+   "Belajar melalui praktik nyata.",
+   "Peralihan berjalan, tetapi kerja menjadi ganda.",
+   "Menghambat perubahan bersama.",
+   "Baik, tetapi penerapannya belum tampak."
+  ],
+  "hints": [
+   "Apa bukti seseorang beradaptasi?",
+   "Belajar + menerapkan.",
+   "Coret pilihan yang menunggu atau menitipkan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Anda menemukan aplikasi gratis yang bisa mempercepat olah data kepegawaian. Anda …",
+  "options": [
+   {
+    "text": "Mengunggah data pegawai untuk membuktikan kecepatannya"
+   },
+   {
+    "text": "Mengecek keamanannya bersama tim TI sebelum memakainya"
+   },
+   {
+    "text": "Mengusulkan aplikasi itu kepada atasan untuk dipertimbangkan"
+   },
+   {
+    "text": "Mencobanya memakai data contoh yang bukan data pegawai"
+   },
+   {
+    "text": "Tetap memakai cara lama karena sudah terbukti hasilnya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   1,
+   5,
+   4,
+   3,
+   2
+  ],
+  "explanation": "Teknologi baru perlu dinilai manfaat dan keamanannya sebelum menyentuh data asli.",
+  "optionExplanations": [
+   "Data pribadi terpapar.",
+   "Inovasi berjalan bersama perlindungan data.",
+   "Jalurnya benar, tetapi risikonya belum diperiksa.",
+   "Cukup aman, tetapi belum ada persetujuan.",
+   "Aman, tetapi menutup peluang perbaikan."
+  ],
+  "hints": [
+   "Data kepegawaian termasuk data pribadi.",
+   "Manfaat + keamanan + persetujuan.",
+   "Coret dulu pilihan yang mengunggah data asli."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Sebuah video tentang instansi Anda viral dan isinya keliru. Anda bukan petugas humas. Anda …",
+  "options": [
+   {
+    "text": "Mengumpulkan faktanya dan menyerahkannya kepada tim humas"
+   },
+   {
+    "text": "Membagikan video itu ke grup untuk meminta tanggapan"
+   },
+   {
+    "text": "Melaporkan tautan video itu kepada humas supaya ditangani"
+   },
+   {
+    "text": "Menahan diri dan meminta rekan tidak ikut menyebarkannya"
+   },
+   {
+    "text": "Menulis bantahan pribadi dari akun media sosial Anda"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   4,
+   3,
+   2
+  ],
+  "explanation": "Klarifikasi yang efektif berbasis fakta dan disampaikan oleh pihak berwenang.",
+  "optionExplanations": [
+   "Membantu klarifikasi lewat jalur resmi.",
+   "Memperluas penyebaran informasi keliru.",
+   "Jalurnya tepat, tetapi tanpa bahan pendukung.",
+   "Mencegah penyebaran, tetapi belum meluruskan.",
+   "Bukan kewenangan Anda dan dapat menimbulkan versi baru."
+  ],
+  "hints": [
+   "Siapa yang berwenang bicara atas nama instansi?",
+   "Fakta + jalur resmi.",
+   "Bandingkan dua pilihan yang melibatkan humas."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "easy",
+  "question": "Rapat daring penting terganggu karena beberapa peserta tidak bisa memakai fitur berbagi layar. Anda …",
+  "options": [
+   {
+    "text": "Melanjutkan rapat tanpa bahan yang seharusnya ditampilkan"
+   },
+   {
+    "text": "Memandu mereka langkah demi langkah sampai semuanya bisa"
+   },
+   {
+    "text": "Memandu mereka singkat lalu mengirim panduan setelah rapat"
+   },
+   {
+    "text": "Meminta mereka keluar dan bergabung lagi setelah paham"
+   },
+   {
+    "text": "Mengambil alih dengan membagikan bahan mereka dari layar Anda"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "explanation": "Solusi terbaik menjaga kelancaran sekarang dan meningkatkan kemampuan setelahnya.",
+  "optionExplanations": [
+   "Mutu pembahasan menurun.",
+   "Membantu, tetapi menyita waktu rapat.",
+   "Rapat berjalan dan masalah tidak berulang.",
+   "Peserta tersisih dari rapat.",
+   "Rapat lanjut, kemampuan mereka tetap."
+  ],
+  "hints": [
+   "Ada kebutuhan mendesak dan kebutuhan jangka panjang.",
+   "Selesaikan sekarang + cegah berulang.",
+   "Pilih yang tidak mengorbankan waktu rapat."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "hard",
+  "question": "Laptop dinas Anda berisi data warga dan akan diservis ke pihak luar. Anda …",
+  "options": [
+   {
+    "text": "Mencadangkan lalu menghapus datanya lewat prosedur tim TI"
+   },
+   {
+    "text": "Memindahkan data ke komputer kantor sebelum menyerahkannya"
+   },
+   {
+    "text": "Mengunci folder data dengan sandi lalu mengirim laptopnya"
+   },
+   {
+    "text": "Menyerahkan laptop kepada tim TI agar diurus dengan aman"
+   },
+   {
+    "text": "Menyertakan kata sandi supaya teknisi cepat bekerja"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   3,
+   2,
+   4,
+   1
+  ],
+  "explanation": "Perangkat yang keluar dari kendali instansi tidak boleh membawa data pribadi.",
+  "optionExplanations": [
+   "Data aman dan tetap tersedia.",
+   "Data dipindah, tetapi sisa berkas mungkin masih ada.",
+   "Perlindungannya lemah saat perangkat di tangan orang lain.",
+   "Jalurnya tepat, tetapi risiko data tidak disampaikan.",
+   "Membuka akses penuh ke data warga."
+  ],
+  "hints": [
+   "Apa yang terjadi pada data saat laptop berada di luar?",
+   "Cadangkan → hapus → serahkan sesuai prosedur.",
+   "Pilihan mana yang memastikan tidak ada data tertinggal?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-tik-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "tik",
+  "difficulty": "medium",
+  "question": "Layanan daring kantor mendapat banyak keluhan karena sulit dipakai lewat ponsel. Anda anggota tim pengelola. Anda …",
+  "options": [
+   {
+    "text": "Membuat video petunjuk penggunaan lewat ponsel untuk warga"
+   },
+   {
+    "text": "Mengamati warga memakainya lalu memperbaiki bagian tersulit"
+   },
+   {
+    "text": "Menyarankan warga membuka layanan itu melalui komputer"
+   },
+   {
+    "text": "Menjelaskan bahwa layanan sudah berjalan sesuai rancangan"
+   },
+   {
+    "text": "Mengusulkan perbaikan tampilan ponsel pada rapat berikutnya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   2,
+   1,
+   4
+  ],
+  "explanation": "Memahami kesulitan pengguna secara langsung membuat perbaikan tepat sasaran.",
+  "optionExplanations": [
+   "Membantu, tetapi kesulitannya tetap ada.",
+   "Perbaikan didasarkan pada pengalaman nyata.",
+   "Tidak semua warga punya komputer.",
+   "Mengabaikan pengalaman pengguna.",
+   "Arahnya tepat, tetapi belum ada dasar prioritas."
+  ],
+  "hints": [
+   "Dari mana Anda tahu bagian mana yang sulit?",
+   "Amati pengguna, lalu perbaiki sumbernya.",
+   "Bedakan memperbaiki sistem dan mengajari warga menyiasatinya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "easy",
+  "question": "Atasan memberi Anda tugas baru yang belum pernah Anda kerjakan dengan tenggat dua minggu. Anda …",
+  "options": [
+   {
+    "text": "Menyarankan rekan yang lebih berpengalaman mengerjakannya"
+   },
+   {
+    "text": "Menerimanya lalu menunggu arahan rinci dari atasan Anda"
+   },
+   {
+    "text": "Menerimanya dan segera mempelajari contoh yang sudah ada"
+   },
+   {
+    "text": "Menerimanya, lalu menyusun rencana dan jadwal konsultasi"
+   },
+   {
+    "text": "Menerimanya sambil meminta tenggatnya sedikit dilonggarkan"
+   }
+  ],
+  "correctAnswer": 3,
+  "scores": [
+   2,
+   1,
+   4,
+   5,
+   3
+  ],
+  "explanation": "Profesional berarti berani menerima tantangan dan mengelolanya dengan rencana.",
+  "optionExplanations": [
+   "Melewatkan kesempatan berkembang.",
+   "Pasif dan berisiko terlambat.",
+   "Inisiatif baik, tetapi belum terencana.",
+   "Siap belajar dengan langkah yang jelas.",
+   "Realistis, tetapi belum mencoba merencanakan."
+  ],
+  "hints": [
+   "Lihat kesediaan dan cara mengelolanya.",
+   "Terima + rencanakan + konsultasi.",
+   "Bandingkan tiga pilihan yang sama-sama menerima."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "easy",
+  "question": "Anda selesai lebih cepat, sementara satu rekan terlihat kewalahan mengejar tenggat tim. Anda …",
+  "options": [
+   {
+    "text": "Memberinya semangat supaya selesai sebelum tenggat tiba"
+   },
+   {
+    "text": "Pulang lebih awal karena tugas Anda memang sudah selesai"
+   },
+   {
+    "text": "Menanyakan bagian yang bisa Anda bantu lalu mengerjakannya"
+   },
+   {
+    "text": "Menawarkan bantuan bila sewaktu-waktu ia membutuhkannya"
+   },
+   {
+    "text": "Memeriksa ulang pekerjaan Anda agar hasil tim lebih rapi"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   1,
+   5,
+   4,
+   3
+  ],
+  "explanation": "Tanggung jawab profesional mencakup keberhasilan tim, bukan hanya tugas sendiri.",
+  "optionExplanations": [
+   "Dukungan moral belum menyelesaikan masalah.",
+   "Tidak peduli pada hasil bersama.",
+   "Bantuan tepat sesuai kebutuhan rekan.",
+   "Baik, tetapi menunggu diminta.",
+   "Berguna, tetapi tidak meringankan rekan."
+  ],
+  "hints": [
+   "Tenggatnya milik tim.",
+   "Tawarkan bantuan yang konkret.",
+   "Bedakan menawarkan dan benar-benar mengerjakan."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Anda dikritik keras di depan rapat atas kesalahan yang sebagian memang benar. Anda …",
+  "options": [
+   {
+    "text": "Mendengarkan lalu membahasnya empat mata setelah rapat"
+   },
+   {
+    "text": "Mengakui bagian yang keliru dan menyampaikan perbaikannya"
+   },
+   {
+    "text": "Berterima kasih lalu mencatat kritiknya untuk diperbaiki"
+   },
+   {
+    "text": "Menjelaskan bagian yang tidak benar dari kritik tersebut"
+   },
+   {
+    "text": "Mengingatkan bahwa orang lain juga pernah keliru serupa"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   3,
+   5,
+   4,
+   2,
+   1
+  ],
+  "explanation": "Menerima kritik secara dewasa berarti mengakui yang benar dan langsung memperbaiki.",
+  "optionExplanations": [
+   "Tenang, tetapi peserta rapat tidak mendapat kejelasan.",
+   "Terbuka, bertanggung jawab, dan berorientasi solusi.",
+   "Terbuka, tetapi langkah perbaikannya belum jelas.",
+   "Fokus membela diri.",
+   "Mengalihkan kesalahan."
+  ],
+  "hints": [
+   "Sebagian kritik itu benar.",
+   "Akui + perbaiki.",
+   "Pilihan mana yang memberi solusi kepada forum?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "medium",
+  "question": "Aturan baru membuat pekerjaan Anda lebih panjang, tetapi menutup celah kecurangan. Anda …",
+  "options": [
+   {
+    "text": "Mengusulkan agar aturan itu dikaji ulang sebelum berlaku"
+   },
+   {
+    "text": "Menjalankannya sepenuhnya karena manfaatnya memang jelas"
+   },
+   {
+    "text": "Menjalankannya sambil mencatat bagian yang bisa disederhanakan"
+   },
+   {
+    "text": "Memakai cara lama untuk pekerjaan yang mendesak saja"
+   },
+   {
+    "text": "Menjalankannya bertahap sambil menyesuaikan beban kerja"
+   }
+  ],
+  "correctAnswer": 2,
+  "scores": [
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "explanation": "Aturan dijalankan penuh, lalu perbaikan diusulkan berdasarkan pengalaman nyata.",
+  "optionExplanations": [
+   "Menunda perlindungan yang sudah ditetapkan.",
+   "Patuh, tetapi belum memberi nilai tambah.",
+   "Patuh sekaligus memberi masukan yang membangun.",
+   "Melanggar aturan dengan alasan kecepatan.",
+   "Penerapan sebagian masih menyisakan celah."
+  ],
+  "hints": [
+   "Aturan ini memiliki alasan yang kuat.",
+   "Patuh dulu, perbaiki lewat jalur.",
+   "Bandingkan dua pilihan yang patuh sepenuhnya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "hard",
+  "question": "Anda mengetahui rekan dekat memakai mobil dinas untuk keperluan keluarga. Anda …",
+  "options": [
+   {
+    "text": "Memakluminya karena ia juga sering bekerja sampai larut"
+   },
+   {
+    "text": "Mendiamkannya sambil berharap ia segera menyadarinya"
+   },
+   {
+    "text": "Melaporkannya kepada atasan sesuai mekanisme yang berlaku"
+   },
+   {
+    "text": "Mengingatkannya secara halus melalui candaan saat istirahat"
+   },
+   {
+    "text": "Mengingatkannya langsung dan melapor bila terus berulang"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   1,
+   2,
+   4,
+   3,
+   5
+  ],
+  "explanation": "Integritas berlaku pula dalam pertemanan. Ingatkan dengan jelas, lalu tempuh jalur resmi bila tidak berubah.",
+  "optionExplanations": [
+   "Membenarkan penyalahgunaan fasilitas negara.",
+   "Pelanggaran berlanjut.",
+   "Tegas dan sah, tetapi belum mengingatkan rekan.",
+   "Pesannya bisa tidak ditangkap.",
+   "Memberi kesempatan memperbaiki dengan batas yang tegas."
+  ],
+  "hints": [
+   "Hubungan dekat tidak mengubah aturan.",
+   "Ingatkan → beri batas → laporkan.",
+   "Coret pilihan yang membiarkan pelanggaran."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-profesionalisme-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "profesionalisme",
+  "difficulty": "hard",
+  "question": "Data pendukung keputusan penting baru tersedia 80 persen, sedangkan keputusan harus diambil hari ini. Anda …",
+  "options": [
+   {
+    "text": "Melengkapi bagian yang kosong memakai perkiraan tahun lalu"
+   },
+   {
+    "text": "Menyajikan data yang ada beserta risiko bagian yang kosong"
+   },
+   {
+    "text": "Menyajikan data itu seolah-olah semuanya sudah lengkap"
+   },
+   {
+    "text": "Meminta keputusan ditunda sampai seluruh data terkumpul"
+   },
+   {
+    "text": "Menyajikan data yang ada dan menyusulkan sisanya besok pagi"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   2,
+   5,
+   1,
+   3,
+   4
+  ],
+  "explanation": "Profesional menyampaikan apa yang diketahui, apa yang belum, dan akibatnya bagi keputusan.",
+  "optionExplanations": [
+   "Perkiraan tanpa penanda dapat menyesatkan.",
+   "Pimpinan dapat memutuskan dengan sadar risiko.",
+   "Menyembunyikan keterbatasan data.",
+   "Hati-hati, tetapi mengabaikan tenggat.",
+   "Jujur, tetapi risikonya belum dijelaskan."
+  ],
+  "hints": [
+   "Keputusan tidak bisa ditunda, tetapi kejujuran tetap wajib.",
+   "Data + keterbatasan + risiko.",
+   "Coret pilihan yang menutupi kekurangan data."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-01",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Teman lama mengajak Anda ke kajian tertutup yang menyebut kelompok lain layak dimusuhi. Anda …",
+  "options": [
+   {
+    "text": "Menolak, mengajaknya berdiskusi, dan melapor bila ada ancaman"
+   },
+   {
+    "text": "Datang dan merekamnya untuk dibagikan di media sosial"
+   },
+   {
+    "text": "Datang sekali saja untuk mengetahui isi pembicaraannya"
+   },
+   {
+    "text": "Menolak ajakan itu dengan alasan sedang banyak pekerjaan"
+   },
+   {
+    "text": "Menolak ajakan itu dan menjelaskan alasan Anda kepadanya"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "Ajakan kebencian ditolak dengan jelas. Hubungan baik dapat menjadi jalan untuk mengajaknya berpikir ulang.",
+  "optionExplanations": [
+   "Tegas, tetap peduli, dan waspada.",
+   "Berbahaya dan memperluas pesan kebencian.",
+   "Berisiko dan memberi kesan mendukung.",
+   "Aman bagi diri sendiri, tetapi menghindari pokok masalah.",
+   "Tegas dan terbuka, tetapi belum memikirkan tindak lanjut."
+  ],
+  "hints": [
+   "Isi ajakannya adalah permusuhan.",
+   "Tolak + dialog + jalur resmi bila berbahaya.",
+   "Bandingkan ketegasan tiga pilihan yang menolak."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-02",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "easy",
+  "question": "Anggota keluarga sering membagikan pesan kebencian terhadap kelompok tertentu di grup keluarga. Anda …",
+  "options": [
+   {
+    "text": "Keluar dari grup supaya tidak ikut membaca pesannya"
+   },
+   {
+    "text": "Mengalihkan percakapan grup ke topik yang lebih ringan"
+   },
+   {
+    "text": "Membalas pesan itu dengan sindiran yang sama kerasnya"
+   },
+   {
+    "text": "Menuliskan klarifikasi dengan sopan di dalam grup keluarga"
+   },
+   {
+    "text": "Menghubunginya secara pribadi dan memberi sumber tepercaya"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   2,
+   3,
+   1,
+   4,
+   5
+  ],
+  "explanation": "Pendekatan pribadi yang disertai fakta lebih mungkin mengubah pandangan.",
+  "optionExplanations": [
+   "Menghindar tanpa memperbaiki.",
+   "Suasana cair, pesan keliru tidak diluruskan.",
+   "Memperpanjang permusuhan.",
+   "Meluruskan, tetapi dapat membuatnya defensif.",
+   "Mengoreksi tanpa mempermalukan."
+  ],
+  "hints": [
+   "Tujuannya mengubah pandangan, bukan menang debat.",
+   "Pribadi + santun + berbasis fakta.",
+   "Bandingkan koreksi pribadi dan koreksi di depan umum."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-03",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Seorang rekan menolak bekerja sama dengan pegawai yang berbeda agama. Anda pemimpin timnya. Anda …",
+  "options": [
+   {
+    "text": "Mengabulkan permintaannya demi menjaga suasana kerja tim"
+   },
+   {
+    "text": "Membahas dampaknya dengan ia dan menegaskan aturan kerja"
+   },
+   {
+    "text": "Memasangkannya dengan rekan lain agar tugas tetap selesai"
+   },
+   {
+    "text": "Menegaskan bahwa kerja tim tidak membedakan latar agama"
+   },
+   {
+    "text": "Meminta pegawai yang ditolak agar bersabar dan memaklumi"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   1,
+   5,
+   3,
+   4,
+   2
+  ],
+  "explanation": "Sikap diskriminatif ditangani melalui dialog dan penegasan bahwa setiap pegawai setara.",
+  "optionExplanations": [
+   "Diskriminasi dibenarkan.",
+   "Ada dialog dan batas yang jelas.",
+   "Tugas jalan, sikap diskriminatif dibiarkan.",
+   "Tegas, tetapi belum menggali alasannya.",
+   "Beban dipindahkan kepada korban."
+  ],
+  "hints": [
+   "Siapa yang dirugikan oleh sikap ini?",
+   "Dialog + batas tegas.",
+   "Coret pilihan yang mengikuti keinginannya."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-04",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "hard",
+  "question": "Di media sosial beredar ajakan menolak Pancasila yang dibungkus isu ketidakadilan. Banyak teman Anda ikut membagikannya. Anda …",
+  "options": [
+   {
+    "text": "Ikut membagikan sambil menulis bahwa Anda kurang setuju"
+   },
+   {
+    "text": "Menanggapi isu ketidakadilannya dengan data dan solusi damai"
+   },
+   {
+    "text": "Melaporkan unggahan itu melalui fitur pelaporan yang tersedia"
+   },
+   {
+    "text": "Menjelaskan kepada mereka bahwa ajakan itu bertentangan hukum"
+   },
+   {
+    "text": "Berhenti mengikuti akun teman-teman yang membagikannya"
+   }
+  ],
+  "correctAnswer": 1,
+  "scores": [
+   1,
+   5,
+   3,
+   4,
+   2
+  ],
+  "explanation": "Paham ekstrem sering menumpang pada keresahan nyata. Jawab keresahannya dan luruskan ajakannya.",
+  "optionExplanations": [
+   "Tetap memperluas jangkauan ajakan.",
+   "Menyentuh keresahan sekaligus meluruskan ajakannya.",
+   "Membatasi penyebaran, tetapi tidak meluruskan.",
+   "Benar, tetapi keresahannya belum dijawab.",
+   "Memutus kesempatan berdialog."
+  ],
+  "hints": [
+   "Mengapa teman-teman Anda tertarik?",
+   "Pisahkan keresahan yang sah dari ajakan yang keliru.",
+   "Pilihan mana yang menjawab keduanya?"
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-05",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Sekolah mitra meminta masukan untuk mencegah paham kekerasan di kalangan siswa. Anda mengusulkan …",
+  "options": [
+   {
+    "text": "Pelatihan guru untuk mengenali perubahan perilaku siswa"
+   },
+   {
+    "text": "Pengawasan khusus bagi siswa dari kelompok tertentu saja"
+   },
+   {
+    "text": "Pemeriksaan isi ponsel siswa secara berkala oleh sekolah"
+   },
+   {
+    "text": "Seminar kebangsaan setiap awal tahun ajaran bagi siswa"
+   },
+   {
+    "text": "Ruang diskusi rutin yang dipandu guru dan konselor terlatih"
+   }
+  ],
+  "correctAnswer": 4,
+  "scores": [
+   4,
+   1,
+   2,
+   3,
+   5
+  ],
+  "explanation": "Pencegahan yang kuat membangun daya kritis dan hubungan yang saling percaya.",
+  "optionExplanations": [
+   "Deteksi dini baik, tetapi siswa belum dilibatkan.",
+   "Diskriminatif dan memberi stigma.",
+   "Melanggar privasi dan merusak kepercayaan.",
+   "Bermanfaat, tetapi hanya satu arah dan jarang.",
+   "Siswa belajar berpikir kritis dalam ruang aman."
+  ],
+  "hints": [
+   "Pencegahan berbeda dengan pengawasan.",
+   "Dialog rutin lebih kuat daripada acara tahunan.",
+   "Coret dulu pilihan yang memberi stigma."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ },
+ {
+  "id": "b-antiradikalisme-06",
+  "bank": "belajar",
+  "subject": "TKP",
+  "topic": "antiradikalisme",
+  "difficulty": "medium",
+  "question": "Setelah sebuah peristiwa kekerasan, warga mencurigai pendatang baru di lingkungan Anda. Anda pengurus RT. Anda …",
+  "options": [
+   {
+    "text": "Mempertemukan warga dan pendatang serta mengecek fakta"
+   },
+   {
+    "text": "Membagikan foto pendatang itu ke grup warga agar waspada"
+   },
+   {
+    "text": "Meminta pendatang itu melengkapi data diri di kantor RT"
+   },
+   {
+    "text": "Meminta pendatang lebih banyak berada di dalam rumah"
+   },
+   {
+    "text": "Mengingatkan warga agar tidak menuduh tanpa adanya bukti"
+   }
+  ],
+  "correctAnswer": 0,
+  "scores": [
+   5,
+   1,
+   3,
+   2,
+   4
+  ],
+  "explanation": "Kewaspadaan harus berdasar fakta. Perkenalan langsung mengurangi rasa takut.",
+  "optionExplanations": [
+   "Prasangka dikurangi dengan perkenalan dan informasi.",
+   "Menyebarkan stigma dan melanggar privasi.",
+   "Tertib administrasi, tetapi dapat terasa menyudutkan.",
+   "Membatasi orang yang tidak bersalah.",
+   "Tepat, tetapi hubungan belum terbangun."
+  ],
+  "hints": [
+   "Belum ada bukti apa pun terhadap pendatang.",
+   "Fakta + pertemuan mengurangi prasangka.",
+   "Coret pilihan yang memperlakukan pendatang sebagai tersangka."
+  ],
+  "estimatedTime": 50,
+  "reviewed": true
+ }
+]
