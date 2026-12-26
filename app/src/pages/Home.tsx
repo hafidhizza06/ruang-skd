@@ -10,6 +10,7 @@ import { dayDiff, dayOf, emptyDay, today, type Mission } from '../storage/state'
 import { update, useStore } from '../storage/store'
 import type { Subject } from '../types'
 import { Bar, Dialog, mins, pct } from '../ui/base'
+import { InstallCard } from '../ui/install'
 import { ArchGauge, WeekChart } from '../ui/charts'
 
 const greet = (h: number) => h < 4 ? 'malam' : h < 11 ? 'pagi' : h < 15 ? 'siang' : h < 18 ? 'sore' : 'malam'
@@ -46,6 +47,7 @@ export function Home() {
         </div>
       </section>
 
+      <InstallCard />
       {!started && <section className="card row between" style={{ gap: 16 }}><div className="grow" style={{ flexBasis: 260 }}><h2>Mulai dari tes diagnostik</h2><p className="mute">24 soal untuk menemukan materi yang perlu kamu dahulukan.</p></div><button className="btn go" onClick={() => startDiagnostic()}>Mulai diagnostik</button></section>}
 
       <section className="quick" aria-label="Aksi cepat">

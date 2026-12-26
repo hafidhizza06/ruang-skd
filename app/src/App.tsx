@@ -7,6 +7,7 @@ import { useRoute } from './router'
 import { dayOf } from './storage/state'
 import { update, useExam, useStorageOk, useStore } from './storage/store'
 import { Bar, Logo } from './ui/base'
+import { InstallButton } from './ui/install'
 import { Toasts } from './ui/toast'
 import { About } from './pages/About'
 import { Bookmarks } from './pages/Bookmarks'
@@ -113,7 +114,7 @@ export function App() {
       </aside>
       <div style={{ minWidth: 0 }}>
         <header className="top"><a className="brand" href="#/"><Logo size={28} />Ruang SKD</a>
-          <div className="row nowrap" style={{ gap: 0 }}><a className="icon" href="#/jadwal" aria-label="Jadwal belajar"><CalendarDays size={22} /></a><button className="icon" onClick={theme.toggle} aria-label={themeLabel}><ThemeIcon size={22} /></button></div>
+          <div className="row nowrap" style={{ gap: 0 }}><InstallButton className="icon" compact /><a className="icon" href="#/jadwal" aria-label="Jadwal belajar"><CalendarDays size={22} /></a><button className="icon" onClick={theme.toggle} aria-label={themeLabel}><ThemeIcon size={22} /></button></div>
         </header>
         <main className="main" id="isi" ref={main} tabIndex={-1}>
           {!storageOk && <p className="note TO" role="alert" style={{ marginBottom: 16 }}>Penyimpanan peramban penuh atau diblokir, jadi progres terbaru mungkin hilang. Unduh cadangan dari halaman Profil.</p>}
