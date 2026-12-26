@@ -2,6 +2,7 @@ import { Check, CircleAlert, Copy, Download, Image, Printer, Share2 } from 'luci
 import { useEffect, useState } from 'react'
 import { copyText, download, startReview } from '../actions'
 import { EXAM, MAX_SCORE, maxOf, TRACKS } from '../config/exam'
+import { SITE } from '../config/site'
 import { SUBJECTS, SUBJECT_NAME, TOPIC } from '../config/topics'
 import { getQuestions } from '../content'
 import { advice, losses, studyBrief, timing } from '../engine/insight'
@@ -15,7 +16,6 @@ import { ArchGauge, CompareBars } from '../ui/charts'
 import { toast } from '../ui/toast'
 import { BookmarkButton, Explanation, Options, QuestionText } from '../ui/question'
 
-const SITE = 'https://hafidhizza06.github.io/ruang-skd/'
 const useCount = (to: number) => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches, [n, setN] = useState(still ? to : 0)
   useEffect(() => {
@@ -131,6 +131,6 @@ async function drawCard(r: TryoutResult, target: number) {
   g.setLineDash([])
   put(String(r.total), W / 2, 735, '800 150px'); put(`dari ${MAX_SCORE}`, W / 2, 795, '600 36px', '#B4C1D8')
   SUBJECTS.forEach((k, i) => { const x = 220 + i * 320; g.fillStyle = C[i]; g.beginPath(); g.roundRect(x - 40, 930, 80, 10, 5); g.fill(); put(k, x, 990, '600 34px', '#B4C1D8'); put(String(r.sections[k]), x, 1060, '800 64px') })
-  put(r.total >= target ? `Target ${target} tercapai` : `${target - r.total} poin lagi menuju target ${target}`, W / 2, 1180, '700 38px'); put('hafidhizza06.github.io/ruang-skd', W / 2, 1270, '500 30px', '#B4C1D8')
+  put(r.total >= target ? `Target ${target} tercapai` : `${target - r.total} poin lagi menuju target ${target}`, W / 2, 1180, '700 38px'); put(SITE.replace(/^https:\/\/|\/$/g, ''), W / 2, 1270, '500 30px', '#B4C1D8')
   c.toBlob(b => { if (b) { download(`hasil-skd-${r.date}.png`, b); toast('Gambar hasil diunduh.') } }, 'image/png')
 }

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruang SKD pindah alamat</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://lawliette-space.github.io/ruangskd/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0F172A;color:#0F172A;font:16px/1.6 system-ui,sans-serif}
+main{background:#fff;border-radius:24px;padding:28px 24px;margin:16px;max-width:460px;display:grid;gap:14px}
+main[hidden]{display:none}
+h1{margin:0;font-size:26px;line-height:1.25}p{margin:0}
+a,button{display:block;box-sizing:border-box;width:100%;min-height:48px;padding:12px 18px;border-radius:14px;border:1px solid #CBD5E1;background:#fff;color:#0F172A;font:700 16px/1.4 system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.go{background:#2563EB;color:#fff;border-color:#2563EB}small{color:#4E5D78;font-size:14px}
+:focus-visible{outline:3px solid #22D3EE;outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="m" hidden>
+<img src="icon.svg" width="56" height="56" alt="" style="border-radius:14px">
+<h1>Ruang SKD pindah alamat</h1>
+<p>Progresmu masih tersimpan aman di alamat lama ini. Bawa ke alamat baru supaya bisa lanjut belajar.</p>
+<button class="go" id="pindah">Pindahkan progres dan lanjut</button>
+<a id="buka" href="https://lawliette-space.github.io/ruangskd/">Buka alamat baru tanpa progres</a>
+<button id="unduh">Unduh cadangan</button>
+<p id="pesan" role="status"></p>
+<small>Kalau aplikasi lama sudah terpasang di ponsel, hapus setelah progres pindah, lalu pasang lagi dari alamat baru.</small>
+</main>
+<noscript><p style="color:#fff">Ruang SKD pindah ke <a href="https://lawliette-space.github.io/ruangskd/">lawliette-space.github.io/ruangskd</a></p></noscript>
+<script>
+// Data hanya dibaca, tidak pernah dihapus dari alamat lama.
+var BARU = document.getElementById('buka').href, KUNCI = ['ruangskd:v2', 'ruangskd:exam', 'skdHist', 'skdRun'], data = {}
+try { KUNCI.forEach(function (k) { var v = localStorage.getItem(k); if (v && v !== 'null' && v !== '[]') data[k] = v }) } catch (e) {}
+if (!Object.keys(data).length) location.replace(BARU + location.hash)
+else document.getElementById('m').hidden = false
+var pesan = function (t) { document.getElementById('pesan').textContent = t }
+document.getElementById('pindah').onclick = async function () {
+  try {
+    var b = new Uint8Array(await new Response(new Blob([JSON.stringify(data)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()), s = ''
+    for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i])
+    var kode = btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+    if (kode.length > 1500000) throw 0
+    location.href = BARU + '#/pindah/' + kode
+  } catch (e) { pesan('Pemindahan otomatis tidak didukung di peramban ini. Unduh cadangan, lalu pulihkan dari Profil di alamat baru.') }
+}
+document.getElementById('unduh').onclick = function () {
+  if (!data['ruangskd:v2']) return pesan('Riwayat versi lama hanya bisa dibawa lewat tombol Pindahkan progres.')
+  var a = document.createElement('a'), u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'ruang-skd', version: 2, state: JSON.parse(data['ruangskd:v2']) })], { type: 'application/json' }))
+  a.href = u; a.download = 'ruang-skd-cadangan.json'; a.click(); setTimeout(function () { URL.revokeObjectURL(u) }, 2000)
+  pesan('Cadangan diunduh.')
+}
+</script>
+</body>
+</html>

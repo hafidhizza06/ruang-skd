@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0
+
+- Alamat baru: https://lawliette-space.github.io/ruangskd/. Progres dari alamat lama bisa dibawa dengan satu tombol.
+
 ## 2.1.0 (26 Desember 2026)
 
 - Tombol pasang aplikasi di beranda, bilah atas, dan Profil, dengan panduan untuk Android, iPhone, dan tautan yang terbuka di dalam aplikasi lain.

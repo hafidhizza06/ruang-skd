@@ -2,6 +2,7 @@ import { Download, Upload } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { copyText, download } from '../actions'
 import { ACTIVE_MIN_QUESTIONS, LEVELS, levelOf, TRYOUT_MIN_ANSWERED, XP } from '../config/gamification'
+import { SITE } from '../config/site'
 import { TRACKS } from '../config/exam'
 import { SUBJECTS } from '../config/topics'
 import { BADGES } from '../engine/achievements'
@@ -19,7 +20,7 @@ export function ProfilePage() {
   const s = useStore(x => x), lv = levelOf(s.xp), t = totals(s), [edit, setEdit] = useState(false), [reset, setReset] = useState(false), [word, setWord] = useState(''), [incoming, setIncoming] = useState<State | null>(null), file = useRef<HTMLInputElement>(null)
   const read = async (f?: File) => { if (!f) return; try { setIncoming(parseBackup(await f.text())) } catch (e) { toast((e as Error).message) } if (file.current) file.current.value = '' }
   const save = () => { download(backupName(), new Blob([exportData()], { type: 'application/json' })); toast('Cadangan diunduh.') }
-  const share = async () => { const url = 'https://hafidhizza06.github.io/ruang-skd/'; if (navigator.share) { try { await navigator.share({ title: 'Ruang SKD', text: 'Belajar dan simulasi SKD gratis', url }); return } catch (e) { if ((e as Error).name === 'AbortError') return } } await copyText(url, 'Tautan tersalin.') }
+  const share = async () => { const url = SITE; if (navigator.share) { try { await navigator.share({ title: 'Ruang SKD', text: 'Belajar dan simulasi SKD gratis', url }); return } catch (e) { if ((e as Error).name === 'AbortError') return } } await copyText(url, 'Tautan tersalin.') }
   const stats: [string, string][] = [['Streak', `${streak(s)} hari`], ['Streak terpanjang', `${longestStreak(s)} hari`], ['Waktu belajar', mins(t.sec)], ['Soal dijawab', t.answered.toLocaleString('id-ID')], ['Skor terbaik', bestScore(s) ? String(bestScore(s)) : '–'], ['Try out', String(s.tryouts.length)]]
   return <div className="stack s24">
     <h1 className="sr">Profil</h1>

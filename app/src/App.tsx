@@ -16,6 +16,7 @@ import { ExamPage } from './pages/Exam'
 import { Home } from './pages/Home'
 import { Learn } from './pages/Learn'
 import { LessonPage } from './pages/Lesson'
+import { Move } from './pages/Move'
 import { Onboarding } from './pages/Onboarding'
 import { Plan } from './pages/Plan'
 import { Practice } from './pages/Practice'
@@ -94,6 +95,7 @@ export function App() {
     main.current?.focus({ preventScroll: true })
   }, [key, page])
 
+  if (page === 'pindah') return <><Move code={route[1] ?? ''} /><Toasts /></>
   if (page === 'ujian') return <ExamPage />
   if (!onboarded) return <Onboarding />
   const lv = levelOf(xp)

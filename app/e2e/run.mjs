@@ -1,5 +1,5 @@
 // Uji alur lengkap di peramban. Jalankan setelah npm run build: npm run e2e
-// BASE=https://hafidhizza06.github.io/ruang-skd/ npm run e2e untuk menguji situs live.
+// BASE=https://lawliette-space.github.io/ruangskd/ npm run e2e untuk menguji situs live.
 import { createRequire } from 'node:module'
 import { readFileSync } from 'node:fs'
 import { createServer } from 'node:http'
@@ -9,11 +9,11 @@ const require = createRequire(import.meta.url)
 const { chromium } = require('playwright')
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' }
 const server = createServer((q, r) => {
-  const p = new URL(q.url, 'http://x').pathname.replace('/ruang-skd/', '/')
+  const p = new URL(q.url, 'http://x').pathname.replace('/ruangskd/', '/')
   try { const f = readFileSync(join('dist', p === '/' ? 'index.html' : p)); r.writeHead(200, { 'content-type': TYPES[extname(p)] ?? 'text/html' }).end(f) } catch { r.writeHead(404).end() }
 })
 await new Promise(f => server.listen(0, f))
-const BASE = process.env.BASE ?? `http://localhost:${server.address().port}/ruang-skd/`
+const BASE = process.env.BASE ?? `http://localhost:${server.address().port}/ruangskd/`
 const KEY = 'ruangskd:v2', EXAM = 'ruangskd:exam'
 const browser = await chromium.launch(), errors = [], results = []
 const ok = (c, m) => { if (!c) throw new Error(m) }

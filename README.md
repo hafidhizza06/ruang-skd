@@ -2,7 +2,7 @@
 
 Belajar dan latihan SKD CPNS: kelas privat 29 materi, latihan adaptif, dan simulasi CAT 110 soal. Tanpa akun, tanpa backend, bisa dipakai offline.
 
-Situs: https://hafidhizza06.github.io/ruang-skd/
+Situs: https://lawliette-space.github.io/ruangskd/
 
 ## Struktur
 
@@ -18,6 +18,7 @@ app/                               Sumber aplikasi (React, TypeScript, Vite)
   src/tutor/                       Tutor Jip (antarmuka dan isi terstruktur)
   src/ui/, src/pages/              Tampilan
   tests/, e2e/                     Tes otomatis
+pengalih/                          Halaman untuk alamat lama (hafidhizza06.github.io/ruang-skd)
 docs/                              Panduan konten dan catatan pengembangan
 ```
 

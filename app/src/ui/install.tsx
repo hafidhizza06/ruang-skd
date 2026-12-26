@@ -2,9 +2,9 @@ import { Smartphone, X } from 'lucide-react'
 import { useState } from 'react'
 import { copyText } from '../actions'
 import { deviceKind, isInstalled, promptInstall, useInstall } from '../pwa'
+import { SITE } from '../config/site'
 import { Dialog } from './base'
 
-const SITE = 'https://hafidhizza06.github.io/ruang-skd/'
 const STEPS = {
   android: ['Tekan menu titik tiga di pojok kanan atas Chrome.', 'Pilih **Instal aplikasi** atau **Tambahkan ke layar utama**.', 'Tekan **Instal**. Ikon Ruang SKD muncul di layar utama.'],
   ios: ['Tekan tombol **Bagikan**, yaitu kotak dengan panah ke atas. Di iOS terbaru tombol ini bisa berada di menu titik tiga.', 'Gulir ke bawah, lalu pilih **Tambah ke Layar Utama**.', 'Tekan **Tambah**. Ikon Ruang SKD muncul di layar utama.'],

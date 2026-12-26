@@ -1,11 +1,10 @@
 {
-  "id": "/ruang-skd/",
   "name": "Ruang SKD",
   "short_name": "Ruang SKD",
   "description": "Kelas privat, latihan adaptif, dan simulasi CAT untuk SKD CPNS.",
   "lang": "id",
-  "start_url": "/ruang-skd/",
-  "scope": "/ruang-skd/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0F172A",
   "theme_color": "#0F172A",
@@ -15,7 +14,7 @@
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Latihan", "url": "/ruang-skd/#/latihan" },
-    { "name": "Try Out", "url": "/ruang-skd/#/tryout" }
+    { "name": "Latihan", "url": "./#/latihan" },
+    { "name": "Try Out", "url": "./#/tryout" }
   ]
 }

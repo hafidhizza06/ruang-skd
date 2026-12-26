@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import react from '@vitejs/plugin-react'
+import { SITE } from './src/config/site'
 import { defineConfig, type Plugin } from 'vite'
 
 /** Menulis sw.js dengan daftar berkas dan nomor versi dari isi build. */
@@ -23,7 +24,7 @@ function serviceWorker(): Plugin {
 }
 
 export default defineConfig({
-  base: '/ruang-skd/',
+  base: new URL(SITE).pathname,
   plugins: [react(), serviceWorker()],
   build: { target: 'es2022', chunkSizeWarningLimit: 700 },
 })
