@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0 (26 Desember 2026)
+
+- Tombol pasang aplikasi di beranda, bilah atas, dan Profil, dengan panduan untuk Android, iPhone, dan tautan yang terbuka di dalam aplikasi lain.
+- Perbaikan: pembahasan bertahap di kelas privat tidak bisa lagi terlewati saat ditekan cepat.
+
 ## 2.0.0 (25 Desember 2026)
 
 - Tampilan baru untuk ponsel, tablet, dan desktop, dengan mode terang dan gelap.

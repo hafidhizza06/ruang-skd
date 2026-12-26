@@ -210,6 +210,18 @@ const tests = {
     await p.reload(); await p.context().setOffline(true); await p.reload(); await skip(p); await to(p, 'belajar/matriks')
     await p.getByText('Bagian 1 dari 10').waitFor(); await startExam(p, 'Paket 2')
   },
+  async 'pasang aplikasi: dialog peramban, langkah iPhone, dan tautan dari Instagram'() {
+    const p = await open(); await skip(p)
+    await p.evaluate(() => { const e = new Event('beforeinstallprompt'); e.prompt = async () => { window.__diminta = true }; e.userChoice = Promise.resolve({ outcome: 'accepted' }); dispatchEvent(e) })
+    await p.locator('.install').getByRole('button', { name: 'Pasang aplikasi' }).click()
+    ok(await p.evaluate(() => window.__diminta), 'dialog peramban tidak dipanggil')
+    await p.getByRole('button', { name: 'Tutup ajakan pasang' }).click(); await p.reload(); await p.getByRole('heading', { level: 1 }).waitFor()
+    ok(await p.locator('.install').count() === 0, 'ajakan muncul lagi')
+    for (const [ua, text] of [['Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 Version/18.5 Mobile/15E148 Safari/604.1', 'Tambah ke Layar Utama'], ['Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Instagram 350.0', 'Buka di peramban']]) {
+      const x = await open({ userAgent: ua }); await skip(x)
+      await x.locator('.top').getByRole('button', { name: 'Pasang aplikasi' }).click(); await x.locator('dialog').getByText(text).waitFor()
+    }
+  },
   async 'keyboard: lewati ke isi, dialog menahan fokus, Escape menutup'() {
     const p = await open({ viewport: { width: 1280, height: 800 } }); await skip(p); await p.reload()
     await p.getByRole('heading', { level: 1 }).waitFor()

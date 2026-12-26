@@ -1,6 +1,6 @@
 // Diisi saat build oleh vite.config.ts
-const VERSION = '67a8c25170'
-const FILES = ["./","assets/index-zQVi0ob-.js","assets/belajar-tiu-Cdfdg9wa.js","assets/belajar-tkp-1f3uU0FK.js","assets/belajar-twk-CDy--k2c.js","assets/diagnostik-icbVqHUL.js","assets/lessons-CSc5VkKz.js","assets/tryout-1-IAMvesVF.js","assets/tryout-2-GkO6sKCy.js","assets/index-BoOHUMW7.css","assets/jakarta-CR8a237g.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"]
+const VERSION = 'c57ca1e3ed'
+const FILES = ["./","assets/index-B9RjRPik.js","assets/belajar-tiu-Cdfdg9wa.js","assets/belajar-tkp-1f3uU0FK.js","assets/belajar-twk-CDy--k2c.js","assets/diagnostik-icbVqHUL.js","assets/lessons-CSc5VkKz.js","assets/tryout-1-IAMvesVF.js","assets/tryout-2-GkO6sKCy.js","assets/index-DYGXLiMN.css","assets/jakarta-CR8a237g.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"]
 const CACHE = 'ruang-skd-' + VERSION
 
 self.addEventListener('install', e => {

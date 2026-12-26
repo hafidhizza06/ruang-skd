@@ -36,7 +36,7 @@ export function LessonPage({ topic }: { topic: string }) {
 function Player({ topic, lesson: l, guided, quiz, from }: { topic: string; lesson: Lesson; guided: Question[]; quiz: Question[]; from?: Question }) {
   const t = TOPIC[topic], saved = useStore(s => s.lessons[topic]), [step, setStep] = useState(() => { const x = saved?.done ? 0 : saved?.step ?? 0; return Math.min(x, 8) })
   const [jip, setJip] = useState(false), [ok, setOk] = useState(true), [result, setResult] = useState<number | null>(null), top = useRef<HTMLHeadingElement>(null)
-  const move = (n: number) => { setStep(n); setOk(true); if (n < 9) update(s => { const x = (s.lessons[topic] ??= { step: 0, done: null, quiz: null, review: null }); x.step = Math.max(x.step, n) }); scrollTo(0, 0); top.current?.focus({ preventScroll: true }) }
+  const move = (n: number) => { setStep(n); setOk(n !== 4); if (n < 9) update(s => { const x = (s.lessons[topic] ??= { step: 0, done: null, quiz: null, review: null }); x.step = Math.max(x.step, n) }); scrollTo(0, 0); top.current?.focus({ preventScroll: true }) }
   const finish = (score: number) => {
     act(s => { completeLesson(s, topic, score) })
     setResult(score); move(9)

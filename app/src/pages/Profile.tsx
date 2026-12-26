@@ -1,4 +1,4 @@
-import { Download, Smartphone, Upload } from 'lucide-react'
+import { Download, Upload } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { copyText, download } from '../actions'
 import { ACTIVE_MIN_QUESTIONS, LEVELS, levelOf, TRYOUT_MIN_ANSWERED, XP } from '../config/gamification'
@@ -6,16 +6,17 @@ import { TRACKS } from '../config/exam'
 import { SUBJECTS } from '../config/topics'
 import { BADGES } from '../engine/achievements'
 import { bestScore, longestStreak, streak, totals } from '../engine/progress'
-import { isInstalled, useInstall } from '../pwa'
+import { isInstalled } from '../pwa'
 import type { State, Theme } from '../storage/state'
 import { backupName, exportData, parseBackup, replaceState, resetAll, update, useStore } from '../storage/store'
 import type { Subject } from '../types'
 import { Avatar, AVATARS, BadgeArt } from '../ui/art'
 import { Bar, Dialog, mins, Seg, tanggal } from '../ui/base'
+import { InstallButton } from '../ui/install'
 import { toast } from '../ui/toast'
 
 export function ProfilePage() {
-  const s = useStore(x => x), lv = levelOf(s.xp), t = totals(s), [edit, setEdit] = useState(false), [reset, setReset] = useState(false), [word, setWord] = useState(''), [incoming, setIncoming] = useState<State | null>(null), file = useRef<HTMLInputElement>(null), install = useInstall()
+  const s = useStore(x => x), lv = levelOf(s.xp), t = totals(s), [edit, setEdit] = useState(false), [reset, setReset] = useState(false), [word, setWord] = useState(''), [incoming, setIncoming] = useState<State | null>(null), file = useRef<HTMLInputElement>(null)
   const read = async (f?: File) => { if (!f) return; try { setIncoming(parseBackup(await f.text())) } catch (e) { toast((e as Error).message) } if (file.current) file.current.value = '' }
   const save = () => { download(backupName(), new Blob([exportData()], { type: 'application/json' })); toast('Cadangan diunduh.') }
   const share = async () => { const url = 'https://hafidhizza06.github.io/ruang-skd/'; if (navigator.share) { try { await navigator.share({ title: 'Ruang SKD', text: 'Belajar dan simulasi SKD gratis', url }); return } catch (e) { if ((e as Error).name === 'AbortError') return } } await copyText(url, 'Tautan tersalin.') }
@@ -29,7 +30,7 @@ export function ProfilePage() {
       <ul className="badges">{BADGES.map(b => { const [a, z] = b.progress(s), on = !!s.badges[b.id]; return <li key={b.id}><BadgeArt b={b} on={on} /><h3>{b.name}</h3><p className="small mute">{on ? `Diraih ${tanggal(s.badges[b.id])}` : b.how}</p>{!on && <p className="small mute num">{a} dari {z}</p>}</li> })}</ul></section>
     <div className="g2">
       <section className="card stack" style={{ alignContent: 'start' }}><h2>Tampilan dan aplikasi</h2><fieldset className="field"><legend>Tema</legend><Seg<Theme> name="tema" value={s.profile.theme} items={[['system', 'Ikuti perangkat'], ['light', 'Terang'], ['dark', 'Gelap']]} onChange={v => update(x => { x.profile.theme = v })} /></fieldset>
-        {isInstalled() ? <p className="mute">Aplikasi sudah terpasang di perangkat ini.</p> : install ? <button className="btn" onClick={() => install.prompt()}><Smartphone size={18} />Pasang di perangkat</button> : <details className="acc"><summary>Pasang di layar utama</summary><div className="stack s8"><p>Android: buka menu Chrome, lalu pilih Instal aplikasi atau Tambahkan ke layar utama.</p><p>iPhone: buka di Safari, tekan Bagikan, lalu Tambah ke Layar Utama.</p></div></details>}
+        {isInstalled() ? <p className="mute">Aplikasi sudah terpasang di perangkat ini.</p> : <InstallButton />}
         <button className="btn" onClick={share}>Bagikan Ruang SKD</button></section>
       <section className="card stack" style={{ alignContent: 'start' }}><h2>Data belajar</h2><p className="mute">Semua data hanya ada di peramban ini. Unduh cadangan sebelum ganti ponsel atau membersihkan peramban.</p>
         <button className="btn" onClick={save}><Download size={18} />Unduh cadangan</button><button className="btn" onClick={() => file.current?.click()}><Upload size={18} />Pulihkan cadangan</button><input ref={file} type="file" accept="application/json,.json" hidden aria-label="Berkas cadangan" onChange={e => read(e.target.files?.[0])} />
